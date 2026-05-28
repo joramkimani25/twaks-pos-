@@ -1,0 +1,2731 @@
+Stock Summary
+T-TWO  PAINTS & HARDWARE STORES
+0711 144 074 06-05-2026 13:40:00Date
+No Sales_R AdjSalesP/r PurR.CostC.PriceOn_HandDescription
+1 11/2 MAGIC BEND CHROME 25.00 200.00 0.00 25 0 0 0 0
+2 11/4 MAGIC BEND CHROME 25.00 200.00 0.00 25 0 0 0 0
+3 1 GANG 2 WAY SWITCH 204.00 85.00 150.00 204 0 0 0 0
+4 2 Gag 2 Way switch 0.00 130.00 350.00 0 0 0 0 0
+5 2PCS DRY DIAMOND DISC 4.5'' 0.00 288.00 500.00 6 0 6 0 0
+6 3ply 0.00 350.00 550.00 7 0 7 0 0
+7 6 ply 0.75 849.00 1,200.00 26 0 151 0 91
+8 9 PLY 3.00 0.00 0.00 1 0 21 0 23
+9 ACCENT 20L 1.00 0.00 0.00 0 0 1 0 2
+10 allen key 11092 1.00 650.00 800.00 0 0 0 0 1
+11 ANGLE GRINDER 2400W 24008 -1.00 8,100.00 9,500.00 0 0 1 0 0
+12 ANGLE GRINDER 2400W TOP 50 2.00 10,500.00 0.00 2 0 0 0 0
+13 ANGLE GRINDER 7118 710W 0.00 2,900.00 5,500.00 1 0 3 2 0
+14 ANGLE GRINDER 750W 3.00 3,500.00 4,500.00 8 0 6 1 22
+15 ANGLE GRINDER 850 W 8.00 2,850.00 4,500.00 10 0 2 0 0
+16 ANGLE LINE 25*25*3MM -3.00 960.00 1,250.00 0 0 3 0 0
+17 ANGLE LINE PARFORATTED 0.00 200.00 250.00 0 0 50 0 50
+18 Angle valve 0.00 180.00 0.00 0 0 0 0 0
+19 Angle valve 1/2 8.00 195.00 350.00 80 0 64 0 -8
+20 ANKLE GRINDER 710W 0.00 2,784.00 4,500.00 4 0 4 0 0
+21 antique bronze 3.00 0.00 0.00 2 0 2 0 0
+22 Aqua accent base 4ltr 1.00 0.00 0.00 3 0 2 0 0
+23 Aqua bind latex 503 4.00 1,200.00 0.00 7 0 2 0 -1
+24 AQUA GLOSS 1 BASE 4L 12.00 2,400.00 3,200.00 12 0 0 0 0
+25 AQUAGLOSS 1 BASE 4LTRS 12.00 2,500.00 3,200.00 12 0 0 0 0
+26 AQUAGLOSS 5 BASE 4 LT 31.00 2,039.00 3,000.00 31 0 0 0 0
+27 Aqua gloss AG 1 4ltr 0.00 0.00 0.00 0 0 0 0 0
+28 Aqua gloss AG3 4LTR 14.00 2,400.00 0.00 16 0 2 0 0
+29 Aqua gloss AG4 4LTR -0.50 0.00 0.00 0 0 1 0 0
+30 Aqua gloss B white 4ltr -2.00 2,800.00 3,200.00 0 0 2 0 0
+31 AQUAGLOSS CONFLOWER 1ltr 2.00 870.00 1,200.00 0 0 2 0 4
+32 AQUA GLOW AB466-4 5.00 0.00 0.00 0 0 25 0 5
+33 Aqua glow accent 1ltr 8.00 0.00 0.00 0 0 4 0 20
+34 AQUA GLOW ACCENT 4L 18.97 2,100.00 2,200.00 30 0 10 0 0
+35 Aqua glow black 1ltr -1.00 836.00 0.00 0 0 1 0 0
+36 aqua glow black 4ltr 1.00 3,500.00 0.00 2 0 1 0 0
+37 AQUA GLOW B.WHITE 1LTR -1.00 962.00 1,200.00 0 0 1 0 0
+38 AQUA GLOW CHOCOLATE 1LTR 0.00 0.00 0.00 0 0 1 0 0
+39 Aqua glow dark blue 1ltr 0.00 3,500.00 0.00 0 0 1 0 0
+40 AQUA GLOW DEEP 4L -1.00 2,597.00 3,000.00 0 0 0 0 -1
+41 Aqua glow deep base 1ltr False 0.00 0.00 0.00 0 0 0 0 0
+42 AQUA GLOW GINGER BROWN 4LTR0.00 0.00 0.00 0 0 7 0 0
+43 Aqua glow light blue 1ltr -1.00 1,000.00 0.00 0 0 1 0 0
+
+No Sales_R AdjSalesP/r PurR.CostC.PriceOn_HandDescription
+44 AQUA GLOW MOUSE GREY 1LTR 0.00 0.00 0.00 0 0 1 0 0
+45 AQUA GLOW MOUSE GREY 4LTR 0.00 0.00 0.00 0 0 15 0 0
+46 Aqua glow pastel 1ltr 0.00 836.00 0.00 4 0 3 0 0
+47 AQUA GLOW PASTEL 4ltr 6.00 2,613.00 3,200.00 14 0 8 0 0
+48 Aqua glow red 1ltr 0.00 198.05 0.00 0 0 1 0 0
+49 Aquaglow Red 4 ltr 47.00 1,200.00 0.00 0 0 3 0 50
+50 aqua glow soft white 4ltr 0.00 0.00 0.00 0 0 2 0 0
+51 Aqua glow true blue 1ltr 1.00 1,000.00 0.00 0 0 0 0 0
+52 aqua glow true blue 4ltr 0.00 0.00 0.00 0 0 2 0 0
+53 Aqua glow white 4ltr 3.00 3,500.00 0.00 5 0 2 0 0
+54 Aqua tech bond latex 1ltr -1.00 800.00 1,200.00 0 0 2 0 1
+55 AQUATECH INSTA TAPE 8.00 881.00 1,500.00 8 0 4 0 4
+56 Aqua tech LQ 202 4.00 0.00 0.00 0 0 2 0 6
+57 Aqua tech rainshiel RS1 4LTR 3.00 0.00 3,500.00 3 0 0 0 0
+58 Arabic shower plastic 0.00 550.00 0.00 0 0 1 0 1
+59 Arabic shower silver 14.00 450.00 700.00 3 0 10 0 21
+60 ARADITE 0.00 0.00 0.00 0 0 0 0 0
+61 araldite 6.00 0.00 0.00 2 0 6 0 10
+62 ARCH TRAPS FTS 0.00 0.00 0.00 0 0 150 0 150
+63 Artist brush 42.00 40.00 70.00 2 0 11 0 51
+64 ARTIST BRUSH S/S -1.00 20.00 40.00 0 0 1 0 0
+65 ASIAN TOILET 10.00 2,220.00 2,000.00 26 0 18 0 0
+66 Automatic pump control 1.00 0.00 0.00 2 0 1 0 0
+67 baby sink heavy guage black 4.00 0.00 0.00 0 0 0 0 4
+68 baby sink normal 5.00 0.00 0.00 0 0 0 0 5
+69 Back nut 4" 3.00 0.00 0.00 0 0 2 0 5
+70 Back nut rubber 3/4' 0.00 0.00 0.00 0 0 2 0 0
+71 back water stain in spoons 0.00 0.00 0.00 0 0 0 0 0
+72 ball cork 1/2'' -1.00 0.00 0.00 0 0 1 0 0
+73 Ball cork 1'' Lirlee 0.00 0.00 0.00 0 0 0 0 0
+74 Ball cork1'' pegler 0.00 0.00 0.00 0 0 0 0 0
+75 Ball cork 3/4'' 0.00 0.00 0.00 0 0 0 0 0
+76 Ball cork pegler 1.25 0.00 0.00 0.00 0 0 0 0 0
+77 Ball valve 11\2" -1.00 0.00 400.00 1 0 2 0 0
+78 Ball valve 3/4' 5.00 0.00 0.00 0 0 5 0 10
+79 Ball valve cistern 51.00 130.00 250.00 51 0 13 0 7
+80 Ball valve lirlee 1" 3.00 0.00 0.00 0 0 0 0 3
+81 Ball valve lirlee 1/2" 12.00 0.00 0.00 0 0 3 0 15
+82 Ball valve peglar 3/4" 1.00 0.00 0.00 0 0 0 0 1
+83 Bamsi shampoo 5ltr 1.00 1,200.00 0.00 1 0 0 0 0
+84 `Basco auto guard  black 4ltr 4.00 0.00 0.00 2 0 1 0 3
+85 BASCO BERMUDA BLUE 1LTR -1.00 0.00 0.00 0 0 1 0 0
+86 basco bermuda blue 20ltr -1.00 2,500.00 0.00 0 0 1 0 0
+87 basco bermuda blue4ltr 0.00 880.00 1,200.00 2 0 2 0 0
+88 basco black 1ltr 1.00 380.00 400.00 3 0 8 1 5
+89 Basco B / WHITE 4l 8.00 950.00 1,200.00 4 0 6 0 10
+
+No Sales_R AdjSalesP/r PurR.CostC.PriceOn_HandDescription
+90 BASCO CATERPILLER 1/4KG -1.00 70.00 150.00 0 0 2 0 0
+91 BASCO CLEAR VARNISH 1L 11.00 290.00 450.00 15 0 2 0 -2
+92 Basco clear varnish 1ltr -1.00 270.00 550.00 33 0 42 0 2
+93 Basco clear varnish 4ltrs 24.00 1,100.00 1,400.00 47 0 28 0 1
+94 Basco colascote T3 0.00 1,400.00 1,800.00 1 0 1 0 0
+95 Basco cupid 4ltrs 0.00 469.00 0.00 0 0 2 0 0
+96 Basco emulsion black 4ltr -5.00 700.00 1,200.00 1 0 4 0 0
+97 Basco emulsion chocolate 1ltr -1.00 0.00 0.00 0 0 1 0 0
+98 Basco emulsion chocolate 4ltr 0.00 0.00 1,200.00 1 0 1 0 0
+99 Basco emulsion cream 1ltr 42.00 0.00 0.00 1 0 2 0 42
+100 Basco emulsion cream 20ltr 21.00 0.00 0.00 8 0 31 0 34
+101 Basco emulsion cream 4ltr 0.00 0.00 0.00 0 0 4 0 0
+102 Basco emulsion ice green 4ltr -1.00 0.00 0.00 0 0 1 0 0
+103 Basco emulsion soft white 1 ltr 11.00 0.00 0.00 0 0 1 0 14
+104 Basco emulsion soft white 20 ltr 0.00 0.00 0.00 0 0 5 0 0
+105 Basco emulsion soft white 4ltr 23.00 0.00 0.00 0 0 23 0 43
+106 Basco emulsion white 1ltr 32.00 0.00 0.00 0 0 2 0 34
+107 Basco emulsion white 20ltr 85.00 2,100.00 0.00 69 0 40 0 34
+108 BASCO EMULSION WHITE 4LTRS 15.00 379.00 600.00 5 0 39 2 35
+109 Basco floor paint red 1ltr 35.00 290.00 500.00 33 0 15 3 14
+110 Basco floor paint red 4ltr 21.00 1,100.00 1,500.00 33 0 26 0 14
+111 Basco floor paint red oxide 9.00 0.00 0.00 0 0 4 0 12
+112 BASCO GLOSS BLACK 4L 13.00 950.00 1,300.00 17 0 8 1 3
+113 BASCO GLOSS CATERPILLAR 1LTR 0.00 280.00 450.00 0 0 0 0 0
+114 Basco gloss tango 1/4ltr 0.00 0.00 0.00 4 0 4 0 0
+115 BASCO GLOSS TRUE BLUE 4L 17.00 950.00 1,300.00 34 0 17 0 0
+116 Basco gloss white 0.5ltr 43.00 0.00 0.00 0 0 2 0 45
+117 BASCO GLOSS WHITE 1/4L 0.00 98.00 150.00 6 0 15 0 9
+118 basco grey oxide 1l 0.00 280.00 600.00 0 0 0 0 0
+119 BASCO LIGHT OAK VARNISH  1L 1.00 290.00 450.00 4 0 3 0 0
+120 BASCO LIGHT OAK VARNISH 4LTRS9.00 1,100.00 1,400.00 2 0 9 0 16
+121 Basco Mahogany varnish 0.00 1,100.00 1,500.00 0 0 0 0 0
+122 Basco mahogany varnish 1/2ltr 19.00 0.00 0.00 1 0 2 0 20
+123 Basco mahogany varnish 1 ltr 2.00 0.00 0.00 4 0 3 0 1
+124 Basco permagloss black 4ltr 8.00 0.00 0.00 0 0 2 0 10
+125 Basco permagloss chocolate 4ltr 0.00 0.00 0.00 0 0 0 0 0
+126 Basco permagloss cream 1ltr -1.00 0.00 0.00 0 0 1 0 0
+127 Basco permagloss deep blue 1ltr 0.00 0.00 0.00 0 0 0 0 0
+128 basco powder pink 20l 0.00 0.00 0.00 1 0 1 0 0
+129 basco red 1 ltr -2.00 0.00 0.00 0 0 2 0 0
+130 Basco Roadline thinner 5ltr 1.00 0.00 0.00 1 0 0 0 0
+131 Basco standard thinner  5ltr 1.00 0.00 0.00 1 0 0 0 0
+132 Basco Turpentine 1ltr 4.00 210.00 350.00 5 0 1 0 0
+133 Basco Turpentine 5ltr 17.00 0.00 1,500.00 21 0 5 0 1
+134 basco undercoat 4ltr 1.00 950.00 1,200.00 22 0 22 1 0
+135 Basco undercoat white 1ltr 59.00 280.00 450.00 22 0 23 0 60
+
+No Sales_R AdjSalesP/r PurR.CostC.PriceOn_HandDescription
+136 basco universal undercoat 2.00 800.00 1,200.00 0 0 4 0 6
+137 Basco value bermuda blue 1l 1.00 0.00 0.00 8 0 2 0 -5
+138 Basco value bermuda blue blue 4ltr 2.00 0.00 0.00 15 0 13 0 1
+139 Basco value black 0.00 950.00 950.00 0 0 0 0 0
+140 Basco value black 1ltr 12.00 0.00 0.00 0 0 22 2 30
+141 BASCO VALUE BLACK 4ltr 8.75 932.00 1,300.00 9 0 22 0 12
+142 Basco value caterpillar 1/4ltr 4.00 0.00 0.00 4 0 0 0 0
+143 Basco value caterpillar  4ltr 2.00 800.00 1,200.00 12 0 5 0 -5
+144 Basco value chocolate 1ltr 1.00 0.00 0.00 5 0 2 0 -2
+145 Basco value chocolate  4ltr 8.00 950.00 0.00 12 0 7 0 -2
+146 Basco value cream 1/4ltr 5.00 0.00 0.00 3 0 0 0 2
+147 Basco value cream 1ltr 1.00 0.00 0.00 0 0 0 0 1
+148 Basco value cream 4ltr 0.00 0.00 0.00 6 0 7 0 0
+149 Basco value cream 4ltr 0.00 0.00 0.00 1 0 5 0 1
+150 Basco value  deep blue 1 ltr 0.00 0.00 0.00 0 0 0 0 0
+151 Basco value deep blue 4ltr 22.00 950.00 0.00 33 0 7 0 -3
+152 Basco value deep blue 4ltr 0.00 0.00 0.00 0 0 0 0 0
+153 Basco value Floor paint red 0.5ltr 3.00 0.00 0.00 3 0 0 0 0
+154 basco value green 4l 0.00 950.00 1,200.00 0 0 0 0 0
+155 Basco value green 4ltr 3.00 0.00 0.00 3 0 1 1 0
+156 basco value grey oxide primer 1ltr 0.00 0.00 0.00 17 0 15 0 -2
+157 Basco value grey oxide primer 4ltr 10.00 950.00 1,200.00 30 0 18 0 -2
+158 Basco value matt black 1ltr 2.00 0.00 0.00 2 0 0 0 0
+159 Basco value matt black 4ltr 2.00 0.00 0.00 7 0 3 0 -1
+160 BASCO VALUE PG1 BASE 4LTR 20.00 950.00 0.00 24 0 4 0 0
+161 Basco value red oxide 1/4 ltr 1.00 0.00 0.00 4 0 3 0 0
+162 basco value red oxide 1ltr 9.00 280.00 0.00 12 0 6 0 3
+163 Basco value red oxide 4ltr 7.00 1,099.00 1,200.00 28 0 3 0 -18
+164 Basco value roof paint corn flower 4ltr30.00 1,100.00 1,500.00 64 0 30 0 1
+165 Basco value roof paint  green 4ltr 0.00 1,100.01 0.00 24 0 3 0 -21
+166 Basco value roof paint red 4ltr 4.00 1,000.00 0.00 5 0 9 0 7
+167 Basco value ruby red 1/4ltr 2.00 0.00 0.00 1 0 0 0 1
+168 Basco value Ruby red 4ltr 1.00 800.00 1,200.00 3 0 0 0 -2
+169 Basco value soft white 1/4ltr 4.00 0.00 0.00 4 0 0 0 0
+170 Basco value tango 06E51 0.5LTR 2.00 0.00 0.00 2 0 0 0 0
+171 Basco value tango 1/4ltr 2.00 0.00 0.00 0 0 3 0 5
+172 Basco value tango 4ltr 6.00 950.00 0.00 6 0 0 0 0
+173 Basco value tibet yellow 1/4ltr 3.00 0.00 0.00 6 0 2 0 -1
+174 Basco value Tibet yellow 4ltr 6.00 0.00 0.00 3 0 0 0 3
+175 Basco value true blue 1ltr 4.00 280.00 0.00 12 0 8 0 0
+176 Basco value twaweza safaricom 1/4ltr 4.00 0.00 0.00 4 0 0 0 0
+177 basco value undercoat 1ltr -13.00 0.00 0.00 0 0 2 0 -11
+178 Basco value undercoat white 4ltr 12.00 0.00 0.00 16 0 4 0 0
+179 Basco value white 0.5ltr 2.00 0.00 0.00 5 0 3 0 0
+180 Basco value white 1ltr 0.00 0.00 0.00 3 0 4 1 0
+181 Basco value white 4ltr 0.00 0.00 0.00 5 0 8 1 0
+
+No Sales_R AdjSalesP/r PurR.CostC.PriceOn_HandDescription
+182 Basco white spirit 1ltr 0.00 0.00 0.00 0 0 1 0 0
+183 Basin pillar tap -1.00 0.00 0.00 0 0 1 0 0
+184 Basin screw 0.00 0.00 0.00 5 0 7 0 0
+185 Basket Soap holder 0.00 0.00 0.00 0 0 0 0 0
+186 bathroom moment lock 5826 0.00 0.00 0.00 0 0 1 0 1
+187 bathroom moment lock 5868 1.00 0.00 0.00 0 0 1 0 2
+188 bathroom moment lock 5878 31.00 0.00 0.00 0 0 17 0 48
+189 bed bolts 0.50 50.00 0.00 105 0 106 1 0
+190 bend 2'' 0.00 0.00 0.00 2 0 2 0 0
+191 Bend 20mm -4.00 0.00 0.00 0 0 4 0 0
+192 Bend waste 11/2 90 metro 343.00 18.00 0.00 350 0 7 0 0
+193 Bend waste 3*45 210.00 18.00 130.00 210 0 0 0 0
+194 bend waste 3*90 128.00 65.00 130.00 140 0 12 0 0
+195 Bethel white spirit 1ltr 0.00 270.00 350.00 3 0 3 0 0
+196 BiB tap 1/2 8.00 280.00 450.00 71 0 63 0 0
+197 BIB TAP 1/2" LIRLEE 18.00 300.00 500.00 20 0 2 0 0
+198 BIB TAP 1/2'' PEGLAR 2.00 260.00 550.00 20 0 18 0 0
+199 BiB tap 3/4 9.00 480.00 650.00 3 0 5 0 11
+200 binding wire per mtr 11.00 0.00 0.00 2 0 6 0 15
+201 Binding wire roll 13.00 0.00 2,800.00 31 0 18 0 0
+202 Bit 12' 0.00 0.00 400.00 0 0 2 0 2
+203 Bit 8" -1.00 0.00 0.00 0 0 2 0 1
+204 Bitumen RC2 5ltr 11.00 0.00 0.00 3 0 7 0 13
+205 black bituminus 1ltr -2.00 0.00 900.00 3 0 8 0 0
+206 BLACK BOARD 0.00 0.00 4,500.00 0 0 1 0 0
+207 black oxide 1kg 4.00 0.00 0.00 0 0 2 0 5
+208 black pipe 1.00 0.00 0.00 6 0 5 0 0
+209 black pipe 2 1\2 1.00 0.00 0.00 6 0 5 0 0
+210 BLACK POLYTHENE PER METRE -1.00 0.00 0.00 0 0 1 0 0
+211 Black polythene per mtr 8.00 0.00 100.00 55 0 373 20 306
+212 Black polythene roll 11.00 1,150.00 1,800.00 34 0 34 1 10
+213 Black spirit stain per spoon 27.00 0.00 50.00 51 0 43 8 11
+214 black water 0.25ltr 0.00 0.00 0.00 0 0 1 0 1
+215 black water in spoons 17.00 0.00 0.00 20 0 3 0 0
+216 black wire 2.5mm single 0.00 5,680.00 8,000.00 0 0 0 0 0
+217 BLACK WIRE 4.0MM SINGLE 0.00 9,200.00 12,000.00 0 0 0 0 0
+218 bladder washers 0.00 0.00 0.00 3 0 3 0 0
+219 Block board 39.00 0.00 2,900.00 1 0 58 0 55
+220 BLOCK BOARD 26.00 0.00 2,700.00 0 0 29 0 55
+221 block board laminated 0.00 3,500.00 4,500.00 0 0 0 0 0
+222 BLOSSOM CLOSE COUPLE 8.00 9,200.00 13,500.00 0 0 5 0 13
+223 BLOWER AB6038 0.00 0.00 0.00 1 0 1 0 0
+224 Blue 4ltr -1.00 0.00 0.00 0 0 1 0 0
+225 BLUE GREY DIAMOND 0.00 100.00 0.00 0 0 0 0 0
+226 blue triangle 0.00 0.00 830.00 0 0 50 0 50
+227 Bora Allied turpentine 5ltr 1.00 0.00 0.00 0 0 0 0 1
+
+No Sales_R AdjSalesP/r PurR.CostC.PriceOn_HandDescription
+228 Bora allied white spirit 5ltr 0.00 0.00 0.00 1 0 1 0 0
+229 Boss connector 4*2' 27.00 0.00 150.00 0 0 2 0 28
+230 Boss white 100g -1.00 0.00 100.00 1 0 4 0 2
+231 Boss white 200gm 3.00 0.00 0.00 5 0 2 0 0
+232 Boss white 400gm 0.00 0.00 0.00 2 0 2 0 0
+233 Bottle flex 1.5 -1.00 225.00 350.00 0 0 1 0 0
+234 Bottle trap 1.25" 12.00 90.00 0.00 12 0 5 0 5
+235 BOTTLE TRAP KENPLASTIC  1.25'' -2.00 0.00 0.00 0 0 2 0 0
+236 BOTTLE TRAP KENPLASTIC 1.5 12.00 90.00 0.00 12 0 0 0 0
+237 BOTTLE TRAP VIEGA 1.25 66.00 0.00 0.00 0 0 14 0 80
+238 BOTTLE TRAP VIEGA 1.5 46.00 0.00 0.00 0 0 44 0 90
+239 BRAZIL SHOWER 6.00 2,450.00 3,500.00 6 0 0 0 0
+240 BRC A142 ROLL 1.00 27,999.00 32,000.00 2 0 1 0 0
+241 BRC in roll 1.00 0.00 0.00 1 0 0 0 0
+242 Broze Dura plast 0.00 2,100.00 3,000.00 0 0 0 0 0
+243 Brush 510 3'' 41.00 0.00 250.00 0 0 2 0 43
+244 BULB 49.00 0.00 0.00 0 0 1 0 50
+245 Bulb holder 24.00 130.00 0.00 8 0 4 0 20
+246 BULK HEAD INDIA 0.00 360.00 650.00 0 0 0 0 0
+247 Bulwark wall skimming filler 25kg 0.00 0.00 0.00 0 0 0 0 0
+248 burbed wire 0.00 0.00 0.00 1 0 2 1 0
+249 BUSHES 1/1/2'' -21.00 180.00 300.00 0 0 32 0 11
+250 Butterfly hinges 2''(pairs) 0.00 0.00 0.00 0 0 0 0 0
+251 Butterfly hinges 3'' (pairs) 0.00 0.00 0.00 0 0 0 0 0
+252 Butterfly hinges 4''(pairs) 49.00 0.00 0.00 14 0 18 0 50
+253 Butt hinges 2' 45.00 0.00 0.00 0 0 13 0 58
+254 Butt hinges 3'' -4.00 0.00 0.00 0 0 4 0 0
+255 Butt hinges 4'' -36.00 0.00 0.00 0 0 40 0 2
+256 Cable 2.5mm 105.00 180.00 0.00 10 0 5 0 100
+257 cable wire 1.5 71.00 0.00 0.00 6 0 35 0 100
+258 Calypso pipe 3/4 by 120ft 0.00 0.00 0.00 0 0 0 0 0
+259 cameo 4ltr 0.00 0.00 0.00 0 0 4 0 0
+260 Cartoon Tap 0.00 0.00 0.00 0 0 0 0 0
+261 caterpillar green 4ltr 0.00 0.00 0.00 0 0 1 0 0
+262 cedar scent -4.00 0.00 0.00 0 0 4 0 0
+263 CEILING BOARD 7MM 0.00 770.00 850.00 5 0 102 0 97
+264 CEILING BOARD 9MM 18.00 850.00 950.00 0 0 44 0 54
+265 ceilling board plain -8.00 750.00 950.00 0 0 8 0 0
+266 ceilling nails 74.50 180.00 250.00 75 0 3 0 0
+267 Cement blue triangle 31.00 800.00 850.00 40 0 218 1 208
+268 Cement in kg 1.00 0.00 30.00 60 0 190 8 103
+269 CHAIN 2.00 180.00 400.00 16 0 69 2 21
+270 CHAIR PINS PCS 49.00 20.00 30.00 0 0 1 0 50
+271 charcoal grey 4ltr 0.00 0.00 0.00 0 0 15 0 0
+272 Chicken wire 1/2 0.00 1,200.00 0.00 9 0 5 0 -4
+273 CHICKEN WIRE 3/4'*3FTS 0.00 920.00 1,500.00 8 0 6 2 -4
+
+No Sales_R AdjSalesP/r PurR.CostC.PriceOn_HandDescription
+274 Chicken wire 6ft 0.00 2,500.00 0.00 1 0 1 0 0
+275 Chicken wire in meters 4.50 0.00 0.00 0 0 22 0 26
+276 Chiesel 1/2 -1.00 0.00 0.00 0 0 1 0 0
+277 Chiesel 3/4 0.00 0.00 0.00 0 0 0 0 0
+278 Chipboard -32.50 0.00 0.00 0 0 54 0 0
+279 Chipboard screw 3.00 650.00 850.00 2 0 1 0 2
+280 chipboard screws 3'' 0.00 350.00 750.00 0 0 0 0 0
+281 CHIPBORD PCS 23.00 0.00 0.00 50 0 27 0 0
+282 Chisel 1/2 9.00 0.00 0.00 0 0 1 0 10
+283 chrisline thinner 1ltr 0.00 0.00 0.00 5 0 5 0 0
+284 CHRISLYNE HIGH GLOSS THINNER 
+5LTRS
+44.00 1,100.00 1,300.00 304 0 265 6 -11
+285 chrislyne n\c clear 4ltr 2.00 0.00 0.00 0 0 3 0 5
+286 Chrislyne nc sealer 4ltr 3.00 0.00 0.00 13 0 10 0 0
+287 chrislyne sanding sealer 4ltr 2.00 0.00 0.00 2 0 9 0 10
+288 CHRISYLNE SANDING SEALER 1L 7.00 600.00 850.00 6 0 5 0 6
+289 Chrome fitting cup 1'' 16.00 0.00 0.00 43 0 56 0 29
+290 Chrome fitting cup 3/4'' 59.00 0.00 0.00 16 0 32 0 75
+291 Chrome fitting through 1'' 48.00 0.00 0.00 0 0 6 0 54
+292 chrome flex 23.00 0.00 0.00 7 0 7 0 23
+293 Chrome holder 1'' 48.00 0.00 0.00 0 0 189 23 234
+294 Chrome holder 3/4'' 53.00 0.00 0.00 0 0 15 0 66
+295 CHROME MAGIC FLEX 1/1/2'' 53.00 200.00 350.00 36 0 28 1 44
+296 CHROME MAGIC FLEX 1/1/4'' 28.00 200.00 350.00 36 0 15 0 7
+297 chrome pipe 47.00 250.00 500.00 0 0 7 0 54
+298 Chrome pipe 1'' 22.50 330.00 550.00 85 0 99 6 30
+299 Chrome pipe 3/4'' 18.00 250.00 450.00 42 0 39 0 15
+300 chrome pipe end cup 79.00 0.00 0.00 0 0 1 0 80
+301 chrysline thinner 1 ltr 6.00 230.00 350.00 12 0 18 2 10
+302 Cinnamon gloss 1ltr 1.00 0.00 0.00 0 0 2 1 0
+303 CIRCULAR BALDE 4'' -2.00 400.00 550.00 0 0 2 0 0
+304 circular blade 7'' 7.00 0.00 0.00 5 0 9 0 11
+305 CIRCULAR SAW 1400W 0.00 5,616.00 8,500.00 5 0 6 0 1
+306 CIRCULAR SAW 18538 0.00 5,850.00 8,500.00 0 0 0 0 0
+307 Cistern fitting low/high level 17.00 0.00 0.00 0 0 0 0 17
+308 Cistern fittings 31.00 300.00 450.00 40 0 18 1 8
+309 cistern handle 1.00 0.00 0.00 2 0 1 0 0
+310 Cistern low level 11.00 0.00 0.00 0 0 0 0 11
+311 cistern pipe -2.00 0.00 0.00 0 0 2 0 0
+312 Cistern push button sino kenplastic 2.00 1,100.00 0.00 2 0 0 0 0
+313 CLAW HAMMER 81008 0.00 330.00 600.00 0 0 0 0 0
+314 CLAW HAMMER 81016 -1.00 420.00 800.00 0 0 1 0 0
+315 Claw hammer rubber handle 0.00 0.00 0.00 0 0 0 0 0
+316 Claw hammer steel 13.00 0.00 0.00 0 0 3 0 16
+317 Claw hammer top 100 4.00 316.80 0.00 6 0 2 0 0
+318 Claw hammer top 50 4.00 403.20 0.00 6 0 2 0 0
+319 clear vanish mahogany 0.00 0.00 0.00 0 0 8 3 0
+
+No Sales_R AdjSalesP/r PurR.CostC.PriceOn_HandDescription
+320 CLIPS 1'' -20.00 20.00 40.00 0 0 21 0 0
+321 CLIPS 2'' 44.00 10.00 20.00 0 0 29 1 70
+322 CLIPS 3'' 7.00 15.00 20.00 0 0 80 0 87
+323  Cloth rack 9.00 0.00 0.00 0 0 0 0 9
+324 COAT HANGER 4 HOOKS 1.00 450.00 650.00 15 0 14 0 0
+325 COAT HANGER 5 HOOKS 0.00 550.00 850.00 0 0 18 0 18
+326 coat hunger 4.00 0.00 0.00 4 0 8 0 8
+327 Cobra handle 0.00 0.00 0.00 0 0 0 0 0
+328 coffee tray in mtrs 17.50 150.00 300.00 10 0 21 0 28
+329 Coffee trays (rolls) 2.00 0.00 0.00 0 0 0 0 2
+330 colascote t3 20kg 2.00 6,600.00 0.00 2 0 0 0 0
+331 Collection box 18.00 550.00 900.00 10 0 16 0 24
+332 colourant EXT HP RED 6.00 4,459.30 0.00 6 0 0 0 0
+333 colourant High S yellow 2.00 3,214.68 0.00 2 0 0 0 0
+334 Colourant HT Green 8.67 1,884.21 0.00 9 0 0 0 0
+335 colourant int yellow AXX 2.00 1,928.81 0.00 2 0 0 0 0
+336 colourant organic yellow -0.20 0.00 0.00 0 0 0 0 0
+337 colourant phithalo blue 6.00 1,030.44 0.00 6 0 0 0 0
+338 colourant phithalo green 6.00 1,114.83 0.00 6 0 0 0 0
+339 colourant raw umber 19.99 1,340.00 0.00 20 0 0 0 0
+340 Colourant white kx 12.00 1,410.18 0.00 12 0 0 0 0
+341 COMBINATION PLIERS 8" 08208 10.00 330.00 500.00 0 0 1 0 11
+342 COMBINATION SPANNER SET 2.00 1,008.00 1,700.00 2 0 0 0 0
+343 COMBINATION SPANNER   SET 10880.00 1,050.00 1,300.00 0 0 0 0 0
+344 compact brushless cordless impact drill 
+55nm
+2.00 6,336.00 0.00 2 0 0 0 0
+345 Concrete floor paint accent base 1ltr 1.00 0.00 0.00 0 0 3 0 2
+346 Conduit 3.00 0.00 0.00 0 0 12 0 15
+347 CONDUIT 32MM -6.00 200.00 250.00 1 0 8 0 1
+348 CONDUIT BEND 32MM -3.00 20.00 40.00 1 0 4 0 0
+349 Conduit pipe 20mm 18.00 70.00 0.00 13 0 58 5 58
+350 Conduit pipe 25mm 12.00 130.00 0.00 0 0 0 0 12
+351 CONTA GLUE 1000ML 13.00 925.00 1,200.00 65 0 68 1 18
+352 CONTA GLUE 20LTR 1.00 11,274.00 15,000.00 0 0 1 0 2
+353 CONTA GLUE 250ML 8.00 260.00 350.00 24 0 14 0 -2
+354 CONTA GLUE 4L 5.00 3,145.00 3,500.00 40 0 32 9 -12
+355 CONTA GLUE 500ML 2.00 455.00 550.00 2 0 16 1 15
+356 COOKER CONNECTOR 17.00 250.00 500.00 17 0 0 0 0
+357 coral pink 4ltr 0.00 2,200.00 0.00 0 0 1 0 0
+358 CORDLESS BLOWER 2.00 3,360.00 0.00 3 0 0 0 -1
+359 CORDLESS BLOWER 20781 1.00 3,500.00 5,500.00 2 0 1 0 0
+360 Cordless Drill 12206 12v -1.00 0.00 5,500.00 2 0 4 0 0
+361 CORDLESS DRILL 12206 12V 0.00 2,200.00 3,500.00 0 0 2 0 2
+362 CORDLESS DRILL 12428 12V 0.00 2,200.00 3,500.00 0 0 0 0 0
+363 cordless grass 20v 1.00 0.00 0.00 0 0 0 0 1
+364 CORDLESS IMPACT DRILL 55NM 20558 
+20V
+0.00 6,600.00 9,500.00 0 0 0 0 0
+
+No Sales_R AdjSalesP/r PurR.CostC.PriceOn_HandDescription
+365 CORDLESS LI-ION SPRAY GUN 1.00 4,944.00 0.00 1 0 0 0 0
+366 CORDLESS SPRAY GUN 20042 20V 0.00 5,150.00 7,500.00 0 0 0 0 0
+367 Corner basin 5.00 1,050.00 0.00 10 0 6 1 0
+368 corner beads 40.00 150.00 250.00 0 0 40 0 80
+369 corner strips 5.00 120.00 250.00 30 0 25 0 0
+370 CORNER TAPE 9.00 700.00 1,300.00 15 0 27 2 17
+371 CORNICE TIMBER -500.00 10.00 20.00 0 0 501 0 0
+372 Coupler 20mm 96.00 0.00 0.00 0 0 4 0 100
+373 COUPLIER 32MM 95.00 20.00 40.00 0 0 5 0 100
+374 COVERMATT 20L -2.00 3,500.00 4,800.00 1 0 3 0 0
+375 COVERMATT CREAM 1LTR 1.00 280.00 400.00 0 0 8 1 5
+376 Cown wood master multipurpose clear 
+varnish gloss 1ltr
+134.00 1,805.00 0.00 142 0 8 0 0
+377 C.P mixer tap 0.00 0.00 0.00 0 0 0 0 0
+378 C.P pillar tap 0.00 0.00 0.00 0 0 0 0 0
+379 cravy turn 1ltr -1.00 0.00 0.00 0 0 1 0 0
+380 Crown 2 pack epoxy hardener 1 ltr 3.00 0.00 0.00 0 0 8 2 1
+381 Crown 2 pack polyutherane varnish 1 ltr1.00 0.00 0.00 19 0 13 0 -19
+382 Crown acrylic sealer 4lt 14.00 1,763.61 0.00 24 0 14 1 3
+383 Crown base 1ltr 0.00 0.00 0.00 0 0 0 0 0
+384 CROWN BITMINIOUS 4LTR 1.00 0.00 2,100.00 1 0 2 0 2
+385 Crown black bituminous 4lt 0.00 0.00 0.00 4 0 5 0 1
+386 crown black board paint 4ltr 0.00 2,450.00 3,500.00 1 0 3 0 2
+387 CROWN CANDY FLOSS 4LTRS 0.00 2,500.00 2,800.00 0 0 0 0 0
+388 Crown chinchilia ambiance 4ltr -1.00 0.00 0.00 0 0 1 0 0
+389  CROWN CLEAR VANISH 4LTR 0.00 2,690.00 2,800.00 75 0 75 0 0
+390 Crown clear varnish 1ltr 0.00 0.00 0.00 1 0 13 1 6
+391 CROWN COLORANT B 11.00 0.00 0.00 0 0 1 0 12
+392 CROWN COLORANT KX 12.00 1,408.00 2,500.00 12 0 0 0 0
+393 CROWN COLORANT L 0.00 1,029.00 1,500.00 0 0 5 0 0
+394 CROWN COLORANT R 6.00 2,284.00 3,000.00 6 0 0 0 0
+395 CROWN COLORANT US 0.00 3,700.00 4,000.00 1 0 1 0 0
+396 CROWN COLORANT ZS 6.00 2,516.00 3,000.00 7 0 1 0 0
+397 Crown colourant black 60.00 929.00 0.00 60 0 0 0 0
+398 Crown colourant Black 1ltr 23.00 929.00 0.00 24 0 1 0 0
+399 Crown colourant black -B 0.00 987.00 1,100.00 0 0 0 0 0
+400 Crown concrete floor paint deep base 4lt2.00 0.00 0.00 3 0 0 0 -1
+401 Crown concrete floor paint pastel  base 4lt1.00 0.00 0.00 4 0 0 0 -3
+402 Crown concrete floor painyt red oxide 1ltr1.00 0.00 0.00 0 0 4 0 0
+403 CROWN COVERMATT CREAM 20L 56.00 3,608.00 4,000.00 65 0 47 1 18
+404 CROWN COVERMATT CREAM 4L 37.00 795.00 1,200.00 42 0 31 0 23
+405 CROWN COVERMATT SOFT WHITE 
+20L
+111.00 3,608.00 4,000.00 56 0 48 1 90
+406 CROWN COVERMATT soft white 4l 44.00 795.00 1,200.00 43 0 25 0 26
+407 Crown covermatt white 1ltr 7.50 0.00 350.00 5 0 20 0 17
+408 CROWN COVERMATT WHITE 20L 93.00 3,608.00 4,000.00 350 0 350 23 70
+409 CROWN COVERMATT WHITE 4L 39.00 795.00 1,200.00 182 0 192 5 48
+
+No Sales_R AdjSalesP/r PurR.CostC.PriceOn_HandDescription
+410 CROWN DAMP PROTEK 5KG 18.00 3,158.47 4,500.00 41 0 25 4 -2
+411 crown du colourant yellow oxode c 21.00 1,665.00 1,800.00 22 0 2 1 0
+412 crown floor paint 1l 0.00 0.00 0.00 0 0 0 0 0
+413 crown floor paint accent -2.00 950.00 1,200.00 0 0 2 0 0
+414 CROWN FLOOR PAINT ACCENT 4L 15.00 2,222.00 3,200.00 25 0 6 1 -5
+415 Crown floor paint epoxy 4 ltr 1.00 0.00 0.00 0 0 0 0 1
+416 crown floor paint epoxy red oxide 4olltr1.00 7,100.00 8,500.00 1 0 0 0 0
+417 CROWN FLOOR PAINT RED 4LTR -3.00 2,472.05 0.00 0 0 6 0 2
+418 Crown floor paint red oxide 1ltr 13.00 1,760.00 0.00 14 0 2 0 0
+419 CROWN METALLICA CO[[ER 1LTR 22.00 1,700.00 0.00 22 0 0 0 0
+420 CROWN MORDANT SOLUTION 5 0.00 2,600.00 3,200.00 3 0 27 3 2
+421 Crown Parquet adhesive 20kg 6.00 6,741.33 0.00 6 0 0 0 0
+422 Crown penetrating primer 4ltr 4.00 0.00 0.00 2 0 0 0 2
+423 Crown permaplast accent base 1ltr 29.00 564.00 0.00 38 0 1 0 -8
+424 Crown permaplast Accent base 20ltr 1.00 8,892.06 0.00 2 0 0 0 -1
+425 Crown Permaplast pastel 20ltrs 2.00 10,100.00 13,500.00 26 0 38 0 4
+426 Crown permaplast  pastel base 1ltr 689.00 0.00 0.00 693 0 4 0 0
+427 Crown Polyurethane clear 1ltr 11.00 728.48 0.00 28 0 9 0 -5
+428 Crown Polyurethane high gloss 4l 0.00 0.00 0.00 0 0 13 0 13
+429 Crown polyurethane wood seal 4ltr 2.00 0.00 0.00 3 0 6 3 2
+430 CROWN RAIN PROTEK ACCENT 4L 5.00 2,468.00 3,200.00 25 0 2 1 -19
+431 CROWN RAIN PROTEK WHITE 4L 1.00 2,479.00 3,800.00 12 0 18 2 5
+432 Crown redoxide 4l 0.00 0.00 0.00 0 0 0 0 0
+433 Crown roadline paint acrylic slate grey 4ltr1.00 0.00 0.00 1 0 0 0 0
+434 Crown roadline paint black 4lt 6.00 3,541.00 4,000.00 4 0 0 0 2
+435 Crown roadline paint yellow 4l 5.00 3,541.25 4,000.00 5 0 2 0 2
+436 Crown roadline thinner 5ltr 1.00 0.00 0.00 0 0 0 0 1
+437 CROWN ROADLINE WHITE 4L 5.00 4,002.00 4,500.00 5 0 4 0 4
+438 crown road marking black 4ltr 0.00 0.00 0.00 0 0 0 0 0
+439 crown road marking yellow 4ltr 1.00 0.00 0.00 0 0 0 0 1
+440 Crown rock master 25kg 8.00 0.00 0.00 0 0 10 0 18
+441 Crown ruff and tuff 2mm 30kg 15.00 3,707.70 4,200.00 22 0 84 0 75
+442 Crown ruff and tuff normal 30kg 1.00 3,850.00 4,200.00 1 0 0 0 0
+443 CROWN SANDING SEALER 1L 9.00 533.00 950.00 6 0 11 0 14
+444 Crown sanding sealer 4l 32.00 1,854.60 0.00 28 0 14 0 18
+445 Crown school board paint 4lt 4.00 2,853.00 3,300.00 6 0 3 0 0
+446 CROWN SILICONE ACCENT 1L 41.00 780.00 1,000.00 12 0 9 4 34
+447 CROWN SILICONE ACCENT 20L 0.00 0.00 0.00 0 0 0 0 0
+448 CROWN SILICONE ACCENT 4L 19.00 2,183.00 3,000.00 24 0 6 0 0
+449 CROWN SILICONE DEEP 1L 0.00 2,550.00 3,000.00 0 0 0 0 0
+450 CROWN SILICONE DEEP 20L 24.00 13,500.00 15,600.00 14 0 8 0 18
+451 CROWN SILICONE DEEP 4L 58.00 2,800.00 3,200.00 26 0 2 0 34
+452 CROWN SILICONE PASTEL 1L 0.00 0.00 0.00 0 0 1 0 0
+453 CROWN SILICONE  PASTEL 20L 38.00 12,500.00 16,500.00 23 0 10 0 25
+454 CROWN SILICONE PASTEL 4L 22.00 2,599.00 3,200.00 27 0 11 0 6
+455 Crown silicon ultragurd deep base 4ltrs0.00 0.00 0.00 0 0 0 0 0
+
+No Sales_R AdjSalesP/r PurR.CostC.PriceOn_HandDescription
+456 CROWN SILK ACCENT 1L 10.00 650.00 1,000.00 16 0 12 0 6
+457 CROWN SILK ACCENT 20L 26.00 10,500.00 12,300.00 2 0 6 1 25
+458 CROWN SILK ACCENT 4L 42.00 2,300.00 3,000.00 24 0 53 15 56
+459 CROWN SILK DEEP 1L 103.00 840.00 1,000.00 60 0 7 0 50
+460 CROWN SILK DEEP 20L 48.00 12,300.00 14,500.00 0 0 4 0 50
+461 CROWN SILK DEEP 4L 31.00 1,875.00 3,000.00 57 0 32 3 3
+462 CROWN SILK PASTEL 1L 41.00 700.00 1,000.00 48 0 25 1 17
+463 CROWN SILK PASTEL 20L 46.00 11,663.00 15,000.00 3 0 14 0 57
+464 CROWN SILK PASTEL 4L 30.80 2,345.00 3,000.00 128 0 74 0 -25
+465 Crown std thinner 5ltr 0.00 0.00 0.00 4 0 4 0 0
+466 crown stronghold adhesive 1kg 0.00 0.00 0.00 0 0 0 0 0
+467 Crown stronghold parquel adhesive 1kg1.00 455.00 950.00 13 0 2 0 -10
+468 CROWN SUPERGLOSS ACCENT 4L46.00 2,257.00 3,000.00 98 0 48 0 0
+469 CROWN SUPERGLOSS DEEP 1L 1.00 811.00 1,000.00 7 0 10 0 4
+470 CROWN SUPERGLOSS PASTEL 1L 18.00 721.00 1,000.00 32 0 17 0 3
+471 CROWN SUPERGLOSS PASTEL 4L 73.28 2,605.00 3,000.00 91 0 15 0 1
+472 crown tango 1ltr 0.00 0.00 0.00 0 0 1 0 0
+473 Crown thinner for epoxy paint 5l 2.00 3,150.00 4,000.00 1 0 0 0 1
+474 CROWN THINNER TWO PACK 
+VARNISH 5L
+16.00 3,128.00 3,500.00 29 0 26 0 13
+475 crown tile adhesive 1ltr 1.00 415.00 900.00 1 0 1 1 0
+476 CROWN TILE ADHESIVE 25KG 0.00 0.00 700.00 0 0 3 0 3
+477 Crown timbermaster redwood 1 ltr 1.00 0.00 0.00 6 0 14 0 -3
+478 CROWN TRANSEAL 20L 15.00 9,280.00 10,500.00 18 0 16 0 13
+479 Crown transeal 4ltr 10.00 1,876.00 2,200.00 75 0 165 17 85
+480 CROWN TWO PACK CLEAR 4L 6.00 6,124.16 6,500.00 37 0 31 0 0
+481 Crown two pack clear varnish 4ltr 5.00 0.00 0.00 9 0 9 0 5
+482 Crown two pack Epoxy paint grey 4ltr 1.00 5,772.90 0.00 1 0 0 0 0
+483 Crown two pack pu finish matt 4ltr 8.00 0.00 0.00 0 0 0 0 8
+484 Crown two  pack PU varnish hardener 0.00 0.00 0.00 0 0 0 0 0
+485 Crown two pack PU Varnish hardener 1ltr4.00 0.00 0.00 6 0 2 1 -1
+486 Crown two pack thinner 5lt 5.00 0.00 0.00 20 0 22 0 7
+487 Crown ultraguard black 4ltr 2.00 0.00 0.00 6 0 6 0 2
+488 Crown ultraguard brilliant white 20ltr 1.00 0.00 0.00 1 0 1 0 1
+489 Crown ultraguard brilliant white 4ltr 99.00 2,500.00 3,200.00 6 0 11 1 103
+490 crown ultraguard dove grey 4ltrs 0.00 0.00 0.00 1 0 1 0 0
+491 Crown ultraguard Pastel base 4ltr 0.00 0.00 0.00 0 0 0 0 0
+492 Crown ultraguard slate grey 4ltr 6.00 0.00 0.00 0 0 6 0 9
+493 Crown ultraguard soft white 4ltr 1.00 0.00 0.00 1 0 1 0 1
+494 CROWN UNDERCOAT WHITE 20LTR0.00 0.00 0.00 0 0 2 0 0
+495 Crown universal undercoat white 4lt 2.00 2,250.00 0.00 18 0 26 1 8
+496 Crown varnish mahogany 4ltr 4.00 1,759.49 0.00 19 0 6 0 7
+497 Crown varnish stain mahogany 4ltr 7.00 2,800.00 3,200.00 0 0 0 0 7
+498 Crown vesta metal grey 4ltr 2.00 0.00 1,200.00 1 0 2 0 3
+499 CROWN VINLY MATT ACCENT 1L 0.00 570.00 1,000.00 1 0 1 0 0
+500 Crown vinyl mat accent base 1ltr 31.00 570.00 0.00 12 0 1 0 20
+501 Crown vinyl mat deep base 1ltr 20.00 0.00 0.00 0 0 0 0 20
+
+No Sales_R AdjSalesP/r PurR.CostC.PriceOn_HandDescription
+502 Crown vinyl mat deep base 4ltr 27.00 1,860.00 0.00 19 0 5 0 13
+503 Crown vinyl mat pastel base 1ltr 20.00 0.00 0.00 0 0 0 0 20
+504 Crown vinyl mat pastel base 4ltr 28.00 1,986.00 0.00 38 0 9 0 0
+505 Crown vinyl matt accent base 4ltr 34.00 1,764.00 2,500.00 36 0 9 0 7
+506 Crown Vinyl matt brilliant white 20ltr 15.00 0.00 0.00 2 0 9 0 20
+507 Crown vinyl matt brilliant white 4ltr 10.00 0.00 2,500.00 11 0 1 0 0
+508 Crown vinylmatt deep base 1ltr 36.00 655.73 0.00 36 0 0 0 0
+509 Crown Vinylmatt luxury white 20ltr 18.00 10,926.00 12,500.00 7 0 10 1 20
+510 CROWN VINYL SILK EMULSION 
+PASTEL BASE 20L
+42.00 11,786.87 12,500.00 23 0 2 0 21
+511 Crown Wallplast 143.00 1,052.05 1,200.00 541 0 983 71 125
+512 Crown wall plast pack 1kg 0.00 120.00 150.00 3 0 3 0 0
+513 Crown white spirit 1ltr 1.00 0.00 0.00 5 0 4 0 0
+514 Crown white spirit 5ltr 0.00 0.00 1,700.00 12 0 27 1 14
+515 Crown wood finisher light oak 4l 1.00 0.00 0.00 1 0 0 0 0
+516 Crown wood finish mahogany [varnish] 1lt3.00 0.00 0.00 19 0 16 0 0
+517 CROWN WOOD MASTER MAHOGANY 
+4L
+6.00 1,813.00 2,500.00 8 0 7 5 0
+518 crown wood master mahogany varnish16.00 1,820.00 0.00 24 0 6 0 -2
+519 CROWN WOOD MULTIPURPOSE 
+CLEAR 1L
+25.00 539.00 950.00 36 0 11 0 0
+520 CROWN WOOD MULTIPURPOSE 
+CLEAR 4L
+33.00 2,100.00 3,500.00 121 0 89 0 1
+521 CROWN WOOD STAIN REDWOOD 1L1.00 754.00 1,200.00 0 0 0 0 1
+522 Crown yellow road marking 1ltr -2.00 0.00 0.00 0 0 2 0 0
+523 Crystal filler 25kg 4.00 650.00 0.00 218 0 286 0 52
+524 Crystal premium putty black - 40kg 2.00 1,800.00 2,800.00 2 0 0 0 0
+525 crystal tile adhesive 25 kg 95.00 360.00 600.00 159 0 85 0 20
+526 Crystal tile grout 3.00 0.00 100.00 0 0 0 0 3
+527 Curtain holder 9.00 60.00 100.00 200 0 201 0 10
+528 CURTAIN ROD 1M 0.00 720.00 900.00 0 0 0 0 0
+529 Curtain rod anti brass 1m 0.00 0.00 0.00 0 0 0 0 0
+530 CURTAIN ROD ANTI BRASS 3M 0.00 1,350.00 1,550.00 0 0 0 0 0
+531 CURTAIN ROD ANTI COPPER 3M 0.00 1,350.00 1,550.00 0 0 0 0 0
+532 Curtain rod Black 1m 0.00 0.00 0.00 0 0 0 0 0
+533 Curtain rod black 2m -2.00 0.00 0.00 0 0 2 0 0
+534 CURTAIN ROD BLACK 3M 3.00 1,350.00 1,550.00 3 0 3 0 0
+535 CURTAIN ROD BLACK 4M 0.00 1,750.00 1,900.00 0 0 0 0 0
+536 CURTAIN ROD CAP 1'' 50.00 40.00 100.00 0 0 0 0 50
+537 Curtain rod gold 1mtr 1.00 0.00 0.00 8 0 17 0 10
+538 Curtain rod gold 2m 0.00 0.00 0.00 18 0 48 0 30
+539 CURTAIN ROD GOLD 3M 13.00 1,350.00 1,550.00 0 0 10 0 23
+540 Curtain rod silver 1m -1.00 0.00 0.00 0 0 1 0 0
+541 curtain rod silver 2m 2.00 0.00 0.00 6 0 11 2 0
+542 CURTAIN ROD SILVER 3M 0.00 1,350.00 1,550.00 0 0 5 1 3
+543 CURTAIN ROD SILVER 4M 0.00 1,750.00 1,900.00 0 0 0 0 0
+544 CUT RESISTANCE GLOVES 4.00 326.40 0.00 5 0 1 0 0
+545 CUT RESISTANCE GLOVES  HGCGO20.00 340.00 550.00 0 0 0 0 0
+546 CUTTING DISC 9'' 13.00 130.00 200.00 0 0 9 0 22
+
+No Sales_R AdjSalesP/r PurR.CostC.PriceOn_HandDescription
+547 d  12 -3.00 1,180.00 1,500.00 0 0 3 0 0
+548 damp protek 1ltr 7.00 800.00 1,300.00 12 0 5 0 0
+549 damsteal -1.00 0.00 0.00 0 0 1 0 0
+550 Damsted 4ltr 0.00 0.00 0.00 0 0 0 0 0
+551 dark oal 1ltr 0.00 0.00 0.00 0 0 0 0 0
+552 Day one 5660 gloss 4ltr 0.00 2,593.80 0.00 0 0 1 0 0
+553 DHAHABU 4LTR 0.00 0.00 0.00 0 0 2 0 0
+554 DIAMOND DISC 7'' 0.00 0.00 0.00 1 0 1 0 0
+555 Doffed handle  gold small -4.00 0.00 0.00 0 0 4 0 0
+556 Dog chain big 0.00 0.00 0.00 0 0 0 0 0
+557 Dog chain small 10.00 0.00 0.00 0 0 3 0 13
+558 Door closer 0.00 0.00 0.00 0 0 1 0 0
+559 Door frame -1.00 0.00 0.00 0 0 1 0 0
+560 Door lock ( 2 lever) Moment lock red 009 
+GP
+30.00 800.00 1,800.00 30 0 0 0 0
+561 door pull 0.00 0.00 0.00 6 0 6 0 0
+562 Door stoppers -8.00 0.00 0.00 0 0 17 0 0
+563 Double sink mixer spout 4.00 0.00 0.00 5 0 1 0 0
+564 DOUBLE SOCKET 18.00 0.00 0.00 0 0 4 2 20
+565 dove grey 0.00 0.00 0.00 0 0 6 3 0
+566 dove grey dura plast 20 ltr -2.00 0.00 0.00 0 0 2 0 0
+567 DOWNLIGHTER LED PANEL 6W 0.00 250.00 500.00 0 0 0 0 0
+568 DP1 1LTR 0.00 0.00 0.00 0 0 0 0 0
+569 DP1 20LTR 44.00 0.00 0.00 0 0 11 0 55
+570 DP1 4LTR 0.00 0.00 0.00 0 0 1 0 1
+571 DP3 1LTR 52.00 545.22 0.00 14 0 6 0 50
+572 DP3 20LTR 8.00 10,510.00 14,200.00 17 0 6 0 -3
+573 DP3 4LTR 0.00 2,135.00 3,200.00 50 0 20 5 9
+574 DPYLW 1LTR 10.00 760.00 0.00 1 0 2 0 11
+575 DPYLW 20LTR 5.00 14,540.00 0.00 0 0 0 0 5
+576 DPYLW 4LTR 58.00 2,910.00 0.00 8 0 1 0 51
+577 DPYOX 1LTR 1.00 670.00 0.00 13 0 1 0 -10
+578 DPYOX 2OLTR 54.00 12,680.00 0.00 0 0 0 0 55
+579 dragon board -25.00 0.00 0.00 0 0 55 5 0
+580 DRAWER HANDLE SILVERR -157.00 55.00 100.00 1 0 158 0 0
+581 DRAWER HANDLE S/S 1.00 30.00 50.00 0 0 11 0 10
+582 DRAWER RAIL 10'' 12.00 200.00 230.00 0 0 10 2 20
+583 DRAWER RAIL 12'' 10.00 200.00 250.00 60 0 54 4 0
+584 DRAWER RAIL 14'' 4.00 230.00 300.00 109 0 29 0 -46
+585 DRAWER RAIL 16'' 18.00 265.00 350.00 75 0 58 0 31
+586 DRAWER RAIL 18'' 43.00 285.00 400.00 126 0 177 36 92
+587 DRAWER RAIL 20'' 39.00 300.00 450.00 61 0 25 8 -5
+588 DRAWER XIABOSHI 49.00 60.00 100.00 10 0 17 0 56
+589 DR FIX IT 101 1KG 0.00 0.00 0.00 7 0 4 0 -3
+590 DR FIX IT 302 1KG 1.00 0.00 0.00 4 0 1 0 -2
+591 Dr fixit fast flex 12kg -3.00 4,503.00 6,000.00 1 0 4 0 0
+592 Dr fixit fast flex 48kg 0.00 13,755.00 16,650.00 1 0 1 0 0
+
+No Sales_R AdjSalesP/r PurR.CostC.PriceOn_HandDescription
+593 DR FIX IT LW+ 1L 0.00 331.00 650.00 0 0 1 0 0
+594 DR FIX IT SUPER LATEX 1L 17.00 836.00 0.00 15 0 19 3 18
+595 DR FIX IT SUPER LATEX 5KG 8.00 2,779.00 3,500.00 2 0 5 0 11
+596 DR.Fixit sure seal 1kg 0.00 0.00 0.00 0 0 0 0 0
+597 Dr fixit water proof 10.50 0.00 0.00 5 0 17 6 16
+598 DRILL BIT 9MM 0.00 0.00 0.00 0 0 1 0 1
+599 dropper -1.00 0.00 0.00 0 0 1 0 0
+600 DRY DIAMOND DISC 111523 (4.5) 4.00 300.00 750.00 1 0 9 1 11
+601 DU ACRYLLIC SEALER 4 LT 29.00 1,660.00 2,200.00 36 0 7 0 0
+602 DU floor paint clear base 4ltr 40.00 1,620.00 2,100.00 40 0 0 0 0
+603 Duke Brush 6'' 37.00 0.00 0.00 1 0 1 0 37
+604 Dura Aqua glow soot 4ltrs 0.00 2,557.00 3,500.00 1 0 1 0 0
+605 DURABOND PU FORM ULTRA 750ML33.00 754.00 2,000.00 33 0 0 0 0
+606 Duracoat Ahadi 4ltr 1.00 0.00 0.00 0 0 4 0 5
+607 Duracoat Aquagloss ultima white 4ltr 15.00 2,500.00 0.00 16 0 16 0 15
+608 Duracoat Beetle green 4ltr -1.00 0.00 2,900.00 0 0 1 0 0
+609 Duracoat Bermuda blue super gloss 1ltr0.00 0.00 0.00 0 0 6 0 0
+610 Duracoat bituminous black 4ltr 1.00 1,699.79 0.00 26 0 19 1 -7
+611 duracoat bituminus black 1ltr 0.00 0.00 0.00 0 0 0 0 0
+612 Duracoat bitumin water 1ltr 18.00 424.95 0.00 18 0 0 0 0
+613 duracoat black 4ltr 0.00 0.00 0.00 0 0 1 0 1
+614 duracoat black board 4ltr 0.00 0.00 0.00 0 0 0 0 0
+615 duracoat brush 6'' 2.00 0.00 0.00 0 0 0 0 2
+616 duracoat clear matt finish 0.00 0.00 0.00 0 0 3 0 3
+617 Duracoat DFP5 Floor paint 4ltr 25.00 1,620.00 3,500.00 38 0 27 0 13
+618 Duracoat durabond 1kg 0.00 0.00 0.00 0 0 0 0 0
+619 Duracoat durabond 500g 0.00 0.00 0.00 0 0 0 0 0
+620 Duracoat Durabond(poer gip) 4kg 0.00 0.00 0.00 0 0 0 0 0
+621 Duracoat egg shell 4ltr 0.00 0.00 0.00 0 0 1 0 1
+622 Duracoat epoxy hardener 1 ltr 1.00 0.00 0.00 1 0 0 0 0
+623 Duracoat matt black 4ltr 72.00 0.00 0.00 2 0 8 0 78
+624 duracoat permaplastic parquet tile glue 
+1ltr
+1.00 0.00 0.00 2 0 1 0 0
+625 Duracoat polyurethane varnish 1l 0.00 0.00 0.00 0 0 1 0 0
+626 Duracoat roadline whie 4ltr 3.00 0.00 0.00 1 0 1 0 3
+627 Duracoat Road marking black 1ltr 0.00 894.00 0.00 2 0 2 0 0
+628 Duracoat road marking white 1ltr 3.00 894.00 0.00 3 0 0 0 0
+629 Duracoat road marking white 4ltr 2.00 3,398.00 3,800.00 7 0 5 0 0
+630 Duracoat Road marking yellow 4ltr 1.00 3,398.00 4,500.00 3 0 1 0 -1
+631 Duracoat roof paint green 4ltr 10.00 1,100.00 0.00 12 0 2 0 0
+632 Duracoat roof tech maroon 4ltr 12.00 3,200.00 3,500.00 4 0 28 0 10
+633 Duracoat SE1 1LTR 0.00 840.00 0.00 0 0 2 0 2
+634 Duracoat SE2 1LTR 0.00 0.00 0.00 0 0 5 0 5
+635 Duracoat SE2 20LTR 0.00 12,427.08 0.00 6 0 21 2 13
+636 Duracoat SE3 1LTR 0.00 0.00 0.00 0 0 0 0 0
+637 Duracoat SE3 20LTR 5.00 12,110.00 15,500.00 5 0 3 0 7
+638 Duracoat SE4 1LTR -2.00 0.00 0.00 0 0 2 0 0
+
+No Sales_R AdjSalesP/r PurR.CostC.PriceOn_HandDescription
+639 Duracoat SE4 20LTR 4.00 0.00 0.00 0 0 0 0 4
+640 Duracoat SE5 1LTR -1.00 0.00 0.00 0 0 1 0 0
+641 Duracoat SE5 20LTR 2.00 0.00 0.00 4 0 2 0 0
+642 Duracoat SE6 1LTR 0.00 0.00 0.00 0 0 0 0 0
+643 Duracoat SEYLW 1LTR 0.00 0.00 0.00 0 0 0 0 0
+644 Duracoat SE YLW 20LTR 0.00 0.00 0.00 0 0 0 0 0
+645 Duracoat SEYLW 4LTR 18.00 0.00 0.00 4 0 2 0 16
+646 Duracoat SEYOX 1LTR 0.00 0.00 0.00 0 0 0 0 0
+647 Duracoat SE YOX 20LTR 0.00 0.00 0.00 0 0 0 0 0
+648 Duracoat SEYOX 4LTR 1.00 0.00 0.00 2 0 3 0 2
+649 Duracoat sil beige essence 4ltr 0.00 0.00 0.00 0 0 0 0 0
+650 Duracoat silver aluminium 4ltr 0.00 1,499.88 0.00 4 0 4 0 0
+651 Duracoat skimcoat 25kg 45.00 800.00 1,300.00 376 0 741 52 342
+652 duracoat skimcoat per kg 0.00 0.00 100.00 1 0 60 5 54
+653 Duracoat soap stream 4ltr 0.00 1,182.15 0.00 0 0 1 0 0
+654 Duracoat supergross brilliant white  4ltrs0.00 2,500.00 2,800.00 0 0 0 0 0
+655 Duracoat two pack cleaner 5ltr 0.00 0.00 0.00 0 0 0 0 0
+656 Duracoat ultima AG1 4 ltr 58.00 0.00 0.00 0 0 6 1 63
+657 Duracoat ultima oldsoul 4ltr -2.00 0.00 0.00 0 0 2 0 0
+658 Duracoat ultima peach 4ltr -1.00 0.00 0.00 0 0 1 0 0
+659 Duracoat ultraguard brilliant white 4ltr 0.00 0.00 2,900.00 0 0 3 0 0
+660 Duracoat undercoat emulsion white 4ltr1.00 0.00 0.00 0 0 0 0 1
+661 Duracoat Undercoat white 1ltr -2.00 0.00 0.00 1 0 3 0 0
+662 Duracoat Undercoat white 20ltr 8.00 0.00 0.00 9 0 1 0 0
+663 Duracoat Undercoat white 4ltr 5.00 0.00 0.00 5 0 4 4 0
+664 duracoat universal undercoat 4ltr 10.00 2,012.50 0.00 40 0 48 1 17
+665 Duracoat vinylmatt black 1ltr 0.00 0.00 950.00 5 0 5 0 0
+666 Duracoat vinylmatt black 4ltr 40.00 0.00 0.00 1 0 22 0 56
+667 Dura coat vinyl matt brilliant white 20ltrs0.00 10,000.00 11,800.00 0 0 0 0 0
+668 Duracoat vinylmatt catalan 1ltr -1.00 0.00 950.00 1 0 2 0 0
+669 Duracoat Vinylmatt dove grey 1ltr 0.00 0.00 0.00 0 0 1 0 0
+670 Duracoat Vinylmatt ginger brown 4ltr -1.00 0.00 0.00 0 0 1 0 0
+671 Duracoat Vinylmatt masai red 1ltr 100.00 0.00 0.00 0 0 1 0 100
+672 duracoat vinylmatt peach 20ltr -1.00 0.00 14,500.00 0 0 1 0 0
+673 Duracoat vinylmatt peach 20 ltr 1.00 0.00 14,500.00 1 0 0 0 0
+674 DuracoatVinylmatt rust red 4ltr 2.00 0.00 0.00 0 0 0 0 0
+675 Duracoat Vinylmatt shaded porch 1ltr -1.00 0.00 0.00 0 0 1 0 0
+676 Duracoat Vinylmatt soft white 1ltr 0.00 0.00 0.00 0 0 2 0 0
+677 Duracoat Vinylmatt soft white 20ltr 1.00 0.00 0.00 0 0 0 0 1
+678 Duracoat Vinylmatt Tango 4ltr -1.00 0.00 0.00 0 0 1 0 0
+679 Duracoat vinylmatt white1ltr -1.00 0.00 0.00 1 0 2 0 0
+680 Duracoat vinylmatt white 20ltr 0.00 0.00 0.00 6 0 5 0 -3
+681 Duracoat vinylmatt white 4Ltr 1.00 0.00 0.00 2 0 6 2 2
+682 Duracoat Vinyl matt white 4ltr 4ltr 16.00 0.00 0.00 1 0 5 0 20
+683 Duracoat weather oak 4ltr -5.00 0.00 0.00 0 0 5 0 0
+684 Duracoat white spirit 5ltr 1.00 0.00 0.00 0 0 4 0 5
+
+No Sales_R AdjSalesP/r PurR.CostC.PriceOn_HandDescription
+685 Duracoat wood filler mahogany 400gms50.00 375.00 650.00 33 0 2 0 19
+686 Duracoat WOOD PRIMER 4LTR 66.00 2,172.00 2,900.00 4 0 5 0 67
+687 Duracoat wood tech clear high gloss 4l7.00 2,902.32 3,500.00 10 0 3 0 0
+688 Duracoat wood tech clear hingloss  
+varnish 1 ltr
+0.00 0.00 0.00 0 0 0 0 0
+689 Duracoat woodtech mahogany 1ltr 0.00 0.00 0.00 0 0 5 1 1
+690 Duracoat WOOD TECH SANDING 
+SEALER 4LTR
+1.00 0.00 0.00 1 0 0 0 0
+691 Dura colourant exterior orange 0.95 4,750.00 0.00 1 0 0 0 0
+692 Dura colourant Exterior red 21.66 4,800.00 5,800.00 22 0 0 0 0
+693 Dura colourant Fast blue 4.73 1,750.00 0.00 6 0 0 0 0
+694 Dura colourant fast green 6.74 1,403.14 0.00 7 0 0 0 0
+695 Dura colourant Fast violet 10.23 1,363.05 0.00 11 0 0 0 0
+696 Dura colourant Glitz gold 1.00 0.00 0.00 1 0 0 0 0
+697 Dura colourant Glitz silver 1.00 0.00 0.00 1 0 0 0 0
+698 Dura colourant HT white 41.60 2,124.75 0.00 52 0 0 0 0
+699 Dura colourant interior red 1.33 1,403.14 0.00 6 0 0 0 0
+700 Dura colourant interior yellow 5.36 1,643.67 0.00 6 0 0 0 0
+701 Dura colourant magneta 25.48 2,203.40 0.00 26 0 0 0 0
+702 Dura colourant opal fire gold base 1.00 0.00 0.00 1 0 0 0 0
+703 Dura colourant opal fire silver base 1.00 0.00 0.00 1 0 0 0 0
+704 DURA DP2 1L 22.90 569.00 1,000.00 43 0 33 0 25
+705 DURA DP2 20LTRS 24.94 10,703.00 14,000.00 90 0 27 0 -11
+706 DURA DP2 4LTRS 36.00 2,172.00 3,000.00 29 0 74 1 80
+707 DURA DP4 1L 19.00 550.00 0.00 13 0 1 0 12
+708 DURA DP4 20L 53.94 10,450.00 0.00 4 0 6 0 65
+709 DURA DP4 4L 44.00 1,707.00 3,000.00 74 0 43 0 56
+710 DURA DP5 1LTRS 55.94 610.00 1,000.00 15 0 6 0 53
+711 DURA DP5 20LTRS 0.00 8,290.00 14,000.00 0 0 0 0 0
+712 DURA DP5 4LTRS 7.97 1,875.00 3,200.00 35 0 10 0 -5
+713 DURA DPYOX 4LTR 54.00 2,036.00 3,000.00 8 0 5 0 52
+714 DURA FAST BLACK 1L 85.33 882.00 1,200.00 106 0 3 0 0
+715 DURA FAST DRY BLACK 1L 2.00 1,650.00 2,400.00 0 0 2 0 0
+716 DURA FAST DRY WHITE 4L 3.00 1,650.00 2,400.00 0 0 2 0 5
+717 DURA FAST MAGENTA 1L 5.00 2,926.00 3,500.00 11 0 2 0 0
+718 DURA FAST RED OXIDE 1L 49.55 2,325.20 3,000.00 72 0 0 0 0
+719 DURA FAST YELLOW OXIDE 1L 48.13 1,844.40 2,500.00 74 0 2 0 0
+720 dura floor paint 1l 0.00 850.00 1,000.00 0 0 0 0 0
+721 DURA FLOOR PAINT RED OXIDE 4L-1.00 2,400.00 3,200.00 0 0 1 0 0
+722 DURA HT BLUE 19.32 1,884.00 2,500.00 26 0 0 0 0
+723 duraoplast cream 4ltrs 0.00 0.00 0.00 0 0 0 0 0
+724 dura paris perfumed 1ltrs 0.00 578.00 900.00 0 0 0 0 0
+725 Dura parquet tile glue 20kg 1.00 4,049.05 0.00 3 0 2 0 0
+726 dura plast 0.00 0.00 0.00 0 0 0 0 0
+727 duraplast 1 Ltr 0.00 0.00 0.00 0 0 0 0 0
+728 Duraplast Ahadi 1ltr -1.00 0.00 0.00 0 0 1 0 0
+729 Duraplast ahadi 4ltr -1.00 0.00 0.00 0 0 1 0 0
+
+No Sales_R AdjSalesP/r PurR.CostC.PriceOn_HandDescription
+730 duraplast beige 20l 1.00 0.00 0.00 2 0 1 0 0
+731 duraplast black1ltr 0.00 0.00 0.00 0 0 0 0 0
+732 Duraplast black 1ltr 0.00 0.00 1,000.00 0 0 8 0 3
+733 duraplast black 4ltr 0.00 0.00 0.00 0 0 1 0 0
+734 Duraplast black 4ltr 10.00 2,599.00 0.00 2 0 5 0 11
+735 duraplast brick red 1ltr 0.00 0.00 0.00 0 0 1 0 0
+736 duraplast brown 1ltr 0.00 0.00 0.00 0 0 1 0 0
+737 DURAPLAST CAFFEINE 4LTR -2.00 0.00 0.00 0 0 2 0 0
+738 Duraplast cement grey 20ltr 0.00 0.00 0.00 0 0 5 0 0
+739 Duraplast cement grey 4ltr 1.00 2,400.00 3,000.00 1 0 0 0 0
+740 Duraplast coffee 4ltr 0.00 0.00 0.00 0 0 1 0 0
+741 duraplast colorado 1ltr 0.00 0.00 0.00 0 0 1 1 0
+742 Duraplast copper 4ltr 0.00 0.00 0.00 0 0 1 0 0
+743 Duraplast country beige 4ltr 0.00 0.00 0.00 0 0 5 0 2
+744 Duraplast country road 4ltr 1.00 0.00 3,200.00 1 0 0 0 0
+745 Duraplast covette 4ltr 6.00 0.00 0.00 0 0 2 1 0
+746 duraplast cp-0601 4ltr 0.00 0.00 0.00 3 0 3 0 0
+747 duraplast cream 20ltr 10.00 2,300.00 0.00 12 0 2 0 0
+748 duraplast cream 4ltrs 1.00 0.00 0.00 0 0 3 0 1
+749 Duraplast croquet orange 4ltr 0.00 0.00 0.00 0 0 0 0 0
+750 Duraplast deco red 1ltr 45.00 0.00 0.00 1 0 1 0 45
+751 duraplast deco red 20 ltr 1.00 0.00 0.00 2 0 1 0 0
+752 duraplast decor red 4ltr 0.00 0.00 0.00 0 0 5 0 0
+753 Duraplast (Desert dune) 1ltr -1.00 0.00 0.00 0 0 1 0 0
+754 Duraplast Dove grey 20ltr -1.00 0.00 0.00 0 0 4 0 0
+755 duraplast dove grey4ltr 1.00 0.00 0.00 3 0 6 0 0
+756 duraplast eggnog 4LTR 0.00 0.00 0.00 0 0 5 0 0
+757 Duraplast forest green 1ltr 0.00 0.00 0.00 0 0 1 0 0
+758 DURAPLAST GINGER BROWN 1LTR-2.00 801.00 1,000.00 0 0 2 0 0
+759 Duraplast ginger brown 4ltr 1.00 0.00 0.00 0 0 1 0 1
+760 duraplast gold leaf 1ltr 0.00 628.30 0.00 0 0 2 0 0
+761 Duraplast gold leaf 4ltr 1.00 0.00 0.00 1 0 0 0 0
+762 Duraplast granite 1ltr 1.00 0.00 0.00 0 0 0 0 1
+763 Duraplast granite 4ltr 0.00 0.00 0.00 0 0 1 0 1
+764 Duraplast horse chestnut 4ltr 0.00 0.00 0.00 0 0 0 0 0
+765 Duraplast horsesand 4ltr 0.00 0.00 0.00 0 0 0 0 0
+766 Duraplast ivory 4ltr 35.00 0.00 0.00 0 0 0 0 35
+767 Duraplast Jungle green 4ltr -2.00 0.00 0.00 0 0 2 0 0
+768 Duraplast lily stem 4ltr 1.00 0.00 3,000.00 1 0 0 0 0
+769 duraplast liqut orange 1ltr 0.00 0.00 0.00 0 0 1 0 0
+770 duraplast maasai red 4ltr 0.00 0.00 0.00 1 0 5 0 0
+771 Duraplast magnolia 1ltr -1.00 0.00 0.00 0 0 1 0 0
+772 Duraplast (main squeeze0 1ltr -1.00 0.00 1,000.00 1 0 2 0 0
+773 duraplast masquarade 4ltr 0.00 0.00 0.00 0 0 1 0 0
+774 duraplast morrocan sun 20ltr 0.00 0.00 0.00 0 0 1 0 0
+775 Duraplast newberry 4ltr -3.00 0.00 0.00 0 0 3 0 0
+
+No Sales_R AdjSalesP/r PurR.CostC.PriceOn_HandDescription
+776 duraplast orange tan 4ltr 2.00 0.00 0.00 0 0 0 0 2
+777 Duraplast oyster 4ltr 4.00 0.00 0.00 0 0 0 0 4
+778 Duraplast parrot green 1ltr -2.00 0.00 0.00 0 0 2 0 0
+779 Duraplast peach 4ltr 1.00 2,132.81 0.00 0 0 10 0 0
+780 DURAPLAST PEACH MELBA 20 LTR 0.00 0.00 0.00 0 0 1 0 0
+781 duraplast peach melba 4ltr 2.00 0.00 0.00 0 0 2 0 2
+782 duraplast peanut butter 4ltr 33.00 0.00 0.00 5 0 14 0 34
+783 Duraplast pink 1ltr -1.00 0.00 0.00 0 0 1 0 0
+784 Duraplast pink 4ltr 0.00 0.00 0.00 0 0 0 0 0
+785 Duraplast pistachio 4ltr 51.00 0.00 3,200.00 1 0 0 0 50
+786 Duraplast powder pink 1ltr 0.00 680.12 0.00 0 0 1 0 0
+787 duraplast red 1ltr 1.00 0.00 0.00 3 0 3 1 0
+788 Duraplast Red oxide 4ltr 0.00 0.00 0.00 3 0 3 0 0
+789 Duraplast ROSE 4LTR 1.00 2,200.00 2,800.00 1 0 0 0 0
+790 Duraplast (Royal)4ltr -2.00 0.00 0.00 0 0 2 0 0
+791 duraplast royal purple 1ltr 0.00 0.00 0.00 0 0 1 0 0
+792 duraplast royal purple 4ltr 0.00 0.00 0.00 0 0 0 0 0
+793 Duraplast (sahara) 4ltr -5.00 600.00 0.00 0 0 7 0 0
+794 DURAPLAST SALTED CARAMEL 4LTR0.00 0.00 0.00 0 0 1 0 0
+795 Duraplast san clock 4l 0.00 0.00 0.00 0 0 0 0 0
+796 Duraplast satin pink 4ltr 0.00 0.00 0.00 0 0 1 0 0
+797 Duraplast seal grey 4ltr 0.00 0.00 0.00 0 0 5 0 0
+798 Duraplast sea shell rose 4ltr 0.00 0.00 0.00 0 0 1 0 1
+799 duraplast slate grey 20ltr 0.00 0.00 13,800.00 0 0 4 2 0
+800 duraplast slate grey 4ltrs 1.00 0.00 0.00 0 0 1 1 0
+801 Duraplast soft white 1ltr 0.00 0.00 0.00 0 0 2 0 2
+802 duraplast soft white 20ltr 0.00 0.00 0.00 0 0 3 0 0
+803 Duraplast soft white 4ltr 0.00 0.00 0.00 0 0 4 0 4
+804 Duraplast soot 20ltr 0.00 10,894.70 0.00 0 0 4 0 0
+805 duraplast tango 1ltr 0.00 0.00 0.00 0 0 2 0 0
+806 Duraplast Terracotta 4ltr 1.00 0.00 0.00 0 0 0 0 0
+807 Duraplast urban rock 1ltr 0.00 0.00 0.00 0 0 1 0 0
+808 duraplast utopia 20ltrs 0.00 11,025.04 0.00 1 0 3 0 0
+809 Duraplast watermelon sugar 4ltr 0.00 0.00 0.00 0 0 0 0 0
+810 Duraplast weathered oak 4ltr 22.00 0.00 0.00 0 0 0 0 22
+811 duraplast weather guard white4ltr -2.00 0.00 0.00 0 0 5 0 0
+812 Duraplast (weather oak) 1ltr -1.00 0.00 0.00 0 0 1 0 0
+813 Duraplast white 1ltr 0.00 0.00 1,000.00 2 0 2 0 0
+814 dura plast white 20ltr -4.00 0.00 0.00 0 0 4 0 0
+815 duraplast white 20ltr -5.00 13,000.00 14,500.00 0 0 5 0 0
+816 Duraplast white 4ltr 2.00 0.00 0.00 4 0 6 0 2
+817 Duraplast Winter haven 1ltr 43.00 0.00 0.00 0 0 31 30 43
+818 duraplast young wine 1ltr 0.00 0.00 0.00 2 0 2 0 0
+819 Duraplast  zara 4ltr 55.00 0.00 0.00 0 0 0 0 55
+820 dURAPLST CAFFEINE 4 LTR 0.00 0.00 0.00 0 0 0 0 0
+821 DURAPLST CAFFEINE 4LTR 0.00 2,500.00 3,000.00 0 0 0 0 0
+
+No Sales_R AdjSalesP/r PurR.CostC.PriceOn_HandDescription
+822 Dura polyurethane wood seal 4ltr 0.00 0.00 0.00 0 0 1 0 1
+823 Dura power grip glue 1/2 kg 11.00 0.00 0.00 0 0 0 0 11
+824 Dura power grip glue 1kg 24.00 0.00 0.00 0 0 0 0 24
+825 Dura PW 203 Water proofing 0.00 0.00 0.00 0 0 10 0 10
+826 dura red oxide 4ltr 0.00 0.00 0.00 4 0 4 0 0
+827 DURA RF5 4L 7.00 1,765.00 2,500.00 44 0 10 0 -9
+828 DURA ROADMARK BLACK 4L 7.00 3,398.00 3,800.00 15 0 7 0 -1
+829 Dura road marking yellow 1ltr -2.00 942.11 0.00 3 0 5 0 0
+830 DURA SE1 20L 18.00 12,750.00 15,500.00 30 0 16 2 3
+831 DURA SE1 4L 30.00 2,564.00 3,200.00 17 0 20 0 43
+832 DURA SE2 4L 19.00 2,501.00 3,000.00 42 0 53 5 37
+833 DURA SE3 4L 12.00 2,370.00 3,000.00 0 0 10 0 10
+834 DURA SE4 4L 1.00 1,988.00 3,000.00 7 0 12 1 6
+835 DURA SE5 4L 6.00 2,305.00 3,000.00 0 0 3 0 9
+836 DURA SG1 1LTRS 23.80 669.00 1,000.00 46 0 26 0 7
+837 DURA SG1 4LTRS 28.00 2,541.00 3,000.00 52 0 40 5 27
+838 DURA SG2 1LTRS 85.98 625.00 1,000.00 57 0 46 0 74
+839 DURA SG2 4LTRS 48.00 2,420.00 3,000.00 47 0 110 0 109
+840 DURA SG3 1L 25.00 569.00 1,000.00 12 0 11 0 24
+841 DURA SG3 4LTR 38.00 2,164.80 3,000.00 55 0 37 3 0
+842 DURA SG4 1LTR 12.00 601.00 1,000.00 6 0 1 0 8
+843 DURA SG4 4LTRS 26.00 1,852.00 2,900.00 18 0 15 0 24
+844 DURA SG5 1LTR 48.00 457.00 1,000.00 144 0 55 0 12
+845 DURA SG5 4LTRS 41.01 1,763.90 3,000.00 188 0 123 7 -13
+846 DURA SG6 1LTRS 33.00 470.00 950.00 14 0 5 0 24
+847 DURA SG6 4LTRS 20.00 1,744.00 2,800.00 26 0 4 0 0
+848 DURA SGRED 1LTRS 58.00 570.00 1,000.00 1 0 1 0 58
+849 DURA SGRED 4LTRS 56.00 2,280.00 2,900.00 8 0 2 0 50
+850 DURA SGYLW 1LTR 12.00 601.00 1,000.00 18 0 7 0 1
+851 DURA SGYLW 4LTRS 31.00 2,204.00 3,000.00 36 0 5 0 2
+852 DURA SGYOX 4L 43.00 1,870.00 2,700.00 0 0 0 0 43
+853 DURA SKIMCOAT 283.00 1,050.00 1,300.00 474 0 211 2 105
+854 DURA T MED YELLOW 1L 13.71 1,650.00 2,500.00 14 0 0 0 0
+855 Dura two pack epoxy thinner 5ltr 0.00 2,672.64 0.00 0 0 0 0 0
+856 DURA VM1 1LTRS 56.00 570.00 1,000.00 17 0 7 0 46
+857 DURA VM1 20LTRS 58.98 11,065.58 13,500.00 13 0 6 1 54
+858 DURA VM1 4LTRS 1.86 0.00 0.00 12 0 2 0 -2
+859 DURA VM2 1LTR 65.00 0.00 0.00 1 0 1 0 65
+860 DURA VM2 20LTRS 54.00 0.00 0.00 0 0 1 0 55
+861 DURA VM2 4LTR 54.00 0.00 0.00 2 0 4 0 56
+862 DURA VM3 1LTR 37.00 0.00 0.00 13 0 2 0 26
+863 DURA VM3 20LTR 0.00 8,338.64 0.00 0 0 0 0 0
+864 DURA VM3 4LTR 54.00 0.00 0.00 4 0 4 0 54
+865 DURA VM4 1LTR 12.00 0.00 0.00 25 0 5 0 -8
+866 DURA VM4 20LTR 43.00 0.00 0.00 0 0 0 0 43
+867 DURA VM4 4LTR 57.00 1,386.00 2,500.00 1 0 10 0 66
+
+No Sales_R AdjSalesP/r PurR.CostC.PriceOn_HandDescription
+868 DURA VM5 1LTRS 26.00 475.00 1,000.00 7 0 2 0 21
+869 DURA VM5 20LTRS 50.00 7,219.00 14,000.00 0 0 0 0 50
+870 DURA VM5 4LTRS 28.50 2,100.00 2,600.00 9 0 2 0 22
+871 DURA VMY0X 4LTR 59.00 1,579.50 2,500.00 4 0 0 0 55
+872 DURA VMYLW 1LTR 31.00 0.00 0.00 2 0 1 0 30
+873 DURA VMYLW 20LTR 20.00 0.00 0.00 0 0 0 0 20
+874 DURA VMYLW 4LTR 33.00 100.00 200.00 0 0 0 0 33
+875 DURA VMYOX 1L 56.00 0.00 0.00 1 0 0 0 55
+876 DURA VMYOX 20LTR 55.00 0.00 0.00 0 0 0 0 55
+877 DURA VMYOX 4L 30.00 0.00 0.00 0 0 0 0 30
+878 DURA VS1 1L 27.00 593.00 1,000.00 42 0 15 0 0
+879 DURA VS1 20LTRS 10.76 10,984.00 13,000.00 42 0 5 0 -22
+880 DURA VS1 4LTRS 52.66 2,213.00 2,800.00 134 0 78 7 20
+881 DURA VS2 1L 16.72 561.00 850.00 58 0 52 2 11
+882 DURA VS2 20L 45.00 10,583.70 13,000.00 181 0 89 4 4
+883 DURA VS2 4L 14.00 2,148.80 2,800.00 236 0 261 9 55
+884 DURA VS3 1LTRS 2.98 545.00 950.00 17 0 21 0 8
+885 DURA VS3 20LTRS 14.97 10,857.00 15,500.00 6 0 0 0 10
+886 DURA VS3 4LTRS 11.00 2,115.00 2,800.00 13 0 10 0 11
+887 DURA VS4 1LTRS 10.00 420.00 1,000.00 20 0 3 0 -7
+888 DURA VS4 20LTRS 14.00 11,500.00 14,500.00 0 0 1 0 15
+889 DURA VS4 4LTRS 23.00 1,651.00 2,800.00 24 0 9 3 5
+890 DURA VS5 1LTRS 13.96 505.00 950.00 31 0 8 0 -6
+891 DURA VS5 20LTRS 11.00 10,750.00 13,000.00 2 0 1 0 10
+892 DURA VS5 4LTRS 46.00 1,924.00 2,800.00 15 0 13 0 44
+893 DURA VSYLW 1LTR 8.00 637.00 1,000.00 19 0 0 0 -11
+894 DURA VSYLW 20LTRS 10.00 12,700.00 15,000.00 0 0 0 0 10
+895 DURA VSYLW 4LTR 10.00 2,429.00 3,000.00 4 0 2 0 8
+896 DURA VSYOX 1LTR 17.00 470.00 1,000.00 2 0 0 0 15
+897 DURA VSYOX 20LTRS 10.00 11,750.00 15,000.00 0 0 0 0 10
+898 DURA VSYOX 4LTR 12.00 2,150.00 2,800.00 12 0 0 0 7
+899 DURA WOODTECH POLY CLEAR 4L 3.00 2,700.00 3,200.00 4 0 1 0 0
+900 dura woodtech polyurethane  mahogany 
+4ltr
+3.00 0.00 0.00 0 0 0 0 3
+901 DU SF CREAM 20 LT 0.00 3,189.66 3,189.66 0 0 0 0 0
+902 DU SF CREAM 4 LT 0.00 663.79 663.79 0 0 0 0 0
+903 DU SF SOFTWHITE 20 LT(PLASTIC)72.00 3,189.66 3,189.66 7 0 0 0 65
+904 DU SF SOFTWHITE 4 LT 0.00 663.79 663.79 0 0 0 0 0
+905 DU SF WHITE 20 LT (PLASTIC) 0.00 3,189.66 3,189.66 0 0 0 0 0
+906 DU SMOTEX 20KGS 43.00 1,050.00 1,300.00 1 0 0 0 42
+907 Electrical single socket 4.00 0.00 0.00 5 0 10 4 5
+908 Electric planer 0.00 7,700.00 9,600.00 0 0 1 0 1
+909 ELECTRIC ROUTER TOP 50 1.00 7,968.00 10,000.00 1 0 0 0 0
+910 ELECTRIC SPRAY GUN 4.00 2,592.00 0.00 4 0 0 0 0
+911 ELECTRIC  SPRAY GUN 450W - 3508-1.00 2,700.00 5,000.00 0 0 1 0 0
+912 ELECTRIC WIRE 1.5MM SINGLE 68.00 3,380.00 4,000.00 68 0 0 0 0
+913 ELECTRODE HOLDER 3008 300A 0.00 430.00 750.00 0 0 0 0 0
+
+No Sales_R AdjSalesP/r PurR.CostC.PriceOn_HandDescription
+914 ELECTRODE HOLDER 300A 2.00 412.80 0.00 2 0 0 0 0
+915 ELECTRODE HOLDER 5008 500A 0.00 550.00 850.00 0 0 0 0 0
+916 ELECTRODE HOLDER 500A 3.00 528.00 0.00 2 0 0 0 1
+917 Electronic scissors 7'' 0.00 0.00 0.00 0 0 0 0 0
+918 ELECTRRIC ROUTER 160028 -1.00 8,300.00 10,500.00 0 0 1 0 0
+919 elusive green 2.00 630.00 900.00 2 0 0 0 0
+920 Elusive green 4ltrs 0.00 2,100.00 2,700.00 1 0 1 0 0
+921 emerald green 1ltr 0.00 0.00 0.00 0 0 2 0 0
+922 emperior 4ltr 0.00 0.00 0.00 2 0 2 0 0
+923 End cap 53.00 70.00 90.00 0 0 60 0 113
+924 ENERBRAS ENERDUCHA STEAMY 
+SMALL
+12.00 2,000.00 2,500.00 12 0 0 0 0
+925 ENERBRASS ENERDUCHA STEAMY 
+BIG
+7.00 2,250.00 2,800.00 6 0 1 0 2
+926 Enerbress 4T -1.00 0.00 0.00 0 0 1 0 0
+927 Ener Shower 0.00 0.00 0.00 2 0 2 0 0
+928 Evergood lock 0.00 200.00 350.00 0 0 2 0 0
+929 Extendable kitchen faucet 0.00 0.00 0.00 0 0 0 0 0
+930 Eye hook size 10 0.00 0.00 0.00 0 0 0 0 0
+931 Eye hook size 6 0.00 0.00 0.00 0 0 0 0 0
+932 Eye hook size 8 32.00 0.00 0.00 0 0 18 0 50
+933 FAST DRY black 4Ltrs 4.00 1,400.00 1,800.00 0 0 2 0 6
+934 FD BLACK 4 LT 0.00 663.79 663.79 0 0 0 0 0
+935 FdF4 broom 1.00 0.00 0.00 2 0 1 0 0
+936 Fence cutter 10.00 350.00 650.00 0 0 0 0 10
+937 Fence cutter adjustable 9.00 480.00 850.00 0 0 2 1 10
+938 Ferros 3/4'' 38.00 5.00 10.00 62 0 104 0 80
+939 FEVICOL 1K PUR 500GM 0.00 783.00 1,250.00 0 0 12 0 12
+940 Fevicol marine 1kg 4.00 460.00 800.00 0 0 6 0 10
+941 Fevicol marine 500gm 1.00 0.00 0.00 2 0 1 0 0
+942 Fevicol marine plus 0.25kg 12.00 132.00 400.00 12 0 0 0 0
+943 Fevicol marine plus 5kg 2.00 2,055.00 2,500.00 8 0 10 0 5
+944 Fevicol  pur adhesive 1kg 11.00 0.00 0.00 12 0 1 0 0
+945 FIBER STEEL 0.00 0.00 0.00 0 0 2 0 0
+946 Fibre tape 23.00 200.00 350.00 82 0 141 17 66
+947 File medium 10.00 0.00 0.00 0 0 3 0 10
+948 FILE SET 12.00 336.00 0.00 2 0 0 0 10
+949 FILE SET 63 20.00 350.00 500.00 0 0 0 0 20
+950 File small 9.00 0.00 0.00 0 0 1 0 10
+951 filler 1 kg 13.50 0.00 100.00 286 0 713 33 245
+952 FINISHING SANDER 2.00 3,840.00 4,500.00 2 0 0 0 0
+953 FINISHING SANDER 320 3216 3.00 4,000.00 6,000.00 0 0 0 0 3
+954 Finish trowel [plastic handle] 2.00 0.00 0.00 0 0 0 0 2
+955 Finish trowel [wooden handle] 1.00 0.00 0.00 0 0 1 0 2
+956 Fixtec brush 6" 1.00 0.00 0.00 0 0 0 0 1
+957 FLAP DISC P100 40.00 70.00 150.00 40 0 2 0 0
+958 FLAP DISC P120 10.00 90.00 150.00 0 0 24 0 34
+
+No Sales_R AdjSalesP/r PurR.CostC.PriceOn_HandDescription
+959 flap disc p60 15.00 80.00 100.00 4 0 9 2 18
+960 Flap disk p40' 30.00 85.00 150.00 42 0 14 1 0
+961 Flap disk p80 8.00 85.00 120.00 0 0 32 0 40
+962 flash handle -4.00 0.00 0.00 0 0 9 0 5
+963 Flash Handle Light -1.00 0.00 300.00 1 0 2 0 0
+964 Flash handle plastic 1.00 0.00 150.00 0 0 1 0 0
+965 flash pipe -2.00 0.00 0.00 0 0 2 0 0
+966 FLAT BAR 1'' -1.00 450.00 650.00 2 0 17 0 3
+967 Flat bit 10'' 2.00 0.00 0.00 0 0 1 0 3
+968 Flat bit 12'' 12.00 0.00 0.00 0 0 4 0 16
+969 Flat bit 25'' 1.00 0.00 0.00 0 0 0 0 1
+970 flat bit 4" 0.00 0.00 50.00 0 0 2 0 2
+971 flexible bole 0.00 0.00 0.00 0 0 0 0 0
+972 Flexible disk 100 0.00 0.00 0.00 0 0 0 0 0
+973 Flexible disk 150 0.00 0.00 0.00 0 0 0 0 0
+974 Flexible disk 200 0.00 0.00 0.00 0 0 0 0 0
+975 Flexible disk 300 0.00 0.00 0.00 0 0 0 0 0
+976 Flexible disk 400 0.00 0.00 0.00 0 0 0 0 0
+977 Flexible disk 500 0.00 0.00 0.00 0 0 0 0 0
+978 Flexible disk 600 0.00 0.00 0.00 0 0 0 0 0
+979 Flexible hosp kitchen wall sink tap 0.00 0.00 0.00 0 0 0 0 0
+980 Flexible tube 0.5 by 60cm chrome 12.00 0.00 0.00 0 0 0 0 12
+981 Flexible tube 11/2" 0.00 0.00 0.00 0 0 18 0 18
+982 FLEXIBLE TUBE 16" 0.00 0.00 0.00 0 0 2 0 2
+983 Flexible tube 18'' 4.00 0.00 0.00 18 0 15 0 0
+984 Flexible tube 22'' 0.00 0.00 0.00 0 0 0 0 0
+985 Flexible tube 4" 34.00 0.00 0.00 0 0 1 0 35
+986 flexible tube (brazilian) 18" 0.00 80.00 150.00 3 0 12 0 2
+987 Flexible tube chrome 11/2" 4.00 0.00 0.00 0 0 52 0 56
+988 Flexible tube chrome 11/4" 32.00 0.00 0.00 0 0 0 0 32
+989 Flexible tube chrome 1/2'' 6.00 0.00 0.00 0 0 11 0 17
+990 Flexible tube kenplastic 11/4" 6.00 0.00 0.00 0 0 0 0 6
+991 Flexible tube yellow 22'' 0.00 65.00 0.00 0 0 0 0 0
+992 Flex pipe 1/2 2.00 65.00 0.00 0 0 28 0 0
+993 Flex tube 11/2 mettalic 27.00 120.00 0.00 30 0 3 0 0
+994 flex tube 1ft 21.00 0.00 0.00 0 0 10 0 31
+995 Flex tube 2ft shoshona 9.00 65.00 0.00 20 0 11 0 0
+996 FLEX TUBE BRAZIL 1.5FTS 1/2* -4.00 60.00 120.00 0 0 4 0 0
+997 Flex tube chrome 1/12' 20.00 0.00 0.00 0 0 29 0 49
+998 FLEX TUBE LIRLEE 1.5FTS 1/2* -4.00 100.00 200.00 0 0 4 0 0
+999 flint black 1ltr 0.00 0.00 0.00 0 0 1 0 0
+1000 FLOAT SWITCH 11.00 430.00 1,000.00 13 0 6 0 4
+1001 FLOODLIGHT LED 3OW 0.00 600.00 1,200.00 0 0 0 0 0
+1002 floor 4 ways 0.00 0.00 0.00 0 0 0 0 0
+1003 FLOOR TILES 0.00 1,150.00 0.00 0 0 35 0 35
+1004 Floor tiles 30*30 0.00 1,050.00 0.00 3 0 3 0 0
+
+No Sales_R AdjSalesP/r PurR.CostC.PriceOn_HandDescription
+1005 Floor trap 1 way 2.00 180.00 250.00 0 0 31 0 17
+1006 Floor trap 4 ways 3.00 190.00 0.00 18 0 44 0 29
+1007 FLOOR TRAP COVER 6.00 0.00 0.00 0 0 5 0 11
+1008 Flush door 0.00 0.00 0.00 5 0 8 0 3
+1009 Flush handle heavy 25.00 0.00 0.00 1 0 9 1 32
+1010 Flush handle light 4.00 0.00 0.00 4 0 5 0 5
+1011 FLY GLOBE BATHROOM 6.00 680.00 850.00 8 0 3 0 0
+1012 FLY GLOBE GOLD 15.00 660.00 850.00 20 0 5 0 0
+1013 FLY GLOBE SILVER 6.00 660.00 850.00 26 0 36 1 3
+1014 force pump -2.00 0.00 0.00 0 0 2 0 0
+1015 forest green 4ltr 0.00 0.00 0.00 0 0 6 0 0
+1016 Fork Jembe 0.00 0.00 0.00 0 0 0 0 0
+1017 FRENCIA CLOSE COUPLE 7.00 10,000.00 14,500.00 1 0 20 0 25
+1018 FUGA GROUT BROWN 2.00 90.00 150.00 0 0 0 0 2
+1019 FUGA GROUT CREAM 74.00 45.00 100.00 75 0 11 5 5
+1020 FUGA GROUT WHITE 154.00 45.00 100.00 375 0 266 21 24
+1021 funest green crown 4ltr 0.00 0.00 0.00 0 0 4 0 0
+1022 FUNGI 4LTR 0.00 0.00 0.00 0 0 1 0 1
+1023 Furniture pins 16.00 0.00 0.00 0 0 274 0 290
+1024 fushia kiss 1 ltr -2.00 0.00 0.00 0 0 2 0 0
+1025 GAP SEAL PER FT 96.00 20.00 150.00 0 0 8 1 100
+1026 Garden shear long 6.00 0.00 0.00 0 0 2 0 8
+1027 Garden tap 1/2'' 1.00 380.00 0.00 0 0 2 0 3
+1028 Garden tap 3/4'' 0.00 520.00 0.00 0 0 0 0 0
+1029 gas springs 11.00 160.00 300.00 30 0 34 0 15
+1030 Gate latch 10'' 0.00 0.00 0.00 0 0 0 0 0
+1031 Gate valve 1' 18.00 820.00 0.00 10 0 15 1 22
+1032 Gate valve 1.25'' 0.00 380.00 0.00 0 0 0 0 0
+1033 Gate valve lirlee 1/2'' 25.00 370.00 500.00 32 0 37 0 30
+1034 Gate valve lirlee 3/4'' 71.00 480.00 650.00 56 0 27 1 41
+1035 Gauze wire 3.00 75.00 0.00 7 0 5 0 1
+1036 gauze wire in mtrs 15.00 0.00 0.00 0 0 5 0 20
+1037 Geranium 20 ltr 0.00 2,254.50 0.00 1 0 2 0 0
+1038 germini red1ltr -1.00 0.00 0.00 0 0 1 0 0
+1039 G.F.L Double bath mixer 0.00 0.00 0.00 0 0 0 0 0
+1040 G.F.L Spout pillar tap 0.00 0.00 0.00 0 0 0 0 0
+1041 G.F.L wall tap -21.00 0.00 0.00 0 0 21 0 0
+1042 GI BACK NUT 1'' 1.00 50.00 80.00 0 0 3 1 3
+1043 GI BACK NUT 1/1/2'' 3.00 100.00 150.00 0 0 0 0 3
+1044 GI BACK NUT 11/4'' 44.00 0.00 0.00 0 0 0 0 44
+1045 GI BACK NUT 1/2'' 135.00 19.00 0.00 0 0 5 0 140
+1046 GI Back nut 1/4" 134.00 0.00 0.00 0 0 0 0 134
+1047 GI BACK NUT 2'' 3.00 0.00 0.00 0 0 0 0 3
+1048 GI BACK NUT 3'' 4.00 0.00 0.00 0 0 0 0 4
+1049 GI BACK NUT 3/4'' 159.00 0.00 0.00 0 0 7 0 166
+1050 GI BACK NUT 5'' 5.00 0.00 0.00 0 0 0 0 5
+
+No Sales_R AdjSalesP/r PurR.CostC.PriceOn_HandDescription
+1051 GI Bend 39.00 50.00 0.00 20 0 10 0 33
+1052 G.I BEND 1/2 3.00 30.00 80.00 13 0 10 0 0
+1053 G.I BEND 1/2'' 0.00 30.00 80.00 0 0 0 0 0
+1054 G I cap plug 1/2'' 24.00 15.00 0.00 25 0 1 0 0
+1055 GI CUP PLUG 3/4 5.00 22.00 50.00 9 0 23 0 17
+1056 GI ELBOW 1'' 52.00 45.00 80.00 0 0 7 2 57
+1057 GI ELBOW 11/2'' 3.00 120.00 150.00 0 0 0 0 3
+1058 GI ELBOW 1/1/4'' 21.00 90.00 140.00 0 0 2 0 23
+1059 G I Elbow 1/2'' 25.00 16.00 0.00 30 0 5 0 0
+1060 G.I Elbow 1/2' -7.00 0.00 40.00 0 0 7 0 0
+1061 GI ELBOW 1/2'' 128.00 19.00 40.00 150 0 58 0 36
+1062 GI ELBOW 2'' 1.00 100.00 0.00 0 0 0 0 1
+1063 GI ELBOW 3/4'' 62.00 30.00 0.00 0 0 48 0 110
+1064 GI HEX NIPPLE 1/2'' 71.00 18.00 40.00 141 0 72 2 0
+1065 GI HEX NIPPLE 3/4 48.00 35.00 50.00 0 0 37 0 85
+1066 GI LONG NIPPLE 1'' 27.00 120.00 180.00 0 0 2 1 28
+1067 GI LONG NIPPLE 1/1/2 20.00 180.00 250.00 0 0 0 0 20
+1068 GI LONG NIPPLE 11/4'' 16.00 0.00 0.00 0 0 0 0 16
+1069 GI LONG NIPPLE 1/2'' 72.00 55.00 100.00 0 0 17 0 89
+1070 GI LONG NIPPLE 2'' 2.00 250.00 300.00 0 0 0 0 2
+1071 GI LONG NIPPLE 3/4'' 92.00 70.00 120.00 0 0 3 0 95
+1072 GI NIPPLE 1'' 2.00 0.00 0.00 0 0 1 0 3
+1073 GI Nipple 11/2" 1.00 0.00 0.00 0 0 0 0 1
+1074 GI Nipple 11/4" 9.00 0.00 0.00 0 0 0 0 9
+1075 G I NIPPLE 1/2'' 22.00 15.00 40.00 50 0 28 0 0
+1076 GI Nipple 2" 4.00 0.00 0.00 0 0 0 0 4
+1077 G I pipe galvanized 11/4 1.00 3,000.00 0.00 1 0 0 0 0
+1078 GI Plug 1" 17.00 50.00 80.00 0 0 3 0 20
+1079 G I plug 1/2'' 10.00 13.00 0.00 25 0 15 0 0
+1080 GI PLUG 1/2'' -1.00 30.00 50.00 0 0 3 0 0
+1081 GI Plug 2" 1.00 100.00 150.00 0 0 0 0 1
+1082 GI plug 3/4' 136.00 20.00 40.00 13 0 12 0 135
+1083 GI R/BUSH 1*1/2 14.00 50.00 70.00 0 0 3 0 17
+1084 GI R/bush 11\2*1" 19.00 0.00 0.00 0 0 0 0 19
+1085 GI R/bush 11/4*1" 1.00 0.00 0.00 0 0 1 0 2
+1086 GI R/bush 2*1" 6.00 0.00 0.00 0 0 1 0 7
+1087 GI R/BUSH 3/4*1/2" 183.00 20.00 40.00 0 0 0 0 183
+1088 GI R/socket 1*1/2" 16.00 0.00 0.00 0 0 0 0 16
+1089 GI R/socket 1/2*1/4" 6.00 0.00 0.00 0 0 0 0 6
+1090 GI R/socket 1*3/4" 43.00 0.00 0.00 0 0 0 0 43
+1091 GI R/SOCKET 2*3/4" 1.00 180.00 220.00 0 0 0 0 1
+1092 GI SOCKET 1'' 56.00 35.00 70.00 0 0 4 0 60
+1093 GI SOCKET 11/2'' 1.00 85.00 0.00 0 0 0 0 1
+1094 G.I socket 11\4' 20.00 0.00 0.00 0 0 3 0 23
+1095 GI socket 11/4" 20.00 0.00 0.00 0 0 0 0 20
+1096 G I SOCKET1/2'' 0.00 20.00 40.00 0 0 11 0 11
+
+No Sales_R AdjSalesP/r PurR.CostC.PriceOn_HandDescription
+1097 GI SOCKET 1/2'' 130.00 18.00 40.00 200 0 106 1 35
+1098 GI SOCKET 2'' 1.00 120.00 180.00 0 0 0 0 1
+1099 GI SOCKET 3/4'' 92.00 28.00 0.00 0 0 47 0 139
+1100 GI STAND 18'' 1/2 1.00 90.00 150.00 14 0 18 0 5
+1101 GI TEE 1'' 57.00 65.00 0.00 0 0 3 0 60
+1102 GI TEE 11/4'' 5.00 120.00 0.00 0 0 0 0 5
+1103 G.I Tee 1/2" 115.00 0.00 40.00 0 0 3 0 118
+1104 GI TEE 1/2 191.00 22.00 50.00 3 0 49 0 234
+1105 GI TEE 3/4'' 98.00 40.00 0.00 0 0 9 0 107
+1106 GI UNION 1'' 47.00 90.00 150.00 0 0 4 0 51
+1107 GI UNION 11/2'' 2.00 180.00 0.00 0 0 0 0 2
+1108 G.I union 1/2' -2.00 45.00 0.00 0 0 2 0 0
+1109 GI UNION 1/2'' 0.00 55.00 100.00 0 0 9 1 8
+1110 GI UNION 3/4'' 40.00 70.00 120.00 0 0 11 0 51
+1111 GI Washers 121.00 0.00 0.00 0 0 6 0 127
+1112 gl0ssy mdf 0.00 5,600.00 8,000.00 0 0 0 0 0
+1113 gl0ssy mdf 0.00 5,600.00 8,000.00 0 0 0 0 0
+1114 Glass cutter pen type 6.00 130.00 0.00 0 0 1 0 7
+1115 Glitters silver packet 7.00 817.79 0.00 9 0 5 1 2
+1116 Glitters silver (per spoon) 4.00 0.00 200.00 16 0 12 0 0
+1117 gloss aluminium silver 1ltr 0.00 0.00 0.00 0 0 2 0 0
+1118 gloss aluminium silver 4ltr 1.00 0.00 0.00 2 0 1 0 0
+1119 gloss pollen 4ltr -1.00 0.00 0.00 0 0 1 0 0
+1120 Gloves 0.00 0.00 350.00 1 0 13 0 10
+1121 gokul body filler 2.3kg 0.00 0.00 0.00 0 0 1 0 1
+1122 golden ear 4ltr 0.00 2,127.94 0.00 0 0 1 0 0
+1123 GOLD STAIN PER SPOON 48.00 50.00 100.00 0 0 2 0 50
+1124 Good shephard 4ltr 0.00 2,345.56 0.00 0 0 1 0 0
+1125 Goose wire Roll -1.00 0.00 1,500.00 0 0 1 0 0
+1126 GP 793 0.00 0.00 0.00 0 0 0 0 0
+1127 Gp silicone black 91.00 0.00 0.00 1 0 15 2 103
+1128 Graffiato 2mm 6.00 3,950.00 0.00 21 0 15 0 0
+1129 Grafiato 2.5mm 30kg -11.00 0.00 0.00 0 0 11 0 0
+1130 Grafiato 3mm 30kg 28.00 3,650.00 4,500.00 33 0 5 0 0
+1131 grannite top 0.00 16,500.00 18,500.00 0 0 0 0 0
+1132 GRASS TRIME 20301 0.00 6,350.00 9,000.00 0 0 0 0 0
+1133 GRASS TRIMMER 20301 0.00 6,350.00 8,500.00 0 0 0 0 0
+1134 Grating 4" 171.00 15.00 0.00 100 0 0 0 71
+1135 Grating cover 0.00 0.00 100.00 0 0 10 0 0
+1136 Green wire 1.5mm single 0.00 3,380.00 4,500.00 0 0 0 0 0
+1137 GREEN WIRE 2.5MM SINGLE 0.00 5,680.00 7,500.00 0 0 0 0 0
+1138 GREEN WIRE 4.0MM SINGLE 0.00 9,200.00 10,500.00 0 0 0 0 0
+1139 grey granite 1ltr -1.00 0.00 0.00 0 0 1 0 0
+1140 grey padlock 1.00 0.00 0.00 1 0 2 0 2
+1141 Grey padlock 0.00 70.00 150.00 0 0 0 0 0
+1142 grey s.gloss 1ltr 0.00 0.00 0.00 0 0 0 0 0
+
+No Sales_R AdjSalesP/r PurR.CostC.PriceOn_HandDescription
+1143 grey tin for floor trap 0.00 70.00 150.00 0 0 0 0 0
+1144 grizzy bear 4ltr 0.00 331.86 0.00 0 0 1 0 0
+1145 grout beige 51.00 45.00 100.00 51 0 20 5 15
+1146 GT BRUSH 1'' 48.00 70.00 0.00 48 0 0 0 0
+1147 GT BRUSH 1/2'' 47.00 50.00 0.00 48 0 1 0 0
+1148 GT Brush 2'' 59.00 120.00 0.00 60 0 1 0 0
+1149 GT BRUSH 3/4 48.00 55.00 0.00 48 0 0 0 0
+1150 GT BRUSH 4'' 60.00 260.00 150.00 60 0 0 0 0
+1151 GT Brush 6'' 60.00 440.00 0.00 60 0 0 0 0
+1152 Gulley trap 4'' -1.00 0.00 150.00 7 0 23 0 3
+1153 Gutter Bracks metro 190.00 50.00 0.00 300 0 11 0 -99
+1154 GUTTER CONNECTOR 52.00 160.00 300.00 100 0 103 6 49
+1155 Gutter corner 3.00 280.00 550.00 4 0 17 1 15
+1156 Gutter end cap 3" 8.00 0.00 0.00 0 0 2 0 10
+1157 Gutter ends 0.00 220.00 0.00 0 0 0 0 0
+1158 GUTTER HOLDER 403.00 50.00 100.00 930 0 711 0 184
+1159 Gutter outlet 49.00 130.00 0.00 40 0 51 0 60
+1160 GUTTERS METRO 64.00 950.00 1,200.00 155 0 19 0 -72
+1161 Gutter stopper 43.00 0.00 0.00 15 0 22 0 50
+1162 Gutter union -2.00 0.00 0.00 0 0 2 0 0
+1163 Gypco power fix 2kg 13.00 0.00 0.00 0 0 0 0 13
+1164 gyproc filler 1kg 135.00 74.00 100.00 0 0 101 0 219
+1165 Gyproc  filler 25kg 53.00 1,850.00 2,000.00 271 0 251 18 14
+1166 Gypsum Angle line 8.00 115.00 0.00 20 0 62 0 50
+1167 GYPSUM BOARD 37.00 650.00 750.00 0 0 256 9 284
+1168 gypsum board blue swan 15.00 0.00 900.00 76 0 151 0 14
+1169 GYPSUM BOARD HADA 164.00 750.00 850.00 632 0 1738 331 742
+1170 Gypsum board lion king 22.00 0.00 0.00 0 0 83 0 105
+1171 GYPSUM CHANNELS 42.00 115.00 150.00 1559 0 4696 599 1,649
+1172 gypsum coners 14.00 0.00 0.00 0 0 0 0 14
+1173 GYPSUM CORNICE CONTINIOUS -64.00 100.00 150.00 141 0 267 62 0
+1174 GYPSUM CORNICE MUSKITI -4.00 95.00 150.00 30 0 44 10 0
+1175 GYPSUM CORNICE PLAIN 6.00 95.00 150.00 195 0 800 5 560
+1176 GYPSUM CORNICE ROSE 0.00 95.00 150.00 10 0 10 0 0
+1177 GYPSUM CORNICE SCORPION 12.00 95.00 150.00 30 0 18 0 0
+1178 Gypsum decor board 32.00 0.00 0.00 3 0 65 0 82
+1179 GYPSUM FIBRE TAPE 42.00 200.00 450.00 65 0 49 22 8
+1180 Gypsum filler 25kg 42.00 0.00 0.00 0 0 3 0 45
+1181 gypsum knife 1.00 220.00 350.00 2 0 2 0 0
+1182 gypsum moisture board 2.00 1,300.00 1,450.00 32 0 30 0 0
+1183 gypsum nkifr 0.00 0.00 0.00 0 0 0 0 0
+1184 GYPSUM SCREW 1.5 35.00 0.00 0.00 0 0 9 1 43
+1185 Gypsum screw 3.4*50 10.00 220.00 350.00 0 0 10 0 20
+1186 gypsum screw 3.5*25 9.00 120.00 250.00 0 0 102 21 40
+1187 Gypsum screw 4*16' 2.00 120.00 250.00 0 0 8 5 5
+1188 Gypsum screw 4*40 19.00 200.00 300.00 0 0 3 1 21
+
+No Sales_R AdjSalesP/r PurR.CostC.PriceOn_HandDescription
+1189 GYPSUM SCREW BLUE ESSENTIAL 1''17.00 600.00 750.00 103 0 243 10 147
+1190 GYPSUM STUDS 125.00 115.00 150.00 100 0 916 6 875
+1191 haba -1.00 0.00 0.00 0 0 1 0 -1
+1192 Hack saw blade 19.00 90.00 0.00 35 0 30 1 1
+1193 HACK SAW FRAME 12'' 11.00 307.20 0.00 10 0 1 0 2
+1194 HACKSAW FRAME 12" 3058 0.00 320.00 450.00 0 0 0 0 0
+1195 Hack saw frame - poland 8.00 240.00 0.00 6 0 4 0 6
+1196 half turn walltap 25.00 700.00 1,200.00 25 0 0 0 0
+1197 Hammer mettalic handle 45.00 0.00 0.00 0 0 1 0 46
+1198 Hammer plastic handle 68.00 0.00 0.00 0 0 1 0 69
+1199 hand black large 0.00 0.00 0.00 0 0 0 0 0
+1200 Hand brush 2.00 0.00 0.00 0 0 4 1 2
+1201 Handle 041 224mm black -300.00 120.00 0.00 0 0 0 0 0
+1202 handle alluminium bar 0.00 2,000.00 2,600.00 0 0 0 0 0
+1203 Handle black extra large 190.00 0.00 0.00 300 0 110 0 0
+1204 handle black large 36.00 130.00 0.00 90 0 74 0 20
+1205 handle black small 3.00 0.00 0.00 0 0 88 0 63
+1206 Handle white & gold small 0.00 0.00 0.00 0 0 0 0 0
+1207 HAND RIVERTER 108 0.00 385.00 600.00 0 0 0 0 0
+1208 HAND RIVETER 0.00 369.60 550.00 2 0 2 0 0
+1209 Hand saw 16" 9.00 0.00 350.00 0 0 1 0 10
+1210 HAND SAW 16'' 4.00 384.00 600.00 6 0 2 0 0
+1211 HANDSAW 16" (400MM) 15400 0.00 400.00 850.00 0 0 0 0 0
+1212 HANDSAW 16" 48400 0.00 350.00 650.00 0 0 0 0 0
+1213 HAND SAW 16'' TOP 50 4.00 336.00 550.00 6 0 2 0 0
+1214 hand saw 20'' 0.00 0.00 0.00 0 0 0 0 0
+1215 Hand saw knicker 18'' 3.00 220.00 0.00 6 0 3 0 0
+1216 Hand saw knicker 20'' 0.00 0.00 0.00 0 0 2 0 2
+1217 Hand wash basin 0.00 0.00 0.00 0 0 2 0 2
+1218 HAND WASH BASIN MEDIUM 17.00 1,070.00 1,300.00 26 0 14 1 0
+1219 HARD BROOM 14.00 320.00 400.00 14 0 2 0 2
+1220 Hardplast 1kg 1.00 0.00 0.00 0 0 0 0 1
+1221 Hardplast 2kg 3.00 0.00 0.00 0 0 0 0 3
+1222 Hardplast 4kg 14.00 0.00 0.00 0 0 3 0 17
+1223 Hardplast wood filler 400grams 12.00 0.00 0.00 0 0 11 0 23
+1224 Harmony emulsion 20ltr 0.00 0.00 2,000.00 0 0 0 0 0
+1225 HARRIS BRUSH 1'' 111.00 70.00 100.00 105 0 101 6 69
+1226 HARRIS BRUSH 1/2'' 8.00 55.00 80.00 0 0 33 0 31
+1227 HARRIS BRUSH 2'' 14.00 120.00 200.00 314 0 339 7 32
+1228 HARRIS BRUSH 3'' 32.00 185.00 300.00 134 0 56 1 -47
+1229 HARRIS BRUSH 3/4'' 31.00 0.00 0.00 55 0 40 4 12
+1230 HARRIS BRUSH 4'' 9.00 250.00 350.00 248 0 288 9 39
+1231 HARRIS BRUSH 5'' 62.00 330.00 450.00 90 0 66 2 36
+1232 HARRIS BRUSH 6'' 24.00 430.00 500.00 315 0 482 23 162
+1233 Hasps and Staples 2'' 91.00 0.00 0.00 1 0 6 0 96
+1234 Hasps and Staples 2.5'' 0.00 0.00 0.00 0 0 0 0 0
+
+No Sales_R AdjSalesP/r PurR.CostC.PriceOn_HandDescription
+1235 Hasps and Staples 3'' 77.00 0.00 0.00 1 0 14 0 88
+1236 HDPE MALE ADAPTOR 1/2 60.00 50.00 90.00 22 0 6 0 44
+1237 HDPE PIPE PN 1/2'' 50.00 4,800.00 5,200.00 2 0 2 0 50
+1238 HEAT GUN 200078 0.00 1,900.00 2,500.00 0 0 1 0 1
+1239 HEAT GUN TOP 50 0.00 1,724.00 2,500.00 2 0 2 0 0
+1240 helen 4ltr 0.00 0.00 0.00 2 0 2 0 0
+1241 Helment (white) -1.00 0.00 350.00 0 0 1 0 0
+1242 Helmet Blue 0.00 0.00 0.00 0 0 1 0 0
+1243 Helmet red 4.00 0.00 0.00 0 0 0 0 4
+1244 Helmet white 9.00 0.00 0.00 0 0 0 0 9
+1245 Hemp joint per foot 14.00 0.00 100.00 20 0 6 0 0
+1246 Hermosa ecoplast cream 20ltr 8.00 1,700.00 2,100.00 0 0 7 0 15
+1247 HERMOSA ECO-PLAST EMULSION 
+WHITE 20L
+0.00 1,600.06 2,500.00 20 0 0 0 0
+1248 Hermosa ecoplast soft white 20ltr 0.00 1,700.00 2,100.00 0 0 0 0 0
+1249 Hermosa ecoplastwhite 20ltr 2.00 1,700.00 2,100.00 0 0 4 0 5
+1250 Hermosa high gloss black 4ltr 0.00 0.00 0.00 0 0 0 0 0
+1251 Hermosa high gloss brilliant white 4ltr 1.00 0.00 0.00 4 0 0 0 -3
+1252 Hermosa high gloss metal primer grey 4ltr-1.00 0.00 0.00 0 0 1 0 0
+1253 Hermosa high gloss true blue 4ltr 3.00 0.00 0.00 4 0 1 0 0
+1254 Hermosa skimcoat filler trade 25kg 76.00 700.03 1,100.00 219 0 60 9 0
+1255 Hermosa supercovermatt cream 20ltr 4.00 0.00 3,800.00 0 0 10 1 5
+1256 Hermosa supercovermatt  cream 4ltr 1.00 0.00 0.00 2 0 1 0 0
+1257 Hermosa supercovermatt softwhite 20ltr4.00 3,400.00 3,800.00 0 0 1 0 5
+1258 Hermosa supercovermatt soft white 4ltr0.00 0.00 0.00 3 0 5 1 1
+1259 Hermosa supercovermatt white 20ltr 52.00 3,400.00 4,100.00 52 0 16 0 0
+1260 Hermosa supercovermatt white 4ltrs 1.00 850.00 1,100.00 11 0 6 0 -4
+1261 HEX KEY 2.00 374.40 0.00 2 0 0 0 0
+1262 HEX KEY 11091 0.00 390.00 600.00 0 0 0 0 0
+1263 hi cover white 4ltr 0.00 0.00 0.00 4 0 4 0 0
+1264 HIGH GLOSS THINNER TUBES 1LTR12.00 240.00 400.00 12 0 0 0 0
+1265 HIGH LEVEL CISTERN -4.00 0.00 0.00 0 0 4 0 0
+1266 HIGH PRESSURE WASHER 1.00 12,000.00 0.00 1 0 0 0 0
+1267 HIGH PRESSURE WASHER 15 150280.00 12,500.00 14,500.00 0 0 0 0 0
+1268 HIGH TECH SILICONE 33.00 310.00 550.00 5 0 4 0 32
+1269 Hinges 2" 0.00 0.00 0.00 4 0 20 0 0
+1270 hold handle 54.00 75.00 0.00 100 0 46 0 0
+1271 Hole handle black large 0.00 0.00 0.00 0 0 0 0 0
+1272 Hole handle black medium 8.00 0.00 0.00 0 0 68 0 76
+1273 Hole handle gold large 0.00 75.00 0.00 0 0 0 0 0
+1274 Hole handle Gold medium 0.00 0.00 0.00 0 0 0 0 0
+1275 hole section 5.00 0.00 0.00 88 0 83 0 0
+1276 hole section 2*2*16 guage 0.00 0.00 0.00 50 0 50 0 0
+1277 hook 38.00 0.00 0.00 0 0 12 0 50
+1278 Hook clip screw size #2 3.00 100.00 0.00 0 0 2 0 10
+1279 Hoop iron rolls 3.00 0.00 0.00 10 0 9 2 0
+1280 hose pipe braided1\2 1.00 0.00 0.00 0 0 0 0 1
+
+No Sales_R AdjSalesP/r PurR.CostC.PriceOn_HandDescription
+1281 hose pipe braided 3\4 1.00 2,250.00 3,560.00 0 0 2 0 3
+1282 Hose pipe clear 0.5*120 1.00 0.00 0.00 5 0 4 0 0
+1283 Hose pipe clear 0.5*60 1.00 0.00 0.00 0 0 0 0 1
+1284 Hose pipe clear 3/4*60 1.00 725.00 0.00 0 0 0 0 1
+1285 HOSE PIPE PER METER -28.00 100.00 200.00 0 0 44 0 6
+1286 hose zebra 1\2 52.00 0.00 0.00 0 0 0 0 52
+1287 HYDROCHLORIC ACID 1LTR 7.00 165.00 350.00 19 0 19 0 7
+1288 HYDROCHLORIC ACID 5L 1.00 750.00 800.00 16 0 11 0 -4
+1289 ice green 1ltr -2.00 0.00 0.00 0 0 2 0 0
+1290 ice green 4ltrs 0.00 0.00 0.00 0 0 0 0 0
+1291 IG 380 0.00 0.00 0.00 0 0 0 0 0
+1292 igco star screw 0.00 0.00 0.00 0 0 0 0 0
+1293 IMPACT DRILL 6808 680W 0.00 0.00 4,500.00 0 0 2 0 0
+1294 IMPACT DRILL 680W TOP 50 2.00 2,496.00 0.00 4 0 0 0 -2
+1295 IMPACT DRILL 8108W -3.00 3,300.00 5,500.00 0 0 3 0 0
+1296 IMPACT DRILL 810W TOP 50 2.00 3,168.00 0.00 4 0 1 0 -1
+1297 IMPACT SCREW DRIVER BIT 2.00 406.20 700.00 2 0 0 0 0
+1298 IMPACT SCREW DRIVER SET BIT 13333.00 420.00 650.00 4 0 1 0 0
+1299 IMPERNEUCE 1LTRS 18.00 965.00 1,400.00 18 0 35 0 35
+1300 IMPERNEUCE 4LTRS 20.00 3,459.00 4,200.00 33 0 24 4 7
+1301 Incco Drill -2.00 0.00 0.00 0 0 2 0 0
+1302 Incco ectrical test kit -2.00 0.00 0.00 0 0 1 0 0
+1303 incco foot 5m 0.00 0.00 0.00 0 0 0 0 0
+1304 Incco hand saw 16" 2.00 0.00 0.00 8 0 7 0 0
+1305 Incco hand saw 20" 0.00 0.00 850.00 0 0 1 0 0
+1306 inco heat gun 2000W 0.00 3,200.00 4,200.00 0 0 2 0 2
+1307 INCQO WATER PUMP 87.00 3,000.00 4,500.00 2 0 19 0 88
+1308 Indicator locks -2.00 0.00 0.00 0 0 2 0 0
+1309 INGCO SPIRIT LEVEL 14'' 9.00 250.00 500.00 0 0 11 0 10
+1310 ingco staples -1.00 0.00 0.00 0 0 4 0 2
+1311 ingco star screw 2.00 0.00 0.00 0 0 9 0 10
+1312 ingco tape measure 5mtr 1.00 250.00 400.00 1 0 10 0 10
+1313 Innco Circular machine -1.00 0.00 0.00 0 0 1 0 0
+1314 Innco gloves 0.00 0.00 0.00 0 0 2 0 2
+1315 innco makita blade 7" 60T 0.00 0.00 0.00 1 0 2 0 1
+1316 inspection bend 4'' 6.00 170.00 0.00 14 0 24 0 16
+1317 INSPECTION MAGIC BEND 4'' -1.00 180.00 350.00 0 0 1 0 0
+1318 Inspection Tee 4" 0.00 0.00 0.00 0 0 2 0 2
+1319 insulating tape -1.00 0.00 0.00 3 0 4 0 0
+1320 Insulating tape Black 0.00 90.00 150.00 0 0 0 0 0
+1321 interseal tape in mtr 18.50 0.00 0.00 20 0 2 0 0
+1322 INVERTER MMA WELDING 20069 0.00 12,500.00 15,500.00 0 0 0 0 0
+1323 Inverter MMNA Welding machine 200A1.00 12,000.00 13,500.00 2 0 0 0 -1
+1324 INVERTER WELDING MACHINE 18059 
+180A
+0.00 11,800.00 14,500.00 0 0 0 0 0
+1325 inveter MMA welding machine 180A 2.00 11,328.00 14,000.00 2 0 0 0 0
+1326 Ips bend 1" 3.00 0.00 0.00 0 0 0 0 3
+
+No Sales_R AdjSalesP/r PurR.CostC.PriceOn_HandDescription
+1327 IPS Bend 1/2' 13.00 50.00 70.00 12 0 2 0 2
+1328 Ips Bend 3/4" 232.00 0.00 0.00 0 0 6 0 238
+1329 IPS elbow 1' 2.00 0.00 0.00 6 0 6 0 2
+1330 IPS elbow 1/2'' 49.00 35.00 50.00 174 0 150 0 25
+1331 Ips elbow 3/4'' 12.00 19.00 60.00 80 0 58 0 -10
+1332 IPS hex nipple 1/2' 2.00 18.00 0.00 3 0 16 0 15
+1333 IPS nipple 1' 22.00 0.00 0.00 0 0 40 2 48
+1334 IPS Nipple 1/2'' 76.00 0.00 0.00 46 0 52 0 78
+1335 IPS nipple 3/4' 173.00 40.00 70.00 0 0 68 0 234
+1336 IPS  pipe 1/2'' 0.00 0.00 0.00 0 0 0 0 0
+1337 IPS PIPE 1/2'' 10.00 380.00 550.00 0 0 17 0 20
+1338 IPS PIPE 32mm 1'' -5.00 650.00 850.00 0 0 1 0 -4
+1339 IPS Pipe 3/4 2.00 280.00 500.00 5 0 36 1 32
+1340 IPS Redusing bush 1*3/4 41.00 0.00 0.00 0 0 3 0 41
+1341 Ips R/socket 3/4*1/2" 19.00 0.00 0.00 0 0 7 0 26
+1342 IPS socket 1' 58.00 0.00 0.00 0 0 4 0 62
+1343 IPS SOCKET 1/2'' 45.00 35.00 50.00 95 0 95 0 45
+1344 IPS SOCKET 3/4'' 150.00 35.00 60.00 50 0 147 0 247
+1345 IPS TANK CONNECTOR 1'' -1.00 280.00 400.00 7 0 14 0 5
+1346 IPS TANK CONNECTOR 3/4'' 11.00 175.00 350.00 13 0 2 0 0
+1347 IPS TEE 1' 39.00 50.00 70.00 0 0 7 2 43
+1348 IPS TEE 1/2'' 48.00 35.00 50.00 15 0 65 0 94
+1349 IPS TEE 3/4'' 5.00 35.00 70.00 0 0 15 0 20
+1350 IPS union 1' 7.00 100.00 150.00 9 0 7 2 0
+1351 IPS union 1/2'' 26.00 50.00 100.00 21 0 42 0 46
+1352 IPS union 3/4'' 5.00 80.00 120.00 5 0 23 1 16
+1353 Iron clips 3/4" 0.00 0.00 20.00 0 0 0 0 0
+1354 IRON SHEET 12.00 0.00 1,000.00 1 0 17 8 20
+1355 Izomix water proof grout beige 3kg 8.00 0.00 0.00 0 0 6 0 14
+1356 Izomix water proof grout cream 3kg 13.00 0.00 0.00 0 0 5 0 18
+1357 JASMIN SUPERTHINNER 4.4L 23.00 900.00 1,200.00 27 0 4 0 0
+1358 JASMIN THINNER 1LTRS 3.00 190.00 350.00 32 0 28 0 0
+1359 JASMIN THINNER 5L 11.00 899.00 1,000.00 75 0 73 0 9
+1360 Jasmi white spirit  1ltr 1.00 0.00 0.00 1 0 0 0 0
+1361 Jembe big 0.00 0.00 0.00 0 0 0 0 0
+1362 Jembe medium 3.00 0.00 1,200.00 8 0 6 0 0
+1363 Jembe small 0.00 0.00 0.00 0 0 1 0 0
+1364 Jembe stick 2.00 0.00 0.00 0 0 18 0 20
+1365 JIG SAW 2.00 3,360.00 4,500.00 3 0 1 0 0
+1366 JIG SAW 0.00 0.00 0.00 5 0 5 0 0
+1367 JIG SAW 57028 3.00 3,500.00 5,500.00 0 0 0 0 3
+1368 Jinlaili lock 0.00 0.00 0.00 0 0 0 0 0
+1369 J.S LOCK 0.00 1,300.00 1,800.00 0 0 0 0 0
+1370 JUA KALI LOCK 'CHAPPY' 0.00 100.00 150.00 0 0 0 0 0
+1371 jungle green 1ltr 0.00 0.00 0.00 0 0 1 0 0
+1372 Just yellow 4ltr -1.00 0.00 0.00 0 0 1 0 0
+
+No Sales_R AdjSalesP/r PurR.CostC.PriceOn_HandDescription
+1373 Kansai wall putty filler 25kg 2.50 0.00 0.00 0 0 1 0 3
+1374 kapci body filler 2.5kg 1.00 0.00 0.00 0 0 1 0 2
+1375 Ken plastic pipe 1/2by 15m 0.00 0.00 0.00 0 0 0 0 0
+1376 Ken plastic pipe 3/4*60ft 0.00 0.00 0.00 0 0 0 0 0
+1377 Ken plastic pipe3/4 by 15m -6.00 0.00 0.00 0 0 6 0 0
+1378 Kitchen hanger 1.00 0.00 0.00 0 0 1 0 2
+1379 Kitchen sink big [pecker] 20.00 0.00 0.00 0 0 0 0 20
+1380 Kitchen sink double 0.00 0.00 0.00 1 0 3 0 2
+1381 Kitchen sink double bowl 0.00 3,750.00 4,500.00 0 0 0 0 0
+1382 Kitchen sink fitting 0.00 0.00 0.00 0 0 0 0 0
+1383 Kitchen sink single 5.00 1,050.00 1,800.00 0 0 10 1 14
+1384 Kitchen sink  single small -1.00 0.00 0.00 3 0 4 0 0
+1385 knicker 4*40 5.00 0.00 0.00 0 0 0 0 5
+1386 knicker 4*40 0.00 0.00 0.00 0 0 0 0 0
+1387 knicker screw 4*50 1.00 0.00 0.00 0 0 0 0 1
+1388 knicker screws 4*25 0.00 0.00 0.00 0 0 0 0 0
+1389 knicker screws 4*30 0.00 0.00 0.00 0 0 0 0 0
+1390 kniker hand saw 350MM14'' 0.00 0.00 0.00 0 0 4 0 4
+1391 KNITTED & PVC GLOVES 4.00 52.80 0.00 5 0 1 0 0
+1392 Knob brown 0.00 0.00 0.00 0 0 5 0 5
+1393 knob gold 0.00 0.00 0.00 6 0 6 0 0
+1394 Knob sapeli 0.00 0.00 0.00 0 0 0 0 0
+1395 Knob white 0.00 0.00 0.00 0 0 0 0 0
+1396 LABORATORY TAP 7.00 1,300.00 2,000.00 10 0 3 0 0
+1397 Laminated particles 0.00 0.00 0.00 0 0 96 48 48
+1398 leather brown 4ltr 0.00 0.00 0.00 0 0 1 0 0
+1399 liberty grey 4 ltr 0.00 2,228.34 0.00 0 0 1 0 0
+1400 light oak Varnish red 1ltr 0.00 0.00 0.00 0 0 12 0 0
+1401 Lincy locks 1.00 0.00 0.00 1 0 1 0 1
+1402 LIPPING 123.00 0.00 0.00 0 0 116 3 236
+1403 LIPPING AMERICAN WALLNUT 302.00 750.00 1,200.00 2 0 1 0 300
+1404 Lipping black 19.00 0.00 0.00 50 0 31 0 0
+1405 Lipping cherry 0.00 750.00 1,200.00 2 0 4 0 4
+1406 Lipping cherry in meters 19.00 7.00 0.00 0 0 181 0 100
+1407 lipping coimbra 0.00 0.00 0.00 0 0 0 0 0
+1408 Lipping combra 0.00 7.00 20.00 21 0 23 0 4
+1409 Lipping dark brown 0.00 750.00 0.00 0 0 0 0 2
+1410 lipping dark wallnut 459.00 0.00 0.00 0 0 44 0 503
+1411 lipping dark wallnut mtr 0.00 0.00 0.00 60 0 70 0 10
+1412 Lipping etimo per mtr 5.00 10.00 20.00 0 0 45 0 50
+1413 Lipping Grey dark 1.00 0.00 0.00 25 0 32 0 8
+1414 lipping havard cherry in mtr 3.00 0.00 0.00 50 0 47 0 0
+1415 lipping honey bee -1.00 750.00 1,200.00 2 0 3 0 0
+1416 LIPPING IN M 381.00 10.00 30.00 1 0 120 0 500
+1417 Lipping light grey -1.00 0.00 0.00 0 0 18 0 12
+1418 Lipping Roll teck 100m 2.00 750.00 1,200.00 3 0 1 0 0
+
+No Sales_R AdjSalesP/r PurR.CostC.PriceOn_HandDescription
+1419 Lipping sapeli 0.00 0.00 0.00 0 0 2 0 2
+1420 lipping sapeli in meter 52.00 0.00 0.00 0 0 148 20 150
+1421 LIPPING SUMMERROCK ROLL 2.00 750.00 1,200.00 2 0 0 0 0
+1422 Lipping white 1,002.00 7.50 1,200.00 1700 0 140 3 -561
+1423 Lipping white cherry 1.00 7.00 0.00 0 0 0 0 2
+1424 lipping white mts 3.00 10.00 20.00 0 0 147 0 150
+1425 Lirlee silver flex 125mm 0.00 0.00 0.00 0 0 0 0 0
+1426 Lirlee soap holder 0.00 0.00 0.00 0 0 0 0 0
+1427 Lirlee soap LR6002B 0.00 0.00 0.00 0 0 0 0 0
+1428 Lirlee spout sink mixer triangular knob 0.00 0.00 0.00 0 0 0 0 0
+1429 Lirlee tissue holder 6.00 260.00 0.00 12 0 6 0 0
+1430 LIRLEE WATER METER PLASTIC 21.00 800.00 1,200.00 10 0 10 1 0
+1431 LITHIUM ION CORDLESS 4.00 2,112.00 0.00 4 0 0 0 0
+1432 LITHIUM ION CORDLESS DRILL 12V 1.00 3,216.00 0.00 4 0 3 0 0
+1433 LITHIUM ION GRASS TRIMMER 1.00 6,096.00 0.00 1 0 0 0 0
+1434 Lockable tap 1/2 -1.00 400.00 550.00 0 0 1 0 0
+1435 Lockable tap 3/4 3.00 430.00 650.00 0 0 5 0 6
+1436 lock bit 0.00 150.00 200.00 1 0 1 0 0
+1437 Long wall tap(oval handle) 11.00 420.00 650.00 12 0 20 1 18
+1438 love 1.00 0.00 0.00 0 0 0 0 0
+1439 love charm 0.00 0.00 0.00 0 0 0 0 0
+1440 love portion 1.00 0.00 0.00 0 0 0 0 1
+1441 Low level cistern 7.00 0.00 0.00 0 0 5 0 12
+1442 maasai red 20ltr 5.00 10,563.44 0.00 0 0 0 0 0
+1443 maasai red 20ltr 2.00 0.00 0.00 0 0 1 0 2
+1444 Maat gold angle valve 1/2 20.00 0.00 0.00 0 0 0 0 20
+1445 machine wire brush 0.00 0.00 0.00 1 0 1 0 0
+1446 MACNOX Red oxide 1kg 9.50 220.00 0.00 12 0 6 0 3
+1447 magic connector -1.00 0.00 0.00 3 0 9 3 0
+1448 magic flex 4'' 89.00 0.00 0.00 4 0 31 0 114
+1449 Magic flex brazilian 0.00 65.00 0.00 0 0 4 0 0
+1450 Magic flex chrome 1/2'' 43.00 100.00 0.00 12 0 2 0 33
+1451 Magic flex kenplastic 1/2'' 0.00 55.00 0.00 0 0 0 0 0
+1452 MAGIC FLEX PLASTIC 1/1/2 30.00 100.00 200.00 32 0 2 0 0
+1453 MAGIC FLEX PLASTIC 1/1/4'' 41.00 100.00 200.00 44 0 3 0 0
+1454 Magnetic catch extra large 0.00 0.00 0.00 0 0 0 0 0
+1455 Magnetic catch large 0.00 0.00 0.00 0 0 0 0 0
+1456 Magnetic catch medium 0.00 0.00 0.00 0 0 0 0 0
+1457 Magnetic catch small 0.00 0.00 0.00 0 0 0 0 0
+1458 magnetic push catch double 7.00 0.00 0.00 0 0 13 0 20
+1459 magnito 4ltr 0.00 0.00 0.00 0 0 0 0 0
+1460 magnolia 4ltr 1.00 2,259.30 0.00 2 0 9 0 0
+1461 MAHOGANY SPIRIT -9.00 0.00 0.00 5 0 28 0 14
+1462 Mahogany stain 1ltr 99.00 0.00 1,000.00 0 0 4 0 100
+1463 Mahogany stain in spoon 470.00 0.00 50.00 2 0 38 0 506
+1464 Mahogany stain[spirit] in spoon 501.00 0.00 50.00 81 0 141 6 555
+
+No Sales_R AdjSalesP/r PurR.CostC.PriceOn_HandDescription
+1465 Mahogany stain varnish 1ltr 100.00 0.00 0.00 0 0 5 0 100
+1466 Mahogany stain [water] in spoon 123.00 20.00 49.00 193 0 135 0 45
+1467  Mahogany varnish 4lts -6.00 2,581.77 2,800.00 0 0 1 0 0
+1468 Makson Lock 0.00 0.00 0.00 0 0 0 0 0
+1469 MALE ADOPTER 1'' 17.00 0.00 0.00 33 0 16 0 0
+1470 male adoptor3\4 0.00 0.00 0.00 5 0 5 0 0
+1471 MALPA BIT 12.00 220.00 450.00 5 0 6 0 13
+1472 Malpa hinges boring bit 35mm 88.00 0.00 0.00 0 0 45 0 142
+1473 MALPA HYDAURIC 65.00 90.00 150.00 301 0 1047 62 749
+1474 manhole 12*12 0.00 0.00 0.00 10 0 14 1 2
+1475 MAN HOLE 15*15 0.00 780.00 1,000.00 3 0 4 0 1
+1476 MAN HOLE 18*18 -1.00 620.00 1,400.00 0 0 16 1 1
+1477 Manhole 18*24 21.00 1,380.00 0.00 37 0 17 1 0
+1478 Manhole cover 18*18 14.00 620.00 0.00 19 0 5 0 0
+1479 Manila rope yellow small -1.00 0.00 100.00 0 0 1 0 0
+1480 Manila yellow rope big 2.00 0.00 0.00 0 0 1 0 3
+1481 MAPALASTIC -1.00 0.00 0.00 0 0 1 0 0
+1482 Marble sheet 1.00 0.00 0.00 11 0 14 0 0
+1483 MARINE BOARD 90.00 2,050.00 2,350.00 4 0 19 0 100
+1484 Maroo glue 1/2 kg 2.00 130.00 400.00 16 0 12 1 -3
+1485 Maroo glue 1/4 kg 9.00 75.00 150.00 17 0 6 0 -2
+1486 Maroo glue 1kg 0.00 220.00 550.00 6 0 5 0 0
+1487 MARUTHI 0.00 860.00 1,000.00 40 0 40 0 0
+1488 MASKING TAPE 1' 0.00 18.00 100.00 0 0 28 0 28
+1489 Masking tape 1/2'' 607.00 0.00 0.00 0 0 8 0 615
+1490 Masking tape 2'' 0.00 105.00 0.00 33 0 38 0 5
+1491 Masking tape 3/4'' 200.00 18.00 0.00 36 0 112 0 276
+1492 MASONARY DRILL BITS SET 5.00 264.00 500.00 5 0 0 0 0
+1493 MASON BIT 10MM 0.00 53.00 180.00 0 0 1 0 1
+1494 MASON BIT 12MM 0.00 60.00 200.00 0 0 2 0 2
+1495 MASON BIT 4MM 0.00 20.00 50.00 0 0 4 0 4
+1496 MASON BIT 6MM 3.00 38.00 100.00 0 0 2 0 5
+1497 MASON BIT 8MM 14.00 48.00 150.00 1 0 3 0 16
+1498 MASON HAMMER 2.5LB 3.00 280.00 400.00 0 0 2 0 5
+1499 MASON HAMMER 2LB 2.00 240.00 350.00 0 0 5 0 7
+1500 mason hammer 3LB 1.00 0.00 0.00 0 0 0 0 1
+1501 MASONRY DRILL BIT SET 3055 0.00 275.00 500.00 0 0 0 0 0
+1502 MCB 100A 0.00 880.00 1,500.00 0 0 0 0 0
+1503 MCB 10A 51.00 250.00 500.00 51 0 0 0 0
+1504 MCB 20A 0.00 250.00 500.00 0 0 0 0 0
+1505 MCB 32A 0.00 250.00 500.00 0 0 0 0 0
+1506 MDF Black cherry board 4.00 3,050.00 3,200.00 4 0 55 0 55
+1507 MDF board 1.00 0.00 3,200.00 35 0 396 52 197
+1508 MDF BOARD HONEY BEE 12.00 2,700.00 3,000.00 1 0 41 1 51
+1509 MDF Board royal teak 4.00 0.00 0.00 0 0 23 0 27
+1510 mdf glossy 0.00 5,600.00 8,000.00 0 0 0 0 0
+
+No Sales_R AdjSalesP/r PurR.CostC.PriceOn_HandDescription
+1511 MDF PLY WHITE 0.00 0.00 0.00 1 0 103 31 46
+1512 mdf screw 1.5 13.00 180.00 300.00 40 0 28 1 0
+1513 MDF Screw 3.5*16 3.00 0.00 0.00 0 0 14 0 5
+1514 MDF SCREW 3.5*16" PCS 0.00 0.00 0.00 0 0 10 0 10
+1515 MDF screw 3" pcs 3.00 0.00 20.00 0 0 67 0 64
+1516 MDF Screw 3'' with plug 1.00 0.00 20.00 20 0 21 0 2
+1517 MDF Screw 4*25 17.00 135.00 0.00 0 0 13 1 29
+1518 MDF Screw 4*30 9.00 190.00 0.00 53 0 91 13 34
+1519 MDF Screw 4*40 30.00 200.00 300.00 40 0 67 13 44
+1520 MDF Screw  4*50 0.00 200.00 350.00 72 0 128 17 71
+1521 MDF Screw  4*60 15.00 200.00 0.00 0 0 7 0 22
+1522 MDF Screw 5*70 44.00 450.00 0.00 0 0 2 0 46
+1523 MDF Screw 5*75 13.00 450.00 0.00 0 0 1 0 14
+1524 MEASURING TAPE 10M 44.00 450.00 650.00 802 0 370 0 -58
+1525 MEASURING TAPE 10M 081025 -1.00 500.00 800.00 0 0 1 0 0
+1526 MEASURING TAPE 5M 08519 0.00 210.00 450.00 0 0 0 0 0
+1527 Melamine door 0.00 0.00 0.00 2 0 9 0 7
+1528 METAL DRILL BIT 12MM 2.00 201.60 350.00 3 0 1 0 0
+1529 METAL DRILL BIT 3MM 4.00 13.44 50.00 10 0 6 0 0
+1530 METAL DRILL BIT 5MM 8.00 28.80 0.00 10 0 2 0 0
+1531 METAL DRILL BIT 5MM 1100603 0.00 40.00 100.00 0 0 0 0 0
+1532 METAL DRILL BIT 6MM 10.00 38.40 0.00 10 0 0 0 0
+1533 METAL DRILL BIT 8MM 4.00 76.80 150.00 5 0 1 0 0
+1534 METAL HOOK 13.00 150.00 250.00 77 0 2 0 -17
+1535 METALLICA COPPER 1L 0.00 1,700.00 3,000.00 2 0 2 0 0
+1536 METALLICA GOLD 1LTR 10.00 1,800.00 3,000.00 16 0 9 0 3
+1537 METALLICA SILVER 1LTR 0.00 1,800.00 2,600.00 18 0 8 0 -10
+1538 Metallic knob 5.00 0.00 0.00 0 0 11 0 16
+1539 meter liner 1.00 0.00 0.00 3 0 2 0 0
+1540 methylated spirit 1/2 0.00 0.00 180.00 0 0 1 0 1
+1541 Mindy padlock 20.00 400.00 750.00 12 0 21 0 34
+1542 Mindy padlock 60mm 9.00 640.00 0.00 12 0 3 0 0
+1543 MITIPLAST GLUE 1/2KG 10.00 160.00 250.00 12 0 3 0 1
+1544 MITIPLAST GLUE 1/4KG 3.00 100.00 180.00 10 0 4 0 -3
+1545 MITIPLAST GLUE 1KG 7.00 311.00 350.00 13 0 17 0 11
+1546 MIXTURE BOARD -1.00 1,350.00 1,500.00 0 0 4 0 0
+1547 Moment concrete nail4'' 1.00 0.00 0.00 0 0 0 0 1
+1548 Moment drywall screw 0.00 0.00 0.00 0 0 0 0 0
+1549 Moment handle black large 24.00 0.00 0.00 0 0 10 0 34
+1550 Moment handle black medium 37.00 0.00 0.00 0 0 6 0 43
+1551 Moment handle black smail 42.00 0.00 0.00 0 0 3 0 45
+1552 Moment handle Gold large 45.00 0.00 0.00 0 0 0 0 45
+1553 Moment handle Gold medium 60.00 0.00 0.00 0 0 24 0 84
+1554 Moment handle Gold small 23.00 0.00 0.00 0 0 0 0 23
+1555 Moment handle silver large 34.00 0.00 0.00 0 0 0 0 34
+1556 Moment handle silver medium 23.00 0.00 0.00 0 0 21 0 43
+
+No Sales_R AdjSalesP/r PurR.CostC.PriceOn_HandDescription
+1557 Moment handle silver small 152.00 0.00 0.00 0 0 0 0 152
+1558 Moment knob lock -8.00 0.00 0.00 0 0 8 0 0
+1559 moment lock 2 lever 8022 AB 1.00 1,800.00 3,000.00 6 0 5 0 0
+1560 Moment lock bathroom door 6.00 700.00 1,200.00 0 0 2 0 8
+1561 moment lock coffee 80.00 700.00 1,200.00 80 0 0 0 0
+1562 moment locks 47.00 700.00 0.00 140 0 93 0 0
+1563 Moment locks 1.00 0.00 0.00 0 0 18 0 20
+1564 MOMENT LOCKS GOLD 0.00 0.00 0.00 0 0 0 0 0
+1565 moment screw 4*25 50.00 0.00 0.00 0 0 0 0 50
+1566 moment screw 4*40 59.00 0.00 0.00 0 0 0 0 59
+1567 moment screw 4*50 4.00 0.00 0.00 0 0 0 0 4
+1568 moment screw 4*60 8.00 0.00 0.00 0 0 0 0 8
+1569 moment screws 4*30 8.00 0.00 0.00 0 0 0 0 8
+1570 moper 0.00 150.00 200.00 0 0 0 0 0
+1571 mopper 0.00 0.00 0.00 0 0 1 0 0
+1572 Mopper 15.00 90.00 150.00 1 0 27 2 39
+1573 morrocan sun duraplast 1.00 0.00 3,100.00 1 0 1 0 0
+1574 Mortise lock 9.00 0.00 0.00 41 0 51 0 18
+1575 MS PLATE 8X4 *4X5.0 0.00 13,300.00 0.00 0 0 0 0 0
+1576 n208-1 0.00 2,500.00 2,800.00 0 0 0 0 0
+1577 NAILS 1/1/2'' BAG 3.00 4,200.00 6,500.00 3 0 2 0 0
+1578 Nail special 2'' 10.50 0.00 0.00 20 0 11 1 0
+1579 Nails special "11/2" per kg 27.50 0.00 250.00 11 0 55 1 62
+1580 Nails special '1' per kg 1.25 0.00 250.00 14 0 31 2 16
+1581 NC CHERRY 4.00 0.00 0.00 0 0 1 0 5
+1582 NC clear matt 4ltr 1.00 0.00 0.00 0 0 0 0 1
+1583 Neel 18B17 1ltr 1.00 24.19 0.00 0 0 1 0 0
+1584 Neuce seal 1ltr 7.00 1,068.71 1,500.00 16 0 38 1 28
+1585 NEUCESEAL 4L 13.00 3,854.22 4,500.00 24 0 22 5 6
+1586 Nickey locks antique 0.00 0.00 0.00 0 0 0 0 0
+1587 niket door lock 3.00 0.00 0.00 0 0 0 0 3
+1588 nikey screw 4*40 7.00 0.00 0.00 0 0 0 0 7
+1589 nipple meter 0.00 150.00 250.00 0 0 2 1 0
+1590 no 0 bundle 0.00 0.00 0.00 1 0 1 0 0
+1591 Non return valve 1'' 10.00 1,300.00 1,300.00 10 0 2 0 2
+1592 Non return valve 1/2 0.00 450.00 650.00 0 0 2 1 1
+1593 Non return valve 1.5'' 0.00 0.00 0.00 0 0 0 0 0
+1594 Non return valve 2'' 0.00 0.00 0.00 0 0 0 0 0
+1595 Non return valve 3/4 0.00 0.00 0.00 0 0 4 1 0
+1596 Non return valve 3/4 28.00 650.00 850.00 0 0 2 0 30
+1597 normal moment lock 5807 1.00 0.00 0.00 0 0 1 0 2
+1598 normal moment lock 5868 -2.00 0.00 0.00 0 0 4 0 2
+1599 nozzle spray 0.00 0.00 0.00 1 0 1 0 0
+1600 Nylone rope 4.00 970.00 100.00 54 0 50 0 0
+1601 ORDINARY NAIL 11/2'' 22.25 0.00 0.00 0 0 15 2 25
+1602 Ordinary nail 1/2'' -0.25 0.00 0.00 0 0 0 0 0
+
+No Sales_R AdjSalesP/r PurR.CostC.PriceOn_HandDescription
+1603 Ordinary nail 2'' 45.25 0.00 0.00 39 0 114 0 120
+1604 Ordinary nail 2.5'' 76.00 90.00 180.00 121 0 107 0 51
+1605 Ordinary nail 3'' 0.75 0.00 0.00 35 0 131 4 93
+1606 Ordinary nail 5'' 1.50 0.00 0.00 8 0 33 0 26
+1607 Ordinary nail 6'' 0.00 0.00 0.00 0 0 0 0 0
+1608 Ordinary nails 1' 1.50 0.00 0.00 10 0 11 0 0
+1609 Ordinary nails 4" 87.75 50.00 180.00 0 0 37 0 125
+1610 ORDINARY NAILS PER BAG 0.00 5,500.00 6,000.00 0 0 2 0 2
+1611 Orion bermuda blue APS 18E50 0.00 0.00 0.00 1 0 1 0 0
+1612 Orion cherry red 4ltr 1.00 0.00 0.00 1 0 3 0 3
+1613 ORION CLEAR VARNISH 1/2L 4.00 175.00 300.00 18 0 8 0 -6
+1614 ORION CLEAR VARNISH 1L 5.00 350.00 550.00 12 0 7 0 0
+1615 ORION LIGHT OAK VARNISH 1L 9.00 350.00 550.00 12 0 0 0 -3
+1616 ORION MAHOGANY VARNISH 1\2LTR9.00 175.00 300.00 12 0 0 0 -3
+1617 ORION MAHOGANY VARNISH 1L 7.00 350.00 550.00 12 0 4 0 -2
+1618 Orion methylated spirit 1ltr 4.00 0.00 0.00 1 0 2 0 5
+1619 Orion methylathed spirit 5ltr 1.00 0.00 0.00 3 0 2 0 0
+1620 orion nc etimo 0.00 500.00 1,750.00 1 0 1 0 0
+1621 Orion plastic emulsion catapiller 4ltr 1.00 0.00 0.00 0 0 1 0 2
+1622 Orion roof sealer 1kg 6.00 0.00 0.00 0 0 2 0 8
+1623 Orion roof sealer 200gm 1.00 0.00 0.00 0 0 5 0 6
+1624 Orion roof sealer 300gm 14.00 0.00 0.00 0 0 0 0 14
+1625 Orion shellac 1/2 ltr 1.00 0.00 0.00 7 0 5 0 -1
+1626 Orion shellac 1/4ltr 9.00 0.00 0.00 9 0 0 0 0
+1627 ORION SHELLAC HEAVY 1LTR 8.00 550.00 750.00 375 0 1121 75 50
+1628 ORION SHELLAC LIGHT 1LTR 10.00 370.00 650.00 12 0 24 1 21
+1629 Orion white spirit 1ltr 0.00 0.00 0.00 0 0 1 0 1
+1630 Orion white spirit 5l 0.00 0.00 0.00 1 0 7 0 4
+1631 Orion wood primer 1 ltr 3.00 0.00 0.00 0 0 0 0 3
+1632 Osho ferrox red oxide 1kg 8.00 0.00 0.00 20 0 14 0 1
+1633 Oxford hinges 136.00 130.00 250.00 200 0 156 9 86
+1634 p100 roll -4.00 0.00 0.00 0 0 3 0 0
+1635 Pad bolt 6'' 46.00 0.00 0.00 14 0 30 0 50
+1636 Pad bolt juakali 48.00 50.00 100.00 0 0 2 0 50
+1637 Padlock alarm 0.00 0.00 0.00 0 0 0 0 0
+1638 Padlock yongli 38mm -1.00 0.00 0.00 0 0 1 0 0
+1639 Paigela wall tap 0.00 0.00 0.00 0 0 0 0 0
+1640 Paint remover 1ltr 0.00 0.00 0.00 4 0 4 0 0
+1641 panel clips 1.00 0.00 0.00 0 0 0 0 1
+1642 panel pins 0.00 0.00 0.00 0 0 4 0 2
+1643 panel pins 11\2 22.00 180.00 250.00 25 0 3 0 0
+1644 Panga wooden handle 12'' 10.00 0.00 0.00 0 0 1 0 11
+1645 Panga wooden handle 16'' 0.00 0.00 0.00 0 0 2 0 2
+1646 Paramount cistern 0.00 0.00 0.00 0 0 0 0 0
+1647 parot grey 20 ltr -1.00 0.00 0.00 0 0 1 0 0
+1648 particles board 6.00 0.00 0.00 6 0 0 0 0
+
+No Sales_R AdjSalesP/r PurR.CostC.PriceOn_HandDescription
+1649 patress -1.00 0.00 100.00 0 0 1 0 0
+1650 pattex sl 212 13.00 0.00 0.00 0 0 0 0 13
+1651 PATTEX SUPER GLUE 3G 8.00 15.00 50.00 24 0 38 0 22
+1652 Pawa allied turpentine 5ltr 2.00 0.00 0.00 0 0 1 0 3
+1653 Pawa white spirit 5ltr 0.00 0.00 0.00 0 0 0 0 1
+1654 pcv pipe 1\2*120 2.00 0.00 0.00 15 0 13 0 0
+1655 Pedrollo pump 0.00 0.00 8,800.00 0 0 2 0 2
+1656 Pegada bermuda blue 4ltr 1.00 0.00 0.00 1 0 0 0 0
+1657 PEGLER GATE VALVE 1/2" 8.00 350.00 550.00 0 0 3 1 0
+1658 Pekam bituminus 22.00 550.00 880.00 24 0 2 0 0
+1659 Pekam Turpentine 0.5ltr 9.00 115.00 150.00 43 0 17 0 -16
+1660 Pekam Turpentine 1ltr 155.50 210.00 300.00 327 0 243 11 60
+1661 PEKAM TURPENTINE 5L 50.00 950.00 1,200.00 209 0 174 3 12
+1662 Pekam white spirit 1 lltr 125.00 250.00 350.00 333 0 241 34 -1
+1663 PEKAM WHITE SPIRIT 5L 32.00 1,100.00 1,500.00 279 0 311 18 45
+1664 PERMAPLAST 1.00 11,105.28 13,140.00 5 0 4 0 0
+1665 PERMAPLAST ACCENT 4L 34.00 1,815.00 3,200.00 42 0 8 0 0
+1666 PERMAPLAST DEEP 1L 61.00 743.00 1,000.00 57 0 4 0 8
+1667 PERMAPLAST DEEP 20L -1.00 0.00 0.00 1 0 2 0 0
+1668 PERMAPLAST DEEP 4L 33.00 2,421.00 3,000.00 44 0 15 0 4
+1669 PERMAPLAST PASTEL 4L 44.00 2,315.00 3,200.00 65 0 10 0 -12
+1670 permerplast velum 4ltr 0.00 0.00 0.00 0 0 1 0 0
+1671 Phone handle silver large 0.00 0.00 0.00 0 0 0 0 0
+1672 Phone handle silver medium 0.00 0.00 0.00 0 0 0 0 0
+1673 Phone handle silver small -12.00 0.00 0.00 0 0 12 0 0
+1674 Pillar tap ezuri 0.00 0.00 0.00 0 0 0 0 0
+1675 pillar tap knob 20.00 420.00 0.00 14 0 35 1 40
+1676 Pillar tap special 0.00 0.00 0.00 0 0 0 0 0
+1677 PIPE CLIP 4'' -14.00 15.00 30.00 0 0 17 2 0
+1678 PIPE CLIP 6'' -4.00 20.00 60.00 0 0 4 0 0
+1679 Pipe king 1/2 by 120ft 0.00 0.00 0.00 0 0 0 0 0
+1680 pipe range 4.00 380.00 600.00 5 0 1 0 0
+1681 pipe range 10" 3.00 0.00 0.00 0 0 0 0 3
+1682 pipe range 12" 1.00 0.00 0.00 0 0 0 0 1
+1683 pipe range 14" 1.00 0.00 0.00 0 0 0 0 1
+1684 pipe range 18" 1.00 0.00 0.00 0 0 0 0 1
+1685 pipe range 8" 5.00 0.00 0.00 0 0 2 0 7
+1686 Pipe wrench 10'' 1.00 0.00 0.00 0 0 1 0 2
+1687 Pipe wrench 14'' 1.00 0.00 0.00 0 0 0 0 1
+1688 Pipe wrench 8'' 0.00 0.00 0.00 0 0 4 0 4
+1689 pipr wrench 12'' 1.00 0.00 0.00 0 0 0 0 1
+1690 Plain bends 4'' -1.00 70.00 120.00 7 0 8 0 0
+1691 PLAIN SHEET PER M -1.50 480.00 550.00 0 0 2 0 0
+1692 Plane Knife 5.00 0.00 0.00 0 0 0 0 5
+1693 plascon binder 4ltr 1.00 0.00 0.00 0 0 0 0 1
+1694 plascon damp seal 1.00 0.00 0.00 1 0 0 0 0
+
+No Sales_R AdjSalesP/r PurR.CostC.PriceOn_HandDescription
+1695 Plascon Egerton grey 4ltr 1.00 0.00 0.00 1 0 0 0 0
+1696 Plascon floor paint 1 ltr 1.00 0.00 0.00 0 0 0 0 1
+1697 Plascon light body filler 4.6kg 18.00 1,576.86 0.00 4 0 0 0 14
+1698 Plascon light weight body filler 0.8kg 14.00 337.90 0.00 18 0 4 0 0
+1699 Plascon light weight body filler 2.3kg 2.00 814.42 0.00 3 0 1 0 0
+1700 PLASCON PAINT REMOVER 0.00 2,920.00 0.00 0 0 0 0 0
+1701 Plascon polygloss 4ltr 9.00 2,807.15 0.00 16 0 7 0 0
+1702 Plascon polymatt 4ltr 2.00 3,006.42 0.00 4 0 2 0 0
+1703 PLASCON POLYURETHANE GLOSS 
+VARNISH
+0.00 2,955.00 3,200.00 0 0 0 0 0
+1704 PLASCON POLYURETHENE CLEAR 1L-1.00 955.00 1,200.00 0 0 2 0 1
+1705 PLASCON POLYURETHENE MATT 4L0.00 3,164.00 3,400.00 10 0 12 1 0
+1706 Plascon silk base E 20ltr 10.00 0.00 0.00 0 0 0 0 10
+1707 Plascon silk vinyl emulsion Base W2 
+4LTYR
+8.00 1,992.73 0.00 8 0 1 1 0
+1708 Plascon silk vinyl emulsion  base WO 
+4LTR
+17.00 2,079.37 0.00 18 0 1 0 0
+1709 Plascon std thinner 5ltr 2.00 0.00 1,450.00 3 0 2 0 1
+1710 Plascon supergloss base W3 4LTR 0.00 0.00 0.00 1 0 1 0 0
+1711 Plascon supergloss bermuda  blue 4ltr 0.00 0.00 3,000.00 1 0 3 0 0
+1712 Plascon supergloss black 4ltr 10.00 0.00 0.00 0 0 0 0 10
+1713 Plascon super gloss brilliant white 4ltr 10.00 0.00 0.00 0 0 0 0 10
+1714 Plascon supergloss deco red 4ltr 1.00 0.00 3,000.00 2 0 1 0 0
+1715 Plascon super gloss grey 4ltr 9.00 0.00 0.00 0 0 1 0 10
+1716 Plascon supergloss soft white 4ltr 1.00 0.00 3,000.00 1 0 0 0 0
+1717 plascon tangerine tango 4ltr 0.00 0.00 0.00 0 0 1 0 0
+1718 PLASCON TILE ADHESIVE 4LTR 4.00 2,000.00 2,400.00 0 0 1 0 5
+1719 Plascon tinting base w2 4ltr 10.00 0.00 0.00 0 0 0 0 10
+1720 Plascon two pack pu varnish 0.00 0.00 0.00 1 0 1 0 0
+1721 Plascon undercoat white  4ltr 1.75 0.00 0.00 2 0 0 0 0
+1722 Plascon universal undercoat white 4 ltr1.00 0.00 0.00 0 0 0 0 1
+1723 Plascon vinyl silk base e 4ltr -2.00 0.00 0.00 2 0 4 0 0
+1724 Plascon wall cover brilliant white 20ltr 10.00 0.00 0.00 2 0 13 0 21
+1725 Plascon wall cover emulsion white 20ltr42.00 3,515.00 0.00 53 0 11 0 0
+1726 Plascon weather guard base E 4ltr 0.00 0.00 0.00 0 0 0 0 0
+1727 Plascon weatherguard base W2 4LTR 1.00 2,269.98 0.00 8 0 6 0 0
+1728 Plascon weatherguard base WO 4LTR8.00 2,512.57 0.00 8 0 0 0 0
+1729 Plascon weather guard white 4ltr 0.00 0.00 0.00 0 0 0 0 0
+1730 Plascon white spirit 5ltr 0.00 0.00 1,500.00 11 0 11 0 0
+1731 Plascon woodcare mahogany 1 ltr 1.00 0.00 0.00 0 0 3 0 4
+1732 plascon wood seal 4ltr 2.00 0.00 0.00 4 0 2 0 0
+1733 plastering steel kp r/h 12.00 145.00 350.00 12 0 0 0 0
+1734 Plastering steel (plastic handle) 23.00 145.00 400.00 24 0 11 0 10
+1735 plastering steel riveted 1.00 154.00 300.00 1 0 0 0 0
+1736 Plastering steel( wooden handle) 1.00 180.00 350.00 12 0 23 0 12
+1737 plastering trowel wall master 15.00 170.00 400.00 15 0 0 0 0
+1738 plastic tap 3.00 0.00 0.00 4 0 1 0 0
+1739 Plastic washer1'' 59.00 0.00 0.00 0 0 0 0 59
+
+No Sales_R AdjSalesP/r PurR.CostC.PriceOn_HandDescription
+1740 PLIERS 8'' 10.00 280.00 350.00 0 0 3 0 13
+1741 PLIERS 8'' TOP 50 10.00 316.80 0.00 6 0 1 0 5
+1742 PLUMBOB 1.00 180.00 250.00 0 0 2 0 3
+1743 Plywood 0.00 0.00 0.00 1 0 1 0 0
+1744 polar blue 20ltr 0.00 11,080.40 0.00 0 0 1 0 0
+1745 polen -1.00 0.00 0.00 0 0 1 0 0
+1746 Polishing pad 115mm 10.00 0.00 0.00 0 0 0 0 10
+1747 Polishing pad 150" 11.00 0.00 450.00 1 0 9 2 17
+1748 polish nail 1'' 49.50 168.00 250.00 50 0 1 0 0
+1749 polythene suits -1.00 0.00 0.00 0 0 1 0 0
+1750 POLYURETHENE CROWN CLEAR 
+4LTRS
+3.00 2,855.00 3,200.00 12 0 12 1 0
+1751 PONAL GLUE 1KG 13.00 495.00 650.00 50 0 39 1 1
+1752 PONAL GLUE 4KG 2.00 1,690.00 1,800.00 45 0 38 0 -6
+1753 Ponal proffesional  glue  1/2 kg 14.00 215.00 350.00 39 0 23 1 -3
+1754 Ponal proffesional glue 1/4 kg 11.00 175.00 280.00 25 0 10 0 -4
+1755 POP UP 2.00 450.00 850.00 6 0 8 2 2
+1756 powder pink 4ltr 2.00 2,500.00 0.00 6 0 12 0 0
+1757 PPR DANCO 3/4" 0.00 480.00 650.00 0 0 4 0 4
+1758 PPR ELBOW 1/1/2'' 0.00 80.00 120.00 0 0 0 0 0
+1759 PPR ELBOW 1/2' 6.00 15.00 30.00 0 0 44 0 50
+1760 PPR ELBOW 3/4'' 1.00 20.00 40.00 38 0 87 0 40
+1761 PPR FEMALE ADAPTOR 3/4 30.00 20.00 50.00 4 0 7 0 33
+1762 ppr female adoptor 11\2*1'' 0.00 0.00 0.00 0 0 0 0 0
+1763 ppr female adoptor 11\2*11\2 0.00 0.00 0.00 0 0 0 0 0
+1764 ppr female adoptor 1\2*1\2 0.00 0.00 0.00 0 0 0 0 0
+1765 ppr female adoptor 1''*3\4 0.00 0.00 0.00 0 0 0 0 0
+1766 ppr female adoptor 3\4*1\2 -49.00 0.00 0.00 0 0 99 0 50
+1767 ppr female adoptor 40*11\4 0.00 0.00 0.00 0 0 0 0 0
+1768 PPR FEMALE ELBOW 25*20 -5.00 20.00 50.00 0 0 6 0 0
+1769 PPR FEMALE ELBOW 25*25 -1.00 20.00 50.00 0 0 2 0 0
+1770 ppr female tee 4.00 0.00 0.00 10 0 6 0 0
+1771 ppr female tee 20*1\2 0.00 0.00 0.00 0 0 0 0 0
+1772 ppr female tee 25*1\2 0.00 0.00 0.00 0 0 0 0 0
+1773 ppr female tee 40*1'' 0.00 0.00 0.00 0 0 0 0 0
+1774 ppr female tee 50*11\2 0.00 0.00 0.00 0 0 0 0 0
+1775 PPR male adapter 3/4 -7.00 0.00 0.00 0 0 8 0 1
+1776 PPR MALE ADAPTOR 3/4 12.00 20.00 50.00 1 0 9 0 20
+1777 ppr m elbow -6.00 0.00 0.00 0 0 17 0 7
+1778 PPR PIPE 1'' 0.00 0.00 0.00 6 0 30 1 23
+1779 PPR PIPE 1/2'' 55.00 115.00 200.00 3 0 14 0 64
+1780 ppr pipe 1/2' per mtr 35.00 0.00 40.00 0 0 87 60 62
+1781 Ppr pipe 1/2 roll 3.00 2,800.00 3,500.00 0 0 1 0 4
+1782 ppr pipe 20mm 51.00 115.00 0.00 60 0 9 0 0
+1783 ppr pipe 20 mm EMA 0.00 0.00 0.00 0 0 0 0 0
+1784 PPR PIPE 20MM EPA 20.00 115.00 200.00 20 0 0 0 0
+1785 PPR Pipe 20mm PN20 Danco 50.00 200.00 0.00 50 0 0 0 0
+
+No Sales_R AdjSalesP/r PurR.CostC.PriceOn_HandDescription
+1786 PPR PIPE 25MM DANCO PN20 RED 
+LINE
+56.00 315.00 0.00 57 0 1 0 0
+1787 PPR PIPE 25MM EPA 141.00 200.00 300.00 150 0 9 0 0
+1788 PPR Pipe 32mm EPA 0.00 280.00 0.00 0 0 0 0 0
+1789 PPR PIPE 3/4'' 72.00 210.00 300.00 2 0 44 3 108
+1790 PPR PIPE  3\4 ROLL 0.00 0.00 0.00 1 0 2 0 1
+1791  PPR PIPE 3/4 ROLL 25MM 4.00 4,375.00 0.00 4 0 0 0 0
+1792 PPR PLAIN ELBOW 1 -2.00 40.00 60.00 0 0 3 0 1
+1793 PPR PLAIN SOCKET 98.00 70.00 80.00 0 0 2 0 100
+1794 PPR PLAIN SOCKET 11\2 0.00 70.00 80.00 0 0 0 0 0
+1795 PPR PLAIN SOCKET 1/2'' -2.00 15.00 30.00 0 0 6 0 0
+1796 PPR REDUCING SOCKET 1*3/4" 26.00 0.00 0.00 0 0 9 0 35
+1797 PPR socket 1" 0.00 0.00 0.00 3 0 4 0 1
+1798 PPR SOCKET 25MM 3/4  GREEN 122.00 4.65 0.00 130 0 8 0 0
+1799 PPR socket 3/4" 2.00 0.00 0.00 5 0 56 0 53
+1800 PPR Tee 3/4' 4.00 0.00 0.00 32 0 47 0 15
+1801 PPR UNION 3/4" 16.00 0.00 0.00 0 0 4 0 20
+1802 premium putty 1kg 31.00 0.00 0.00 0 0 14 0 45
+1803 Pressure bend 3'' 0.00 0.00 0.00 1 0 1 0 0
+1804 Pressure pipe 3'' 0.00 0.00 0.00 1 0 1 0 0
+1805 proffesional wood glue 1ltr 0.00 500.00 650.00 0 0 0 0 0
+1806 Promotional discount 7.00 289.20 0.00 7 0 0 0 0
+1807 Prune saw 6.00 0.00 0.00 0 0 0 0 6
+1808 PTG BEND 3" 90* 10.00 130.00 150.00 0 0 0 0 10
+1809 PTG CONNECTOR 0.00 260.00 350.00 0 0 10 0 10
+1810 PTG CONNECTOR BOX 6.00 180.00 250.00 0 0 4 0 10
+1811 PTG CONNER 0.00 280.00 350.00 0 0 0 0 0
+1812 PTG CONVERTER 6.00 130.00 250.00 0 0 4 0 10
+1813 PTG DROPPERS 8.00 350.00 480.00 0 0 2 0 10
+1814 PTG GUTTERS 0.00 800.00 1,200.00 0 0 10 0 10
+1815 PTG HOLDERS 0.00 90.00 120.00 0 0 50 0 50
+1816 PTG INSIDE CONNER 6.00 340.00 480.00 0 0 4 0 10
+1817 PTG OUTSIDE CONNERS 5.00 350.00 450.00 0 0 5 0 10
+1818 PTG  PIPE 3" 0.00 430.00 500.00 0 0 0 0 0
+1819 PTG PIPE 3" 10.00 100.00 150.00 0 0 0 0 10
+1820 PTG PLUG 3" 9.00 120.00 150.00 0 0 1 0 10
+1821 PTG SKEW TEE 3" 12.00 140.00 180.00 0 0 0 0 12
+1822 PU  COATED GLOVES 4.00 81.60 0.00 5 0 4 1 2
+1823 PU COATED GLOVES HAPUG01 0.00 85.00 250.00 0 0 0 0 0
+1824 P.U CORNICE FIBRE 0.00 500.00 600.00 12 0 72 0 60
+1825 pu foam glue 4.00 680.00 1,100.00 2 0 19 0 27
+1826 Pull handle gold small 0.00 0.00 0.00 15 0 15 0 0
+1827 Pull up pillar tap big 0.00 0.00 0.00 0 0 0 0 0
+1828 Pull up pillar tap box shape 0.00 0.00 0.00 0 0 0 0 0
+1829 pumpkin patch 1ltr 0.00 0.00 0.00 0 0 1 0 0
+1830 Push piller tap 0.00 0.00 0.00 0 0 0 0 0
+1831 Putty Bucket 40kg 7.00 1,800.00 2,600.00 8 0 14 1 0
+
+No Sales_R AdjSalesP/r PurR.CostC.PriceOn_HandDescription
+1832 Putty in kg 2,570.00 70.00 100.00 2600 0 30 0 0
+1833 PV5 1ft" 0.00 0.00 0.00 0 0 9 0 9
+1834 PVC adapter 3/4' 0.00 0.00 0.00 0 0 11 0 0
+1835 PVC bend 3" 16.00 0.00 0.00 0 0 4 0 20
+1836 pvc ceiling -1.00 0.00 0.00 8 0 9 0 0
+1837 Pvc ceiling heavy gauge 8.00 4,700.00 6,500.00 8 0 0 0 0
+1838 pvc ceilling in bundles 0.00 0.00 0.00 7 0 7 0 0
+1839 pvc cornices 0.00 300.00 400.00 0 0 0 0 0
+1840 Pvc cross tee 2" 4.00 0.00 0.00 0 0 0 0 4
+1841 Pvc cross tee 4" 3.00 0.00 0.00 0 0 0 0 3
+1842 pvc elbow 11/2" 87.00 0.00 0.00 0 0 0 0 87
+1843 Pvc Elbow 11/4" 5.00 0.00 0.00 0 0 0 0 5
+1844 PVC Elbow 2'' 45 degree 2.00 0.00 0.00 0 0 0 0 2
+1845 PVC elbow 2'' 90degree 113.00 0.00 0.00 0 0 0 0 113
+1846 PVC Elbow 3'' 45 degree 40.00 0.00 0.00 0 0 5 0 45
+1847 PVC Elbow 3'' 90 degree 2.00 0.00 0.00 0 0 3 0 5
+1848 Pvc elbow 4" 6.00 0.00 0.00 0 0 3 0 9
+1849 PVC GLOVES HARK05 0.00 55.00 150.00 0 0 0 0 0
+1850 PVC pipe 1.25'' 20.00 0.00 0.00 0 0 1 0 21
+1851 PVC pipe 1/2 by 120 ft 50.00 0.00 0.00 0 0 50 0 100
+1852 PVC pipe 1/2by 60ft 100.00 0.00 0.00 0 0 0 0 100
+1853 PVC pipe 1.5'' 64.50 250.00 450.00 90 0 2 0 -24
+1854 PVC Pipe 2'' 47.00 280.00 450.00 60 0 1 0 -12
+1855 PVC Pipe 3'' grey 17.00 0.00 0.00 0 0 4 0 21
+1856 PVC Pipe 3'' MG 96.00 380.00 540.00 100 0 4 0 0
+1857 PVC Pipe 3'' white 0.00 340.00 0.00 0 0 0 0 0
+1858 Pvc pipe 4'' brown 38.00 950.00 1,250.00 40 0 2 0 0
+1859 PVC Pipe 4'' grey 12.00 880.00 0.00 0 0 0 0 12
+1860 PVC pipe 4'' orange 8.00 850.00 130.00 10 0 2 0 0
+1861 PVC pipe 4'' white 0.00 780.00 0.00 0 0 0 0 0
+1862 PVC PIPE 6'' GREY 10.00 1,700.00 0.00 10 0 0 0 0
+1863 Pvc plug 11/2" 54.00 0.00 0.00 0 0 0 0 54
+1864 Pvc plug 11/4" 27.00 0.00 0.00 0 0 2 0 29
+1865 Pvc plug 4" 126.00 0.00 0.00 0 0 0 0 126
+1866 Pvc reducer 11/2*11/4" 12.00 0.00 0.00 0 0 0 0 12
+1867 Pvc reducer 1*3" 19.00 0.00 0.00 0 0 0 0 19
+1868 Pvc reducer 2*11/4" 28.00 0.00 0.00 0 0 0 0 28
+1869 PVC Tee "11\2" 28.00 0.00 80.00 1 0 2 0 29
+1870 Pvc tee 11/4" 64.00 0.00 0.00 0 0 0 0 64
+1871 PVC TEE 2'' 1.00 0.00 0.00 0 0 1 0 2
+1872 PVC TEE 3'' 33.00 600.00 800.00 0 0 0 0 33
+1873 Pvc tee 4' 2.00 0.00 0.00 0 0 0 0 2
+1874 PVC water hose pipe 1/2" 1.00 720.00 1,500.00 0 0 1 0 2
+1875 PVC water hose pipe 3/4" 1.00 1,200.00 1,800.00 0 0 2 1 2
+1876 Quarter Round 250ft 1/2" 500.00 0.00 0.00 0 0 530 0 1,030
+1877 QUARTER ROUND FT 0.00 0.00 0.00 0 0 130 0 130
+
+No Sales_R AdjSalesP/r PurR.CostC.PriceOn_HandDescription
+1878 rail 14'' 0.00 0.00 0.00 0 0 0 0 0
+1879 RAWL BOLT M12 0.00 70.00 0.00 0 0 0 0 0
+1880 razor wire green 20.00 1,550.00 2,200.00 20 0 0 0 0
+1881 Razor wire (roll) 20.00 1,000.00 1,600.00 20 0 2 0 0
+1882 Real Roc 0.5mm 125.75 3,650.00 4,000.00 154 0 51 3 3
+1883 Real Roc 2mm 30kg 10.00 3,650.00 4,100.00 281 0 313 6 40
+1884 Real roc 2mm 5kg 0.00 0.00 0.00 0 0 2 0 2
+1885 Real Roc 3mm 30kg 105.00 3,650.00 4,100.00 204 0 188 0 12
+1886 Real roc metalic grey 5kg 0.00 0.00 0.00 0 0 2 0 2
+1887 Reck small 1.00 0.00 0.00 0 0 0 0 1
+1888 red bird green 1ltr -1.00 0.00 0.00 0 0 1 0 0
+1889 Red decor 1.00 0.00 0.00 7 0 6 0 0
+1890 red geremia 1ltr 0.00 0.00 0.00 0 0 1 0 0
+1891 Red oxide H130 1.00 6,400.00 0.00 1 0 0 0 0
+1892 Reducer 2*110mm 1.00 0.00 0.00 0 0 0 0 1
+1893 REDUCING BUSH 2'' 0.00 0.00 0.00 0 0 0 0 0
+1894 reducing bush 3/4 by 1\2 36.00 0.00 0.00 52 0 16 0 0
+1895 Reducing socket 3/4''*1/2 8.00 14.00 0.00 30 0 22 0 0
+1896 RED WIRE 2.5MM SINGLE 0.00 5,680.00 7,500.00 0 0 0 0 0
+1897 RED WIRE 4.0MM SINGLE 0.00 9,200.00 11,500.00 0 0 0 0 0
+1898 RFS5 4LTRS 0.00 0.00 0.00 0 0 0 0 0
+1899 rich chocolate 1ltr 0.00 0.00 0.00 0 0 2 0 0
+1900 ripple green 4ltr 0.00 0.00 0.00 0 0 1 0 0
+1901 Road making thinner 1l 8.00 350.00 450.00 0 0 2 0 10
+1902 Road marking thinner 5ltr 0.00 3,150.00 3,500.00 4 0 4 0 0
+1903 ROBTECH GRINDING DISC 7'' 10.00 170.00 220.00 0 0 3 0 13
+1904 Roller brush 4'' 13.00 75.00 200.00 59 0 50 0 1
+1905 Roller brush 9'' 32.00 90.00 300.00 332 0 546 27 219
+1906 Roller brush P. Kenplastic 241.00 90.00 300.00 300 0 72 9 0
+1907 roller stick 25.00 40.00 80.00 27 0 80 10 68
+1908 ROOFING NAILS BAG 11.00 9,020.00 12,500.00 1 0 0 0 10
+1909 Roofing nails (per kg) 499.25 0.00 250.00 42 0 64 1 520
+1910 ROOFMASTER CLEAR 4L 2.94 2,522.00 3,500.00 3 0 1 0 3
+1911 roof master grey 1ltr -1.00 0.00 0.00 0 0 1 0 0
+1912 Roof master red oxide 4ltr 1.00 0.00 0.00 1 0 0 0 0
+1913 Roof paint brick red 4ltr 0.00 0.00 0.00 0 0 13 0 0
+1914 Roof paint Maroon 4ltr 0.00 0.00 0.00 0 0 3 0 0
+1915 Rooftec cornflower 4ltr -6.00 0.00 0.00 0 0 6 0 0
+1916 rooftech brick red 4ltrs 2.00 0.00 0.00 0 0 0 0 2
+1917 Roof tech paint jungle gren 4ltrs -1.00 2,852.56 0.00 0 0 2 0 0
+1918 ROOFTECH SPAR4 4L 50.00 2,405.00 3,400.00 148 0 10 0 -78
+1919 Rooftec Maroon 4ltr 2.00 0.00 0.00 0 0 2 0 2
+1920 Rooftec terracota 4ltr 1.00 0.00 0.00 0 0 0 0 1
+1921 ROOF WASHER 58.00 50.00 100.00 0 0 7 0 65
+1922 rose 4ltr 0.00 0.00 0.00 0 0 0 0 0
+1923 Rough  and tough steel 8.00 280.00 350.00 4 0 10 1 13
+
+No Sales_R AdjSalesP/r PurR.CostC.PriceOn_HandDescription
+1924 Round cover black/white 0.00 8.00 50.00 0 0 0 0 0
+1925 Round file 20.00 0.00 0.00 0 0 0 0 20
+1926 Round spring weigh scale 0.00 0.00 0.00 0 0 0 0 0
+1927 Roya Hi cover plus cream 4ltr 0.00 0.00 0.00 0 0 0 0 0
+1928 royal floor paint 1l 0.00 850.00 1,000.00 0 0 0 0 0
+1929 royal floor paint1l 0.00 700.00 1,000.00 0 0 0 0 0
+1930 Royal gloss grey 4ltr 1.00 0.00 0.00 0 0 0 0 1
+1931 Royal harmony emulsion plus brilliant 
+white 20 ltr
+0.00 1,700.00 0.00 0 0 0 0 0
+1932 Royal Harmony grey primer 4ltr 0.00 800.00 0.00 0 0 0 0 0
+1933 Royal harmony super wall filler 25kg 1.00 950.00 0.00 0 0 2 0 0
+1934 Royal hi cover cream 4ltrs 0.00 800.00 0.00 4 0 4 0 0
+1935 Royal Hi cover plus brilliant white  20ltr-3.00 3,550.00 0.00 0 0 3 0 0
+1936 Royal Hi cover plus brilliant white 4 ltr -1.00 800.00 0.00 2 0 3 0 0
+1937 Royal Hi cover plus cream 20ltr 0.00 3,700.00 0.00 0 0 0 0 0
+1938 Royal master 2mm" 30kg 0.00 0.00 3,800.00 1 0 2 0 0
+1939 royal master 3mm -1.00 0.00 0.00 0 0 1 0 0
+1940 Royal master base 30kg 4.00 3,700.00 0.00 0 0 1 0 5
+1941 Royal master base 3mm 30kg 0.00 3,700.00 0.00 17 0 21 0 0
+1942 Royal matt base 4ltr 0.00 0.00 0.00 0 0 0 0 0
+1943 ROYAL METALLICA GOLD 1L 8.00 1,800.00 2,500.00 0 0 5 0 15
+1944 ROYAL METALLICA SILVER 1L 0.00 1,800.00 2,500.00 0 0 1 0 1
+1945 royal mint 4ltr 0.00 0.00 0.00 0 0 1 0 0
+1946 ROYAL POLYMIDE 9''COM.ROLL 6.00 237.80 550.00 5 0 1 0 0
+1947 Royal silicone ultraguard 4ltr 1.00 0.00 2,800.00 1 0 2 2 0
+1948 Royal silk base-1 20ltr 1.00 0.00 0.00 0 0 1 1 1
+1949 ROYAL SILK BASE 1-P20L 1.00 10,120.00 15,500.00 0 0 1 0 2
+1950 Royal silk cream4ltr 4.00 0.00 0.00 0 0 6 0 10
+1951 royal soft white 4ltr -1.00 0.00 0.00 0 0 1 0 0
+1952 ROYAL STONEGUARD 4LTR 7.00 1,540.00 1,850.00 25 0 4 0 -14
+1953 Royal super gloss base 1p 4ltr 0.00 2,295.00 0.00 0 0 0 0 0
+1954 Royal super gloss base 3 4ltr 0.00 1,760.00 0.00 0 0 0 0 0
+1955 Royal ultra guard  4ltr 0.00 0.00 0.00 0 0 0 0 0
+1956 Royal vinyl matt blue 4ltr 1.00 0.00 2,500.00 1 0 0 0 0
+1957 Royal Vinyl silk base 1p 4ltr 61.00 2,025.00 2,700.00 1 0 0 0 65
+1958 rubber connector 2.00 0.00 0.00 0 0 9 0 11
+1959 RUBBER WASHERS 7.00 50.00 100.00 5 0 22 0 10
+1960 ruff and tuff 0.5 mm 0.00 3,900.00 4,400.00 2 0 2 0 0
+1961 RUFF AND TUFF 10KG 0.00 0.00 0.00 0 0 4 0 4
+1962 ruff and tuff 2.5mm 0.00 0.00 0.00 3 0 3 0 0
+1963 ruff and tuff 2kg 0.00 0.00 0.00 2 0 2 0 0
+1964 ruff and tuff 6kg 0.00 0.00 0.00 1 0 1 0 0
+1965 Ruff & tuff 2mm orange tan 0.00 0.00 0.00 0 0 1 0 1
+1966 RUFF & TUFF 3MM 30KGS 1.00 3,785.00 4,200.00 1 0 25 2 23
+1967 Ruff & Tuff slate grey 30kg 0.00 0.00 0.00 0 0 1 0 0
+1968 rusty red 1ltr -1.00 0.00 0.00 0 0 1 0 0
+1969 Rusty red weather guard -2.00 0.00 0.00 0 0 2 0 0
+
+No Sales_R AdjSalesP/r PurR.CostC.PriceOn_HandDescription
+1970 SADDLE CLAMP 2*1/2' 16.00 100.00 220.00 19 0 2 0 -1
+1971 saddles 6.00 5.00 0.00 0 0 14 0 20
+1972 sahara wall skimming 25kg 29.00 0.00 0.00 23 0 59 0 48
+1973 SALI LOUVER GRINDING WHEEL  
+WHEEL 4.5*80#
+0.00 700.00 1,200.00 0 0 0 0 0
+1974 Sanding disc P100 0.00 0.00 0.00 0 0 0 0 0
+1975 Sanding disc P120 6.00 85.00 100.00 25 0 26 0 7
+1976 Sanding disc P40 0.00 0.00 0.00 0 0 0 0 0
+1977 Sanding disc P60 1.00 0.00 0.00 2 0 2 1 0
+1978 Sanding disc P80 0.00 0.00 0.00 0 0 0 0 0
+1979 SANDING SEALER SEWECO 1/2L 8.00 320.00 450.00 12 0 6 0 0
+1980 sand papaer belt p120 0.00 180.00 250.00 0 0 0 0 0
+1981 Sand paper disk p40 0.00 0.00 50.00 6 0 6 0 0
+1982 Sand paper No 0 3.00 0.00 0.00 91 0 157 0 69
+1983 Sand paper NO 150 0.00 0.00 0.00 0 0 0 0 0
+1984 sand paper p100 per mtr 49.50 11.50 100.00 263 0 543 35 262
+1985 sandpaper p100 per mtr 17.50 0.00 100.00 35 0 81 1 62
+1986 SAND PAPER P100 ROLL 272.00 1,150.00 1,900.00 12 0 2 1 261
+1987 Sand paper P120 PER METER 642.00 12.50 100.00 100 0 260 2 800
+1988 sandpaper p120 per mtr 34.00 0.00 100.00 218 0 282 4 94
+1989 sandpaper p120 roll 64.50 1,150.00 1,800.00 21 0 13 1 55
+1990 SAND PAPER P120 ROLL 14.00 1,150.00 1,800.00 21 0 33 1 25
+1991 SAND PAPER P36 ROLL 2.00 1,350.00 1,800.00 9 0 7 0 0
+1992 sand paper p40 0.00 0.00 0.00 0 0 0 0 0
+1993 Sand paper P40 146.00 0.00 0.00 0 0 24 3 167
+1994 SAND PAPER P40 2.00 1,200.00 1,800.00 3 0 1 0 0
+1995 Sand paper P40 Per meter 0.00 0.00 100.00 25 0 25 0 0
+1996 Sand paper P60 0.00 0.00 0.00 25 0 38 0 13
+1997 sand paper p60 roll 2.00 1,150.00 1,800.00 4 0 2 0 0
+1998 Sand paper P80 16.00 1,150.00 1,800.00 20 0 6 1 1
+1999 sandpaper p80 per mtr 129.00 12.50 100.00 67 0 153 9 180
+2000 sandpaper p80 roll 11.00 0.00 1,800.00 1 0 14 0 24
+2001 SAND PAPER P80 ROLL 1.00 1,150.00 1,800.00 0 0 5 0 0
+2002 Sanitary ware 0.00 0.00 0.00 0 0 0 0 0
+2003 Sato toilet blue 8.00 0.00 0.00 0 0 0 0 8
+2004 Satto toilet 0.00 9,400.00 0.00 0 0 0 0 0
+2005 SAW BLADE 4.5'' 4.00 412.80 1,000.00 5 0 1 0 0
+2006 Saw file 3.00 0.00 0.00 0 0 5 0 8
+2007 SCANFORD SHOWER STEAMY 6.00 1,100.00 1,800.00 12 0 1 0 -5
+2008 SCRAPPER 08100 0.00 200.00 450.00 0 0 0 0 0
+2009 Scrapper 1'' 27.00 57.00 0.00 26 0 10 0 10
+2010 scrapper 1.5'' 4.00 0.00 0.00 5 0 1 0 0
+2011 Scrapper 2'' 13.00 0.00 0.00 0 0 4 0 17
+2012 Scrapper 3'' 14.00 70.00 0.00 24 0 17 0 8
+2013 Scrapper 6'' 46.00 90.00 0.00 36 0 30 1 25
+2014 SCRAPPER RUBBER HANDLE 4'' 66.00 80.00 150.00 60 0 26 0 32
+2015 SCRAPPER RUBBER HANDLE 5'' 21.00 85.00 150.00 26 0 14 1 8
+
+No Sales_R AdjSalesP/r PurR.CostC.PriceOn_HandDescription
+2016 scrapper rubber handle 6'' 34.00 90.00 250.00 36 0 2 0 0
+2017 screw bit 0.00 0.00 0.00 2 0 22 0 20
+2018 SCREW DIVER SET TOP 50 3.00 427.20 750.00 3 0 0 0 0
+2019 Screw driver 0.00 0.00 0.00 3 0 3 0 0
+2020 SCREW DRIVER SET 0628 0.00 445.00 650.00 0 0 0 0 0
+2021 SCREWS PER PC 314.00 2.50 5.00 0 0 186 0 500
+2022 SE4 20LTRS -2.00 14,500.00 15,500.00 0 0 2 0 0
+2023 seal grey 20 ltr 0.00 13,312.88 0.00 3 0 4 0 0
+2024 seal tape 0.00 0.00 0.00 0 0 1 0 0
+2025 SEAT COVER KENPLASTIC 26.00 370.00 650.00 8 0 11 2 27
+2026 Secatuar Adjustable 5.00 0.00 0.00 0 0 0 0 5
+2027 secatuar small 2.00 0.00 0.00 0 0 0 0 2
+2028 SEEGREAT PPR ROLL 25MM 3.00 4,500.00 0.00 3 0 0 0 0
+2029 SELF DRILLING 1'' 10.00 550.00 850.00 10 0 1 0 1
+2030 SELF DRILLING 1/1/2'' 10.00 550.00 850.00 10 0 3 0 2
+2031 SELF DRILLING 2'' 9.50 550.00 950.00 10 0 8 0 8
+2032 SELF DRILLING 2.5'' 10.00 550.00 950.00 10 0 0 0 0
+2033 Self tapping 1'' 978.00 0.00 0.00 0 0 23 0 1,000
+2034 Self tapping 1.5'' 0.00 0.00 0.00 0 0 0 0 0
+2035 Seweco body filler 1kg 6.00 0.00 0.00 5 0 21 0 19
+2036 Seweco body filler 2.3kg 12.00 0.00 0.00 6 0 8 1 13
+2037 Seweco body filler 4.5kg 16.00 0.00 0.00 0 0 0 0 16
+2038 Seweco clear glossy 4ltr 0.00 0.00 0.00 0 0 1 0 1
+2039 seweco clear vanish 4ltr -4.00 0.00 0.00 0 0 4 0 0
+2040 seweco mahogany varnish 1ltr -1.00 0.00 0.00 0 0 1 0 0
+2041 SEWECO NC CLEAR 1/2L 0.00 320.00 450.00 14 0 23 0 8
+2042 Seweco N/C clear 1ltr 35.00 0.00 0.00 5 0 2 0 32
+2043 SEWECO NC CLEAR 4LTR 8.00 2,000.00 2,300.00 35 0 34 0 1
+2044 SEWECO NC CLEAR GLOSSY 1LTR 6.00 550.00 700.00 38 0 38 0 3
+2045 SEWECO NC CLEAR GLOSSY4ltr 2.00 2,000.00 2,200.00 9 0 11 0 0
+2046 Seweco N/C clear matt 4ltr 12.00 0.00 0.00 0 0 0 0 12
+2047 Seweco NC clear white  4ltrs 9.00 2,000.00 2,200.00 24 0 15 0 0
+2048 Seweco NC primer white 1 ltr 2.00 0.00 0.00 11 0 10 0 1
+2049 seweco nitrocellulose white 4ltr 2.00 0.00 0.00 0 0 2 0 4
+2050 Seweco nitrocelluse whitte 1 ltr -1.00 0.00 0.00 6 0 5 0 -2
+2051 SEWECO PRIMER SURFACE WHITE 4L6.00 1,700.00 2,500.00 0 0 3 0 9
+2052 Seweco PU wood sealer 1ltr 5.00 0.00 700.00 4 0 0 0 1
+2053 SEWECO SANDING SEALER 1ltr 11.00 570.00 700.00 24 0 13 2 0
+2054 SEWECO SANDING SEALER 4ltr 13.00 2,100.00 2,300.00 84 0 68 4 -6
+2055 Seweco std thinner 1ltr 15.25 0.00 0.00 31 0 16 0 0
+2056 Seweco superstandard thinner 1ltr 11.00 240.00 350.00 24 0 25 1 11
+2057 SEWECO SUPERSTANDARD THINNER 
+5L
+5.00 1,200.00 1,300.00 94 0 81 0 -5
+2058 SEWECO SUPERTHINNER 4.4L 32.00 1,200.00 1,400.00 33 0 1 0 0
+2059 Seweco synthetic clear 1ltr 4.00 0.00 0.00 10 0 7 0 1
+2060 Seweco synthetic clear 4ltr 0.00 1,420.00 0.00 22 0 13 0 -9
+2061 SHADED POACH 1 LTR 0.00 0.00 0.00 1 0 1 0 0
+
+No Sales_R AdjSalesP/r PurR.CostC.PriceOn_HandDescription
+2062 shear cutter small 0.00 0.00 0.00 1 0 1 0 0
+2063 shelf holder 4.00 0.00 0.00 20 0 16 0 0
+2064 Shelf tap stand 448.00 20.00 50.00 0 0 52 0 500
+2065 shellac oriod 0.25 ltr 0.00 0.00 0.00 0 0 0 0 0
+2066 SHOE TACK 1'' 4.00 80.00 130.00 0 0 6 0 10
+2067 SHOE TACK 1/2'' 54.00 80.00 130.00 2 0 5 0 57
+2068 SHOE TACK 3/4'' 59.00 80.00 130.00 1 0 4 0 62
+2069 SHOE TACK 5/8'' 10.00 80.00 130.00 8 0 1 0 3
+2070 Shovel 0.00 0.00 0.00 0 0 0 0 0
+2071 shower arm 1.3' -3.00 0.00 0.00 0 0 3 0 0
+2072 Shower head horizon 22.00 1,000.00 1,700.00 40 0 15 0 -2
+2073 Shower head T3 0.00 0.00 0.00 0 0 0 0 0
+2074 Shower head T4 0.00 0.00 0.00 0 0 0 0 0
+2075 SHOWER LORRENZETI 6.00 2,250.00 3,000.00 0 0 2 0 8
+2076 Shower pipe 79.00 0.00 0.00 0 0 26 0 100
+2077 Shower rose 55.00 0.00 0.00 2 0 13 0 66
+2078 SHOWER TRAP 4*2 20.00 135.00 0.00 20 0 0 0 0
+2079 SHS 25X25X14G 0.00 1,050.00 0.00 0 0 0 0 0
+2080 Sika water proofing powder 8.00 0.00 0.00 0 0 3 0 11
+2081 Silcone ultraguard Gold leaf 4ltr -3.00 0.00 3,000.00 0 0 3 0 0
+2082 Silicone black PL100 51.00 348.00 0.00 24 0 3 0 30
+2083 Silicone black PL200 34.00 0.00 0.00 0 0 0 0 34
+2084 Silicone clear 38.00 0.00 0.00 0 0 43 1 80
+2085 Silicone deco red 4ltrs 1.00 2,780.00 3,200.00 3 0 2 0 0
+2086 Silicone glass sealant 61.00 140.00 0.00 122 0 80 5 14
+2087 SILICONE GP CLEAR 87.00 348.00 350.00 48 0 43 0 82
+2088 Silicone gun 45.00 180.00 250.00 4 0 16 3 54
+2089 Silicone pattex 26.00 350.00 450.00 1 0 33 0 58
+2090 SILICONE PL150 22.00 580.00 850.00 0 0 8 0 30
+2091 Silicone ptg 8.00 0.00 0.00 0 0 16 0 24
+2092 SILICONE WATERPROOF SOLUTION 
+5L
+20.00 3,349.00 3,800.00 59 0 32 0 -7
+2093 silik4047 0.00 700.00 950.00 0 0 0 0 0
+2094 silk ash 1 ltr 8.00 0.00 0.00 0 0 2 0 10
+2095 Silk light purple 1ltr 9.00 0.00 0.00 0 0 1 0 10
+2096 silkvinyl soft white 4ltr 38.00 0.00 0.00 1 0 7 0 44
+2097 sillicone exterior soft white 1 ltr 0.00 0.00 0.00 0 0 1 0 0
+2098 sillicone ultraguard ivory 4ltr 0.00 0.00 0.00 2 0 2 0 0
+2099 Sillicone ultraguard (sahara)4ltr 0.00 0.00 0.00 0 0 0 0 0
+2100 sillivone ptg 0.00 0.00 0.00 0 0 0 0 0
+2101 simba cement 0.00 750.00 800.00 25 0 30 0 5
+2102 Simba cement 1.00 789.00 830.00 208 0 459 1 252
+2103 single magnetic push catch -5.00 0.00 0.00 0 0 5 0 0
+2104 sink square bowl HG 7.00 1,000.00 0.00 15 0 8 0 0
+2105 Sink tap with smart pipe 0.00 0.00 0.00 0 0 0 0 0
+2106 SINK WASTE 1/1/2 0.00 100.00 150.00 1 0 2 0 -1
+2107 Sit cover 4.00 0.00 0.00 0 0 1 0 5
+
+No Sales_R AdjSalesP/r PurR.CostC.PriceOn_HandDescription
+2108 skim caat filla 0.00 900.00 1,200.00 0 0 0 0 0
+2109 Slasher 1.00 0.00 0.00 0 0 6 0 4
+2110 snake light in meter 0.00 130.00 200.00 0 0 0 0 0
+2111 SNAP OFF BLADE KNIFE 1.00 110.40 250.00 5 0 4 0 0
+2112 SNAP OFF BLADE KNIFE 11815 0.00 115.00 800.00 0 0 0 0 0
+2113 snitch box double -2.00 0.00 0.00 0 0 2 0 0
+2114 snitch box singlr -2.00 0.00 0.00 0 0 2 0 0
+2115 Soap dish grill 5.00 280.00 0.00 12 0 7 0 0
+2116 Soap holder 001 2.00 0.00 0.00 0 0 3 0 5
+2117 Soap holder 304 EZURI 0.00 0.00 0.00 0 0 0 0 0
+2118 Soap holder LR6001 -1.00 0.00 0.00 0 0 1 0 0
+2119 Soap holder stainless 0.00 0.00 0.00 0 0 0 0 0
+2120 SOCKET 1/2'' RED 93.00 9.00 0.00 95 0 2 0 0
+2121 Socket bit 6mm 10.00 0.00 200.00 10 0 0 0 0
+2122 Sofa leg 3.00 0.00 0.00 0 0 3 0 6
+2123 Soft board 0.00 1,000.00 0.00 4 0 4 0 0
+2124 SOFT BROOM 7.00 255.00 350.00 11 0 4 0 0
+2125 SOFT BRUSH 0.00 100.00 200.00 1 0 1 0 0
+2126 SOFT BRUSH [BROOM] 4.00 150.00 250.00 6 0 5 0 3
+2127 softwhite wall cover 20 ltr 0.00 0.00 0.00 0 0 0 0 0
+2128 SOLAI HIGH GLOSS THINNER 1LTR15.00 240.00 0.00 15 0 1 1 0
+2129 Solai high gloss thinner5ltr 6.00 1,050.00 1,500.00 6 0 0 0 0
+2130 Solai N/C clear 4ltr 13.00 0.00 0.00 1 0 0 0 12
+2131 Solai sanding sealer 4ltr 7.00 0.00 0.00 4 0 0 0 3
+2132 SOLAI SHELLAC 1LTR 35.00 680.00 700.00 124 0 148 5 44
+2133 Solai standard thinner 5ltr 1.00 0.00 1,450.00 8 0 5 0 -2
+2134 Solai synthetic varnish 1ltr 2.00 0.00 0.00 0 0 0 0 2
+2135 Solai sythentic varnish 4ltr 0.00 0.00 0.00 0 0 0 0 0
+2136 Solai varnish gloss 1ltr 0.00 0.00 0.00 0 0 1 0 1
+2137 Solai varnish matt 1 ltr 1.00 0.00 0.00 0 0 0 0 1
+2138 Solai white spirit 1ltr 3.00 0.00 0.00 3 0 0 0 0
+2139 Solai white spirit 5ltr 1.00 0.00 1,500.00 5 0 7 0 1
+2140 Soshana cistern push button 8.00 0.00 0.00 30 0 24 0 2
+2141 sound of music4 ltr 0.00 0.00 3,000.00 0 0 0 0 0
+2142 Spade 6.00 340.00 500.00 16 0 21 0 11
+2143 spc 0.00 4,000.00 4,200.00 0 0 0 0 0
+2144 Spider locks -1.00 0.00 0.00 0 0 1 0 0
+2145 Splai nc clear 4ltr 0.00 0.00 0.00 0 0 0 0 0
+2146 Spout pillar tap star handle 0.00 0.00 0.00 1 0 1 0 0
+2147 Spout piller tap 0.00 0.00 0.00 0 0 5 0 5
+2148 Spout wall tap 6.00 0.00 0.00 0 0 0 0 6
+2149 Spray paint chrome silver 400ml 30.00 300.00 350.00 0 0 9 0 39
+2150 spray paint clear 400ml 1.00 300.00 350.00 0 0 0 0 1
+2151 Spray paint gold 400ml 35.00 230.00 400.00 48 0 32 0 19
+2152 Spray paint matt black 400ml 12.00 200.00 350.00 0 0 6 1 17
+2153 Spray paint orange red 400ml 0.00 300.00 350.00 0 0 0 0 0
+
+No Sales_R AdjSalesP/r PurR.CostC.PriceOn_HandDescription
+2154 Spray paint white 400ml 0.00 300.00 350.00 0 0 3 0 3
+2155 Spring pull out kitchen mixer 0.00 0.00 0.00 0 0 0 0 0
+2156 Square ruler 4.00 0.00 0.00 5 0 5 0 0
+2157 Srapper rubber handle 5'' 11.00 85.00 250.00 12 0 1 0 0
+2158 Stainless steel faucet 0.00 0.00 0.00 0 0 11 0 11
+2159 STAIN MAHOGANY 2LTR 1.00 0.00 0.00 3 0 2 0 0
+2160 stain mahogany 4ltr 0.00 0.00 0.00 0 0 0 0 0
+2161 STAIN MAHOGANY 4LTR 2.00 2,150.00 2,800.00 9 0 8 0 1
+2162 Stand pipe 18ft 0.5 5.00 70.00 150.00 20 0 15 0 0
+2163 Stand pipe 1ft 1/2'' -2.00 0.00 0.00 3 0 5 0 0
+2164 Stand pipe 2ft 1/2'' -21.00 0.00 0.00 0 0 21 0 0
+2165 Stand pipe 2ft 3/4'' 0.00 0.00 0.00 0 0 0 0 0
+2166 Stand pipe 3ft 1/2'' 9.00 0.00 0.00 0 0 1 0 10
+2167 Stand pipe 3ft 3/4'' 9.00 180.00 250.00 10 0 1 0 0
+2168 Star drill bit 3.00 0.00 0.00 5 0 17 0 12
+2169 Star pillar tap 50.00 420.00 0.00 18 0 28 0 60
+2170 Star wall tap short 1.00 0.00 0.00 0 0 5 0 6
+2171 Steel bit 3mm 7.00 50.00 80.00 0 0 8 0 15
+2172 Steel bit 4.5'' 6.00 0.00 0.00 0 0 5 0 11
+2173 steel d10 0.00 880.00 1,100.00 11 0 49 0 38
+2174 Steel d12 0.00 1,300.00 1,450.00 0 0 20 0 20
+2175 steel d8 0.00 0.00 0.00 15 0 67 0 52
+2176 STEEL FILE SET 13.00 864.00 0.00 1 0 0 0 12
+2177 STEEL MEASURING TAPE 10M 9.00 480.00 1,000.00 10 0 1 0 0
+2178 STEEL MEASURING TAPE 5M 24.00 201.50 500.00 24 0 0 0 0
+2179 Steel nail 1'' 16.00 150.00 300.00 35 0 42 8 15
+2180 Steel nail 1.5'' 41.00 155.00 0.00 25 0 53 1 68
+2181 Steel nail 2'' 0.00 150.00 0.00 25 0 52 9 18
+2182 Steel nail 2.5'' 5.00 150.00 300.00 50 0 35 1 -11
+2183 Steel nail 3'' 28.00 150.00 250.00 75 0 76 7 22
+2184 Steel nail 4'' 52.00 150.00 0.00 50 0 22 0 25
+2185 Steel nail 4'' pcs 88.00 3.00 5.00 53 0 70 0 100
+2186 Steel nails 2' pcs 104.00 155.00 5.00 0 0 12 1 100
+2187 steel nails 3'' pcs 97.00 155.00 0.00 0 0 33 0 130
+2188 steel nails per Pc 344.00 2.00 5.00 0 0 60 0 404
+2189 steel nails per pcs -38.00 3.00 5.00 0 0 43 0 5
+2190 step over bend 0.00 0.00 0.00 0 0 0 0 0
+2191 step toilet 8.00 1,955.00 2,300.00 13 0 5 0 0
+2192 S.T Locks 0.00 0.00 0.00 0 0 0 0 0
+2193 Stop cork 56.00 0.00 0.00 4 0 17 0 69
+2194 Stop cork 1/2'' peglar 21.00 350.00 550.00 22 0 1 0 0
+2195 Stop cork concilled 0.00 700.00 0.00 18 0 19 1 0
+2196 Stop cork ordinary 1'' 0.00 0.00 0.00 0 0 0 0 0
+2197 Straight handle black large 182.00 100.00 0.00 200 0 18 0 0
+2198 Straight handle black medium 164.00 0.00 0.00 48 0 114 30 200
+2199 Straight handle black small 58.00 0.00 0.00 0 0 52 0 150
+
+No Sales_R AdjSalesP/r PurR.CostC.PriceOn_HandDescription
+2200 Straight handle gold medium 2.00 0.00 0.00 0 0 8 0 10
+2201 straight handle gold small 59.00 50.00 0.00 300 0 201 0 10
+2202 Straight handle gold with ring large 0.00 55.00 0.00 0 0 0 0 0
+2203 Straight handle gold with ring medium 0.00 0.00 0.00 0 0 0 0 0
+2204 Straight handle gold with ring small 6.00 0.00 0.00 0 0 93 2 97
+2205 Straight handle silver large 0.00 0.00 0.00 0 0 0 0 0
+2206 Straight handle silver medium 0.00 0.00 0.00 0 0 0 0 0
+2207 Straight handle silver small 325.00 50.00 0.00 600 0 225 0 0
+2208 strong holdetile adhesive 4ltr 0.00 0.00 0.00 0 0 0 0 0
+2209 STRONGHOLD GLUE 20L 0.00 6,170.00 7,500.00 0 0 0 0 0
+2210 Strong hold parquet adhesive 4kg 17.00 1,680.00 2,100.00 28 0 0 0 -11
+2211 Strong hold tile adhesive  4ltr 0.00 1,585.00 1,800.00 2 0 2 0 0
+2212 stronghold tile dhesive 1ltr 12.00 0.00 0.00 2 0 4 0 14
+2213 Styles & finishes KS9045 0.00 0.00 0.00 0 0 0 0 0
+2214 SUBMERCIBLE PUMP 5508 0.00 9,500.00 12,000.00 0 0 0 0 0
+2215 SUBMERSIBLE PUMP 1.00 9,120.00 0.00 1 0 0 0 0
+2216 summer blue 1ltr 3.00 0.00 0.00 5 0 6 0 0
+2217 summer blue 4ltrs 0.00 0.00 0.00 0 0 0 0 0
+2218 Suncoat paintwhite spirit 5ltr 0.00 0.00 1,450.00 1 0 1 0 0
+2219 sun gloves 27.00 150.00 250.00 15 0 6 0 18
+2220 sun gloves 0.00 0.00 0.00 0 0 0 0 0
+2221 sunmaster 2.00 0.00 0.00 0 0 3 0 5
+2222 sunmaster acrylic matt emulsion white 20 
+ltr
+1.00 0.00 0.00 0 0 0 0 1
+2223 sunmaster acrylic sealer 4ltr 2.00 0.00 0.00 0 0 0 0 2
+2224 Sun master cream -1.00 0.00 0.00 0 0 1 0 0
+2225 Sun master dutch blue 1/4 ltr 2.00 0.00 0.00 0 0 0 0 2
+2226 Sun master gloss black 1 ltr 0.00 0.00 0.00 0 0 0 0 0
+2227 Sunmaster gloss ginger brown 1 ltr 4.00 0.00 0.00 0 0 0 0 4
+2228 Sunmaster metal green 1/4ltr 1.00 0.00 0.00 1 0 0 0 0
+2229 sunmaster silk  white 1ltr 11.00 530.00 550.00 0 0 0 0 10
+2230 Sun master supergloss white 4ltr 2.00 0.00 0.00 5 0 3 0 0
+2231 Sunmaster supergloss white 4ltr 1.00 0.00 0.00 0 0 0 0 1
+2232 Sun master white 20ltr 1.00 0.00 0.00 1 0 0 0 0
+2233 SUPALATEX 5KG 0.00 2,500.00 4,500.00 1 0 1 0 0
+2234 SUPERFAST 199.00 3,750.00 4,500.00 0 0 2 0 200
+2235 SUPERFAST CREAM 1LTR 200.00 280.00 350.00 10 0 3 0 193
+2236 SUPERFAST CREAM 20LTRS 200.00 3,750.00 4,200.00 35 0 38 0 203
+2237 SUPERFAST CREAM 4LTRS 238.00 870.00 1,100.00 26 0 59 4 268
+2238 SUPERFAST SOFT WHITE 1LTR 213.00 280.00 350.00 0 0 2 0 215
+2239 SUPERFAST SOFT WHITE 20LTRS 36.00 3,750.00 4,200.00 25 0 93 1 80
+2240 SUPERFAST SOFT WHITE 4LTRS 202.00 870.00 1,100.00 16 0 43 2 219
+2241 SUPERFAST WHITE 1LTR 200.00 180.00 350.00 14 0 35 0 210
+2242 SUPERFAST WHITE 20L 199.00 3,700.00 4,200.00 124 0 289 7 298
+2243 SUPERFAST WHITE 4LTR 112.00 0.00 1,200.00 195 0 322 22 184
+2244 SUPERGLOSS ACCENT 1L 0.00 750.00 1,000.00 0 0 7 0 6
+2245 SUPERGLOSS BLACK 1LTR 0.00 0.00 0.00 0 0 0 0 0
+
+No Sales_R AdjSalesP/r PurR.CostC.PriceOn_HandDescription
+2246 supergloss black 4ltr -4.00 0.00 3,000.00 26 0 43 0 7
+2247 SUPERGLOSS CHOCOLATE 1LTR 0.00 698.00 950.00 0 0 0 0 0
+2248 SUPERGLOSS CORNFLOWER 4LTR0.00 0.00 0.00 0 0 1 0 0
+2249 supergloss covette 4ltr 15.00 0.00 0.00 5 0 8 4 0
+2250 supergloss green 4ltr 1.00 0.00 0.00 3 0 2 0 0
+2251 Supergloss green gage 4ltr 1.00 0.00 0.00 0 0 0 0 0
+2252 SUPERGLOSS PEARL GREY 1LTR 0.00 0.00 0.00 1 0 1 0 0
+2253 Supergloss purtan black  4ltr 0.00 2,969.50 0.00 0 0 2 0 0
+2254 Supergloss royal blue 1ltr 0.00 0.00 0.00 0 0 1 0 0
+2255 Supergloss seal grey 4ltr 2.00 0.00 0.00 0 0 2 0 1
+2256 Supergloss silver grey 4ltr 0.00 0.00 0.00 0 0 1 0 0
+2257 super gloss soft white 4ltr 9.00 0.00 0.00 0 0 1 0 10
+2258 Supergloss Summer blue 4ltr 0.00 0.00 0.00 0 0 2 0 0
+2259 supergloss tarquise4ltr 0.00 0.00 0.00 0 0 1 0 0
+2260 supergloss tri clover 4ltr 0.00 50.69 0.00 0 0 2 0 0
+2261 supergloss tropez blue 4ltr 0.00 0.00 0.00 0 0 0 0 0
+2262 supergloss vindyek brown 1ltr -1.00 0.00 0.00 0 0 2 0 0
+2263 SUPERMIX THINNER 5L 6.00 900.00 1,100.00 6 0 0 0 0
+2264 SUPPER GLOSS -4.00 0.00 0.00 0 0 0 0 0
+2265 SUPPER GLOSS 0.00 0.00 0.00 0 0 0 0 0
+2266 sweet sachet 4ltr 0.00 0.00 0.00 0 0 0 0 0
+2267 sweet william 1ltr 0.00 0.00 0.00 0 0 0 0 0
+2268 switch box double 2.00 30.00 50.00 0 0 23 0 25
+2269 switch box single -20.00 15.00 0.00 0 0 20 0 0
+2270 Syphone Low/High level 6.00 0.00 550.00 15 0 19 0 10
+2271 T2 -1.00 1.00 0.00 0 0 0 0 0
+2272 Tangit glue 1000ml 8.00 1,500.00 1,700.00 0 0 2 0 10
+2273 Tangit glue 100ml 20.00 215.00 300.00 39 0 32 0 13
+2274 Tangit glue 250ml 35.00 400.00 550.00 49 0 15 0 1
+2275 Tangit glue 500ml 19.00 685.00 850.00 44 0 37 2 10
+2276 Tangit glue 50ml 71.00 135.00 200.00 92 0 20 0 -1
+2277 Tape 3.00 0.00 0.00 6 0 4 0 0
+2278 TAPE MEASURE 3M KNICKER 5.00 50.00 100.00 0 0 7 0 12
+2279 TAPE MEASURE 5M KNICKER 11.00 75.00 150.00 8 0 9 0 9
+2280 TAPE MEASURE 7.5M KNICKER 5.00 130.00 200.00 2 0 11 0 13
+2281 Taster 0.00 0.00 0.00 0 0 0 0 0
+2282 tct sawblade 4.00 0.00 0.00 1 0 4 0 7
+2283 TCT  SAW BLADE 111555 (4.4) -1.00 430.00 800.00 0 0 1 0 0
+2284 TEE 1/2'' RED 50.00 17.00 0.00 50 0 0 0 0
+2285 Tee 3/4'' -4.00 0.00 0.00 0 0 4 0 0
+2286 tee  4'' -4.00 0.00 0.00 0 0 4 0 0
+2287 teepee hand brush 3.00 0.00 0.00 10 0 8 0 1
+2288 Terracot 4LTR 1.00 0.00 0.00 5 0 4 0 0
+2289 TERRAZO POLISH 5LTR 0.00 0.00 3,000.00 0 0 1 0 1
+2290 Test Data 1 94.00 2.00 3.00 100 0 11 5 0
+2291 Tester 3.00 0.00 0.00 0 0 1 0 4
+
+No Sales_R AdjSalesP/r PurR.CostC.PriceOn_HandDescription
+2292 T hinges 11.00 0.00 0.00 0 0 4 0 15
+2293 Thread tape big 50.00 65.00 100.00 90 0 86 4 42
+2294 Thread tape big shoshona 39.00 80.00 150.00 0 0 23 2 60
+2295 Thread tape small 162.00 15.00 30.00 219 0 269 10 202
+2296 TILE BINDER SILVER L TYPE 105.00 125.00 250.00 149 0 30 0 -14
+2297 TILE BINDER SILVER R-TYPE 98.00 125.00 250.00 100 0 12 0 10
+2298 TILE & CERAMIC CLEANER 5LTRS 3.00 790.00 1,250.00 3 0 0 0 0
+2299 TILE CUTTER PEN 0.00 125.00 200.00 0 0 0 0 0
+2300 Tile cutter Tipped edge 0.00 0.00 0.00 0 0 0 0 0
+2301 Tile grout white 0.00 0.00 100.00 0 0 5 0 5
+2302 tiles 0.00 0.00 0.00 70 0 70 0 0
+2303 Tile spacer 2.0" 2.00 80.00 0.00 4 0 6 0 4
+2304 Tile strip gold -4.00 0.00 300.00 0 0 4 0 0
+2305 Tile strip L corner silver 29.00 170.00 350.00 65 0 36 0 0
+2306 Tile strip plastic 83.00 50.00 100.00 0 0 39 0 122
+2307 TILE STRIPS SILVER 27.00 140.00 300.00 50 0 23 0 0
+2308 TIMBER 150.00 30.00 150.00 6 0 51 0 195
+2309 TIMBER 8*1" 12.00 0.00 0.00 0 0 120 0 132
+2310 Tin snip -1.00 0.00 0.00 0 0 2 0 1
+2311 TIN SNIP 0410 0.00 590.00 750.00 0 0 0 0 0
+2312 TIN SNIP 0412 0.00 700.00 900.00 0 0 0 0 0
+2313 Tinsnip 10" 7.00 350.00 0.00 6 0 1 0 2
+2314 TINSNIP 12" 5.00 400.00 1,200.00 6 0 1 0 0
+2315 TINSNIP 14" 6.00 496.00 1,500.00 7 0 1 0 0
+2316 TIN SNIP 410 1.00 566.40 0.00 1 0 0 0 0
+2317 TIN SNIP 412 1.00 672.00 0.00 1 0 0 0 0
+2318 TINSNIP 8" 6.00 280.00 750.00 7 0 3 0 0
+2319 tinting 6.00 0.00 0.00 0 0 10 0 10
+2320 Tissue holder plastic 9.00 300.00 0.00 12 0 3 0 0
+2321 Tisue holder 308 0.00 0.00 0.00 0 0 0 0 0
+2322 TOILET P TRAP 45.00 2,250.00 2,800.00 43 0 10 0 12
+2323 TOILET S TRAP 0.00 2,650.00 3,200.00 9 0 10 1 0
+2324 TOOL SET 1.00 8,640.00 0.00 1 0 0 0 0
+2325 TOOL SET 11651 0.00 9,000.00 12,000.00 0 0 0 0 0
+2326 Top flush shoshona 27.00 1,450.00 1,800.00 58 0 32 0 1
+2327 touch of paprika 1ltr 0.00 657.30 0.00 0 0 2 1 0
+2328 Towel holder 17.00 450.00 850.00 0 0 3 0 20
+2329 tower bolt 10'' 3.00 0.00 0.00 0 0 1 0 4
+2330 Tower bolt 2'' 3.00 0.00 0.00 0 0 12 0 14
+2331 Tower bolt 3'' 2.00 0.00 0.00 0 0 5 0 3
+2332 Tower bolt 4'' 10.00 0.00 0.00 0 0 42 0 50
+2333 Tower bolt 5'' 4.00 0.00 0.00 0 0 10 0 14
+2334 Tower bolt gold 4' 0.00 0.00 0.00 0 0 1 0 0
+2335 Tower bolt jua kali -13.00 0.00 0.00 10 0 31 0 5
+2336 tower bolts silver 0.00 0.00 0.00 1 0 14 0 13
+2337 Transeal 1ltr 0.00 0.00 0.00 0 0 1 0 1
+
+No Sales_R AdjSalesP/r PurR.CostC.PriceOn_HandDescription
+2338 TRANSEAL ROYAL -1.00 0.00 0.00 2 0 3 0 0
+2339 transparent sheet 0.00 1,100.00 1,800.00 0 0 3 0 3
+2340 transport 0.00 0.00 0.00 0 0 0 0 0
+2341 Transport 989.00 0.00 0.00 0 0 12 1 1,000
+2342 triangle file 11.00 0.00 0.00 0 0 1 0 12
+2343 tri circle 262 0.00 0.00 0.00 3 0 8 0 5
+2344 TRI circle 263 0.00 0.00 0.00 0 0 10 0 10
+2345 TRI-Circle 263' 1.00 190.00 0.00 5 0 4 0 0
+2346 TRI CIRCLE 265 -2.00 0.00 0.00 0 0 3 0 1
+2347 Tri circle 266 6.00 750.00 0.00 12 0 6 0 0
+2348 tri circle no.264 5.00 260.00 0.00 24 0 20 0 0
+2349 Tri-Circle No. 265 11.00 450.00 600.00 25 0 14 0 0
+2350 Tri - clover 02c37 1ltr 0.00 551.25 0.00 0 0 1 0 0
+2351 TRI CYCLE 265 0.00 450.00 650.00 1 0 2 0 1
+2352 trojan grey 4ltr 0.00 0.00 0.00 0 0 4 0 0
+2353 Trowel juakali medium 3.00 0.00 0.00 0 0 2 0 5
+2354 trowel juakali small 3.00 0.00 0.00 0 0 0 0 3
+2355 T W 20ltr -3.00 0.00 0.00 0 0 3 0 0
+2356 TWIN SOCKET 13A 0.00 260.00 500.00 0 0 0 0 0
+2357 TWIST DRILL BIT SET 4.00 163.20 300.00 5 0 1 0 0
+2358 TWIST DRILLBIT SET 08018 0.00 170.00 550.00 0 0 0 0 0
+2359 TWO PACK THINNER 1LTR 10.00 0.00 0.00 2 0 3 1 10
+2360 Twyford sealant coloured grout 1.00 0.00 100.00 0 0 0 0 1
+2361 Tz 0.00 0.00 1,200.00 0 0 0 0 0
+2362 Ultraguard Grey APS 20ltr 1.00 0.00 0.00 0 0 0 0 1
+2363 ultra guard maasai red 0.00 0.00 0.00 0 0 2 0 0
+2364 ultraguard pigeon grey 4ltr 3.00 3,072.00 3,200.00 3 0 0 0 0
+2365 UNION DEADLOCK 12.00 850.00 1,800.00 12 0 13 0 10
+2366 Union lock 4.00 1,850.00 1,200.00 37 0 36 2 1
+2367 union lock bathroom 0.00 0.00 0.00 4 0 8 4 0
+2368 Union steel door lock 75.00 0.00 0.00 0 0 0 0 75
+2369 United turpentine 5ltr 9.00 0.00 0.00 0 0 2 0 11
+2370 universal undercoat 1ltr 12.00 576.00 0.00 51 0 59 1 25
+2371 Uspro plus B3 PREMIUM 750ml -3.00 753.00 1,100.00 1 0 2 0 0
+2372 VA LIGHTOAK 4 LT 0.00 948.28 0.00 0 0 0 0 0
+2373 vandyke brown 0.00 764.80 0.00 0 0 1 0 0
+2374 VELUM PERMERPLAST 20LTR 0.00 0.00 0.00 0 0 1 0 0
+2375 Vent cap 2" -2.00 0.00 0.00 0 0 3 0 1
+2376 Vent cap 3" 12.00 0.00 0.00 0 0 2 0 14
+2377 VENT CUP 4'' 15.00 50.00 80.00 7 0 11 0 19
+2378 VENTRATION -27.00 30.00 50.00 0 0 27 0 0
+2379 vernesian 20l 0.00 0.00 0.00 0 0 1 0 0
+2380 VERONS -18.00 3.00 5.00 3 0 41 0 0
+2381 Vesta beige 20ltr -2.00 0.00 0.00 0 0 2 0 0
+2382 Vesta dove grey 20ltr 1.00 0.00 0.00 0 0 0 0 1
+2383 Vesta emulsion black -1.00 0.00 0.00 0 0 1 0 0
+
+No Sales_R AdjSalesP/r PurR.CostC.PriceOn_HandDescription
+2384 Vesta emulsion cream 1ltr 0.00 0.00 0.00 0 0 0 0 0
+2385 VESTA EMULSION CREAM 20L 52.00 1,861.00 2,200.00 94 0 38 1 -6
+2386 VESTA EMULSION CREAM 4ltr 9.00 405.00 600.00 38 0 30 0 0
+2387 Vesta emulsion soft white 1ltr 0.00 0.00 0.00 0 0 0 0 0
+2388 VESTA EMULSION SOFT WHITE 20L5.00 1,861.00 2,200.00 7 0 9 1 0
+2389 VESTA EMULSION SOFT WHITE4ltr 11.00 405.00 600.00 24 0 16 0 3
+2390 Vesta emulsion white 1ltr 0.00 0.00 0.00 0 0 0 0 0
+2391 VESTA EMULSION WHITE 20ltr 184.00 1,749.00 2,200.00 238 0 56 1 0
+2392 VESTA EMULSION WHITE 4ltr 39.00 405.00 600.00 63 0 28 0 0
+2393 VESTA FLOOR PAINT RED OXIDE 1LTR14.00 430.00 600.00 22 0 31 0 23
+2394 VESTA FLOOR PAINT RED OXIDE 
+4LTRS
+2.00 1,199.00 1,600.00 6 0 28 2 22
+2395 VESTA GLOSS BERMUDA BLUE 1LTR20.00 295.00 400.00 19 0 13 0 14
+2396 VESTA GLOSS BERMUDA BLUE 4L 9.00 916.00 1,300.00 0 0 2 0 11
+2397 VESTA GLOSS BLACK 1L 0.00 280.00 400.00 28 0 21 0 -10
+2398 VESTA GLOSS BLACK 4L 2.00 940.00 1,300.00 35 0 30 0 -3
+2399 Vesta gloss grey 4ltr 20.00 0.00 0.00 0 0 0 0 20
+2400 VESTA GLOSS LAGOON 1L -2.00 280.00 380.00 0 0 2 0 0
+2401 VESTA GLOSS PARIS GREY 1LTRS 1.00 281.00 400.00 0 0 0 0 1
+2402 VESTA GLOSS PARIS GREY 4LTRS 3.00 870.00 1,300.00 1 0 5 0 5
+2403 vesta gloss perpermint 4l 0.00 800.00 1,100.00 0 0 0 0 0
+2404 Vesta gloss red oxide 1ltr 9.00 0.00 0.00 0 0 2 0 11
+2405 VESTA GLOSS RED OXIDE 4L -1.00 850.00 1,400.00 1 0 7 0 1
+2406 Vesta gloss red oxide4ltr 9.00 964.60 1,500.00 1382 0 23 1 -1,351
+2407 VESTA GLOSS ROYAL BLUE 1L 4.00 330.00 450.00 8 0 4 0 0
+2408 VESTA GLOSS ROYAL BLUE 4L 11.00 907.00 1,300.00 4 0 3 0 10
+2409 Vesta gloss signal red 4ltr 1.00 0.00 0.00 1 0 0 0 0
+2410 vesta gloss soft white 4ltr -1.00 15.37 0.00 0 0 2 0 0
+2411 VESTA GLOSS SUMMER BLUE 1L 0.00 300.00 450.00 2 0 2 0 0
+2412 VESTA GLOSS SUMMER BLUE 4L 10.00 907.00 1,300.00 1 0 1 0 10
+2413 Vesta gloss True Blue 1/4" 0.00 0.00 0.00 0 0 2 0 0
+2414 VESTA GLOSS TRUE BLUE 1LTR 1.00 295.00 400.00 6 0 8 0 3
+2415 VESTA GLOSS TRUE BLUE 4L 10.00 955.00 1,300.00 19 0 15 0 1
+2416 Vesta gloss undercoat white 1ltr 9.00 0.00 0.00 13 0 4 0 0
+2417 VESTA GLOSS WHITE 1L 7.00 286.00 400.00 1 0 7 0 13
+2418 VESTA GLOSS WHITE 4LTRS 6.00 940.00 1,300.00 1 0 11 4 9
+2419 VESTA GREY OXIDE 1LTR 14.00 350.00 450.00 2 0 5 1 15
+2420 VESTA GREY OXIDE 4LTRS 12.00 855.00 1,300.00 1 0 16 2 25
+2421 Vesta metal primer grey 4ltr -1.00 0.00 0.00 0 0 4 0 0
+2422 VESTA PLASTIC WHITE 20L 61.00 1,842.22 2,800.00 61 0 0 0 0
+2423 VESTA SOFT WHITE 20L 20.00 1,842.22 2,500.00 20 0 0 0 0
+2424 VESTA UNDERCOAT GLOSS WHITE 
+4LTRS
+5.00 854.00 1,300.00 3 0 12 0 14
+2425 vinylmatt 1ltr 0.00 0.00 0.00 0 0 1 0 1
+2426 VINYL MATT 1LTR 0.00 0.00 0.00 0 0 0 0 0
+2427 vinylmatt accent 1ltr 28.00 0.00 0.00 0 0 2 2 28
+2428 vinyl matt beige 4ltr 0.00 0.00 0.00 0 0 1 0 0
+
+No Sales_R AdjSalesP/r PurR.CostC.PriceOn_HandDescription
+2429 vinyl matt brillian white 20ltrs 0.00 10,000.00 11,800.00 0 0 0 0 0
+2430 vinyl matt colorado 4ltr 0.00 0.00 0.00 0 0 1 0 1
+2431 vinyl matt corvette 4ltr 0.00 0.00 0.00 1 0 1 0 0
+2432 vinyl matt dark grey 4ltr 0.00 0.00 0.00 0 0 1 0 0
+2433 vinyl matt granite 4ltr 1.00 0.00 0.00 0 0 2 0 0
+2434 VINYL MATT MAASAI RED 4LTR 0.00 0.00 0.00 0 0 1 0 0
+2435 vinyl matt red oxide 1.00 0.00 0.00 0 0 0 0 1
+2436 vinyl matt rusty red 4ltr 0.00 0.00 0.00 0 0 2 0 0
+2437  vinyl matt sea salt 20ltr 1.00 10,345.04 0.00 0 0 0 0 0
+2438 Vinyl matt sea salt 4ltrs 3.00 0.00 0.00 0 0 0 0 2
+2439 vinyl matt soft white 1ltr 0.00 600.00 800.00 0 0 0 0 0
+2440 vinyl matt white 4ltr 2.00 0.00 0.00 1 0 9 3 0
+2441 WAIN SCOTTING 2" 0.00 170.00 0.00 0 0 12 0 12
+2442 wall biB tap ezuri 0.00 350.00 400.00 0 0 0 0 0
+2443 wall biB tap short 0.00 400.00 650.00 0 0 0 0 0
+2444 wall  clip11/2'' -4.00 10.00 20.00 0 0 4 0 0
+2445 wall clips -3.00 0.00 0.00 0 0 107 0 104
+2446 wall cover cream 20 ltr -1.00 0.00 0.00 7 0 8 0 0
+2447 WALLNUT SPIRIT STAIN PER SPN 407.00 0.00 50.00 0 0 3 0 410
+2448 Wallnut stain (water) in spoon 4,979.00 0.00 50.00 31 0 62 0 5,010
+2449 WALL PANELS 3.00 0.00 0.00 50 0 77 0 30
+2450 Wallpass 0.00 8.00 10.00 0 0 18 0 18
+2451 WALLPLAST WATERPROOFING FILLER65.00 1,850.00 2,200.00 51 0 8 0 20
+2452 Wall plug 12" 0.00 0.00 200.00 0 0 15 0 15
+2453 Wall plug 4" 0.00 0.00 0.00 0 0 2 1 1
+2454 wall plug 6'' 0.00 85.00 200.00 0 0 0 0 0
+2455 wall plug 6'' -26.00 0.00 0.00 0 0 26 0 0
+2456 WALL PLUG 8MM 17.00 85.00 200.00 1 0 15 2 21
+2457 WALL PLUG PC 44.00 5.00 10.00 0 0 7 0 50
+2458 Wall tap ( short oval handle) 1.00 0.00 0.00 2 0 1 0 0
+2459 Wall tiles 25*40 0.00 1,150.00 0.00 11 0 25 0 14
+2460 wasre reduucing brush 0.00 0.00 0.00 0 0 0 0 0
+2461 WASTE BEND 11/2'' 53.00 50.00 85.00 96 0 62 0 19
+2462 Waste bend 11/4' 0.00 35.00 50.00 0 0 3 0 0
+2463 waste bend 2'' -9.00 57.00 80.00 13 0 27 0 5
+2464 WASTE BEND 2'' 45'' -7.00 50.00 80.00 0 0 7 0 0
+2465 WASTE BEND 3'' 9.00 84.00 130.00 157 0 186 4 34
+2466 WASTE BEND 3'' 45' 21.00 90.00 150.00 0 0 29 0 50
+2467 waste bend 4'' 11.00 85.00 180.00 16 0 66 4 55
+2468 WASTE BEND 4'' 45'' 10.00 50.00 200.00 0 0 8 3 15
+2469 WASTE BEND 6'' -3.00 600.00 800.00 1 0 6 1 1
+2470 WASTE ELBOW 11/2'' 5.00 0.00 50.00 0 0 15 0 20
+2471 Waste elbow 11/4" 55.00 0.00 0.00 0 0 2 0 57
+2472 Waste elbow 2' 0.00 0.00 0.00 0 0 7 0 0
+2473 WASTE PIPE 11/2'' 89.00 250.00 450.00 8 0 28 0 109
+2474 Waste pipe 11/4' 0.00 0.00 380.00 0 0 2 0 1
+
+No Sales_R AdjSalesP/r PurR.CostC.PriceOn_HandDescription
+2475 WASTE PIPE 2'' 83.50 0.00 0.00 8 0 29 0 100
+2476 WASTE PIPE 3'' 8.50 340.00 500.00 90 0 133 1 50
+2477 WASTE PIPE 4'' 9.00 850.00 1,300.00 63 0 78 5 19
+2478 Waste pipe 6'' HEAVY 0.00 1,500.00 0.00 9 0 9 0 0
+2479 waste plug 11/2 5.00 0.00 0.00 10 0 5 0 0
+2480 WASTE PLUG 2'' 22.00 25.00 0.00 20 0 34 0 29
+2481 WASTE PLUG 3'' 20.00 75.00 150.00 12 0 30 1 35
+2482 WASTE PLUG 4'' 36.00 100.00 150.00 0 0 5 1 40
+2483 WASTE REDUCER 2*1/1/2'' 9.00 69.00 120.00 0 0 6 0 15
+2484 WASTE REDUCER 2*1/14'' 22.00 55.00 100.00 0 0 0 0 22
+2485 WASTE REDUCER 3*2 10.00 115.00 150.00 0 0 0 0 10
+2486 WASTE REDUCER 4*2 13.00 0.00 0.00 0 0 2 0 16
+2487 WASTE REDUCER 6*4 -1.00 650.00 950.00 0 0 2 0 0
+2488 waste reducer pvc 4*3'' 12.00 0.00 0.00 0 0 3 0 15
+2489 waste reducing brush 2'' 0.00 0.00 0.00 0 0 3 0 2
+2490 waste tee 1 1/2 175.00 28.00 0.00 200 0 42 0 17
+2491 Waste tee 11/2" 0.00 0.00 0.00 0 0 0 0 0
+2492 Waste Tee 2' 24.00 0.00 0.00 17 0 37 0 44
+2493 WASTE TEE 21/2" 9.00 0.00 0.00 0 0 1 0 10
+2494 WASTE TEE 3'' 12.00 90.00 150.00 0 0 56 1 60
+2495 Waste tee 4' -4.00 180.00 230.00 8 0 14 0 0
+2496 Water kent meter 19.00 950.00 1,400.00 15 0 7 1 10
+2497 Water proof (Budlo co. ltd) 58.00 1,000.00 0.00 5 0 26 0 79
+2498 WATERPROOF CEMENT 200.00 80.00 100.00 0 0 0 0 200
+2499 Water pump pedrollo 0.00 7,600.00 0.00 3 0 3 0 0
+2500 Water super meter 1.00 0.00 0.00 0 0 10 0 0
+2501 weather guard 5065 4ltr -2.00 0.00 0.00 0 0 2 0 0
+2502 weatherguard black 1ltr 0.00 0.00 0.00 0 0 2 0 0
+2503 weatherguard black 4ltr 1.00 0.00 0.00 0 0 5 0 0
+2504 weather guard colorado 1ltr -4.00 0.00 0.00 0 0 4 0 0
+2505 weather guard corvette grey 20ltr 0.00 0.00 0.00 0 0 0 0 0
+2506 weatherguard covvete grey 4ltr  grey 0.00 0.00 0.00 2 0 8 0 0
+2507 weather guard gold leaf 4ltr 0.00 2,441.97 0.00 0 0 1 0 0
+2508 weatherguard granite 1ltr 1 0.00 0.00 0.00 0 0 2 0 0
+2509 weatherguard granite 20ltr -1.00 0.00 0.00 0 0 1 0 0
+2510 weather guard grey20ltrs 0.00 0.00 0.00 0 0 1 0 0
+2511 weatherguard ivory 4ltrs 0.00 0.00 0.00 0 0 2 0 0
+2512 WEATHERGUARD LIQUOR 4LTR 0.00 0.00 0.00 0 0 2 0 0
+2513 WEATHERGUARD PEBBLE 20LTR 0.00 0.00 0.00 0 0 1 0 0
+2514 Weather guard red oxide 1ltr 0.00 275.40 0.00 0 0 3 0 0
+2515 weather guard tango 4ltrs -2.00 0.00 0.00 0 0 2 0 0
+2516 weather guard true lov -2.00 0.00 0.00 0 0 2 0 0
+2517 wedge wood blue 1ltr 0.00 29.17 0.00 0 0 1 0 0
+2518 WELDING ROD 0.00 780.00 1,000.00 3 0 74 0 71
+2519 WHEELBARROW 0.00 2,500.00 3,000.00 1 0 1 0 0
+2520 white cement 1kg 8.00 0.00 0.00 20 0 12 0 0
+
+No Sales_R AdjSalesP/r PurR.CostC.PriceOn_HandDescription
+2521 white nylone rope in mtr 24.00 0.00 0.00 90 0 66 0 0
+2522 White wash 25kg 0.00 650.00 700.00 0 0 13 0 11
+2523 WHOLE SECTION 50*25*2.0MM 0.00 700.00 950.00 58 0 98 0 0
+2524 whoop iron 0.00 0.00 2,800.00 8 0 8 0 0
+2525 wild lilac4ltr 22.00 2,011.80 0.00 0 0 2 0 23
+2526 WINDMILL WHITE4 LTR 1.00 0.00 0.00 2 0 1 0 0
+2527 Window fastener 2.00 0.00 0.00 32 0 78 16 30
+2528 Window stay 8.00 80.00 0.00 88 0 218 9 125
+2529 winster locks 0.00 0.00 0.00 2 0 2 0 0
+2530 winter mist 4ltr -2.00 0.00 0.00 0 0 2 0 0
+2531 WIRE BRUSH 67.00 85.00 150.00 263 0 185 4 -15
+2532 wire cup brush 2.00 550.00 1,200.00 2 0 0 0 0
+2533 WIRE MESH MG 10.00 154.00 750.00 45 0 35 0 0
+2534 WISTER LOCK 5.00 1,600.00 2,500.00 6 0 1 0 0
+2535 WOOD CHISEL 2.00 1,248.00 0.00 2 0 0 0 0
+2536 WOOD CHISEL 0401 0.00 1,300.00 1,500.00 0 0 0 0 0
+2537 WOOD CHISEL 12MM 1.00 254.00 0.00 2 0 1 0 0
+2538 Wood chisel 3/4 7.00 180.00 250.00 0 0 5 0 12
+2539 WOOD FILLA 400GM 0.00 375.00 650.00 46 0 48 0 2
+2540 Wood preservative Crystal green 20.00 250.00 450.00 40 0 20 0 0
+2541 wood screw 3/4'' 4.00 0.00 0.00 0 0 37 0 31
+2542 Wood tech timberex 1ltr 0.00 0.00 0.00 5 0 5 0 0
+2543 Wood tech timberex 5l 5.00 2,525.00 3,200.00 9 0 4 0 0
+2544 YELLOW 1PLY 100MTRS 5.00 60.00 100.00 0 0 12 0 17
+2545 YELLOW 2PLY*1000 2.00 970.00 1,500.00 4 0 2 0 0
+2546 yellow oxide 1 ltr 1.00 0.00 0.00 2 0 1 0 0
+2547 Zebra brush 1'' 29.00 40.00 0.00 62 0 25 1 -6
+2548 zebra brush 1.5'' 3.00 0.00 0.00 8 0 5 0 0
+2549 Zebra brush 2'' 79.00 70.00 150.00 197 0 72 0 -46
+2550 Zebra brush 3'' 7.00 100.00 0.00 12 0 5 0 0
+2551 Zebra brush 4'' 52.00 140.00 250.00 128 0 83 2 5
+2552 zebra brush 5'' 61.00 200.00 0.00 12 0 16 5 60
+2553 zebra brush 6'' 27.00 240.00 350.00 113 0 243 9 149
+2554 ZEBRA HOSE PIPE 3/4*60FTS 2.00 725.00 1,100.00 0 0 0 0 2
+Total Cost Ksh :27,998,470.90/=Total Retail ksh :33,544,564.52/= Total Margine Ksh :5,546,093.62/=

@@ -1,0 +1,4 @@
+# Shell scripts must use LF (Windows CRLF breaks bash on Linux).
+*.sh text eol=lf
+docker/init-db.sh text eol=lf
+deploy/*.sh text eol=lf

@@ -1,0 +1,12 @@
+.git
+.gitignore
+**/.DS_Store
+
+frontend/node_modules
+**/node_modules
+
+*.md
+stock summary.txt
+stock summary.pdf
+
+**/*.log

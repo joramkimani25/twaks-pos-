@@ -1,0 +1,41 @@
+# Environment & secrets
+.env
+.env.*
+!.env.example
+backend/.env
+backend/.env.*
+!backend/.env.example
+
+# Deploy credentials (copy deploy_secrets.example.py -> deploy_secrets.py locally)
+scripts/deploy_secrets.py
+scripts/*_local.py
+# Most deploy/*.py scripts embed VPS passwords — keep local only
+scripts/*.py
+!scripts/deploy_secrets.example.py
+
+# Node
+node_modules/
+frontend/node_modules/
+frontend/dist/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# IDE / OS
+.cursor/
+.vscode/
+.idea/
+*.swp
+Thumbs.db
+.DS_Store
+
+# Logs & temp
+*.log
+tmp/
+temp/
+
+# Docker volumes (local)
+pgdata/
